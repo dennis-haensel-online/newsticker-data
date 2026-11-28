@@ -1,7 +1,43 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-11-28T11:08:07.204837+00:00",
+ "updated": "2026-11-28T19:19:42.673546+00:00",
  "items": [
+  {
+   "label": "ZEIT",
+   "title": "Änderungen im Dezember 2026: Deepfake-Verbot und Flixtrain-Tickets bei der Deutschen Bahn",
+   "summary": "Die Deutsche Bahn verkauft künftig Flixtrain-Tickets auf ihren Plattformen. Die EU verbietet sexualisierte Deepfakes von echten Personen. Was sich im Dezember ändert.",
+   "link": "https://www.zeit.de/geld/2026-11/aenderungen-dezember-2026-deepfake-verbot-kuenstliche-intelligenz-kennzeichnungspflicht",
+   "published": "2026-11-28T17:00:00+00:00",
+   "first_seen": "2026-11-28T19:19:42.673546+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Künstliche Intelligenz: Die gefährliche Abhängigkeit von den USA",
+   "summary": "Europas Strategie für die künstliche Intelligenz sollte auf technische Souveränität abzielen. Das Risiko ist zu groß, um noch Zeit zu verschwenden. mehr...",
+   "link": "https://taz.de/Kuenstliche-Intelligenz/!6227845/",
+   "published": "2026-11-28T16:42:00+00:00",
+   "first_seen": "2026-11-28T19:19:42.673546+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Gitta Connemann im Interview: „KI muss im Gros des Mittelstands ankommen“",
+   "summary": "Die Parlamentarische Staatssekretärin Gitta Connemann über die KI-Nation Deutschland, Kennzahlen im Ministerium und ihre Arbeit im Start-up der Bundesregierung.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/interview-mit-connemann-keine-ki-revolution-ohne-mittelstand-accg-201666430.html",
+   "published": "2026-11-28T16:37:50+00:00",
+   "first_seen": "2026-11-28T19:19:42.673546+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Stellenabbau bei SAP: 10.000 alte Eisen",
+   "summary": "Der Stellenabbau von SAP zeigt: KI macht selbst hoch bezahlte ehemalige Spezialisten überflüssig.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/sap-streicht-10-000-stellen-macht-ki-selbst-spezialisten-ueberfluessig-201723633.html",
+   "published": "2026-11-28T14:51:01+00:00",
+   "first_seen": "2026-11-28T19:19:42.673546+00:00",
+   "paywall": true
+  },
   {
    "label": "taz",
    "title": "Stadtgespräch aus Seoul: Metalldetektoren gegen KI-Betrug",
@@ -845,60 +881,6 @@
    "summary": "Der KI-Boom lässt den Dollar aufwerten. Das ist ungewöhnlich für die Devise, die oft in Krisenzeiten gefragt ist – und sollte Investoren zu denken geben, meint Jakob Blume.",
    "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/markt-warum-der-dollar-nicht-mehr-als-sicherer-hafen-taugt/100271551.html",
    "published": "2026-11-24T17:22:37+00:00",
-   "first_seen": "2026-11-24T21:43:57.986932+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Mentale Gesundheit und KI: Was tun, damit die Depression wegbleibt?",
-   "summary": "Viele Menschen erkranken mehr als ein Mal an einer Depression. Was hilft, um wiederkehrende Episoden zu verhindern? Und welche Rolle spielt KI dabei? mehr...",
-   "link": "https://taz.de/Was-kann-man-tun-damit-die-Depression-wegbleibt-Und-kann-KI-dabei-behilflich-sein/!6232783/",
-   "published": "2026-11-24T17:05:00+00:00",
-   "first_seen": "2026-11-24T21:43:57.986932+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Anthropic-Aktie fällt unter Ausgabepreis – auch Nvidia im Minus",
-   "summary": "Die Aktienkurse zweier großer KI-Unternehmen sinken. Manche Marktbeobachter sehen darin Gewinnmitnahmen nach dem Hoch zum Wochenstart. Nvidia hatte zwischenzeitlich von der überraschenden Rückkehr Jensen Huangs profitiert.",
-   "link": "https://www.spiegel.de/wirtschaft/anthropic-aktie-faellt-unter-ausgabepreis-auch-nvidia-im-minus-a-3844359f-63bb-476d-b8b3-8746cecfdaf9#ref=rss",
-   "published": "2026-11-24T16:45:00+00:00",
-   "first_seen": "2026-11-24T21:43:57.986932+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Anthropic-Aktie fällt unter Ausgabepreis – auch Nvidia im Minus",
-   "summary": "Die Aktienkurse zweier großer KI-Unternehmen sinken. Manche Marktbeobachter sehen darin Gewinnmitnahmen nach dem Hoch zum Wochenstart. Nvidia hatte zwischenzeitlich von der überraschenden Rückkehr Jensen Huangs profitiert.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/anthropic-aktie-faellt-unter-ausgabepreis-auch-nvidia-im-minus-a-3844359f-63bb-476d-b8b3-8746cecfdaf9#ref=rss",
-   "published": "2026-11-24T16:45:00+00:00",
-   "first_seen": "2026-11-25T15:10:23.079274+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Insurance Summit 2026: Wie Versicherer mit der KI-Transformation umgehen",
-   "summary": "Die Versicherungsindustrie steht in den nächsten zehn Jahren vor großen und teuren Veränderungen. Experten sind sich einig: Um wettbewerbsfähig zu bleiben, sind vier Bereiche entscheidend.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/insurance-summit-2026-wie-versicherer-mit-der-ki-transformation-umgehen/100268674.html",
-   "published": "2026-11-24T15:51:59+00:00",
-   "first_seen": "2026-11-24T21:43:57.986932+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Kolumne „Out of the box“: Die jungen High Potentials sehen alt aus",
-   "summary": "Noch nie war der Nachwuchs so gut ausgebildet, noch nie fand er so schwer einen Job. Unternehmen sparen mit KI-Agenten kurzfristig, doch verlieren langfristig etwas Wichtiges.",
-   "link": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-out-of-the-box-die-jungen-high-potentials-sehen-alt-aus/100272375.html",
-   "published": "2026-11-24T15:36:14+00:00",
-   "first_seen": "2026-11-24T21:43:57.986932+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Anthropic-Aktie fällt unter Ausgabepreis",
-   "summary": "Die KI-Firma Anthropic startete an der Börse mit einem Kurssprung von 34 Prozent und einer Bewertung von zwei Billionen Dollar. Doch die Euphorie währte nur kurz.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-anthropic-aktie-faellt-unter-ausgabepreis/100272459.html",
-   "published": "2026-11-24T14:48:25+00:00",
    "first_seen": "2026-11-24T21:43:57.986932+00:00",
    "paywall": true
   }
