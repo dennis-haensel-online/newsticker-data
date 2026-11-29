@@ -1,7 +1,52 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-11-29T08:14:45.222301+00:00",
+ "updated": "2026-11-29T17:18:37.413559+00:00",
  "items": [
+  {
+   "label": "taz",
+   "title": "AfD-Kongress im Bundestag: Rechter Kongress gegen die Zivilgesellschaft",
+   "summary": "Im Bundestag kamen AfD-Parteimitglieder, rechte Medien und US-Klimaleugner zusammen. Die AfD nutzt KI, um gegen unliebsame NGOs vorzugehen. mehr...",
+   "link": "https://taz.de/AfD-Kongress-im-Bundestag/!6234248/",
+   "published": "2026-11-29T17:10:00+00:00",
+   "first_seen": "2026-11-29T17:18:37.413559+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Märkte Insight: Was der größte Zinsschock für die Märkte wäre",
+   "summary": "Viele Investoren fürchten, dass Zinserhöhungen der US-Notenbank die KI-Investitionen zu teuer machen. Doch es gibt noch ein erschreckenderes Szenario, meint Andrea Cünnen.",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/zinsen-was-der-groesste-zinsschock-fuer-die-maerkte-waere/100271554.html",
+   "published": "2026-11-29T14:28:00+00:00",
+   "first_seen": "2026-11-29T17:18:37.413559+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "RWE-Chef Markus Krebber: „Ein Energiesystem sollte nicht auf Kante genäht sein“",
+   "summary": "RWE ist Deutschlands größter Kraftwerkskonzern. Vorstandschef Krebber fordert mehr Tempo beim Netzausbau und ein anderes Preismodell für Strom: KI-Konzerne sollen mehr zahlen.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/markus-krebber-rwe-auktion-netzpaket-gasspeicher-li.3582634",
+   "published": "2026-11-29T11:53:38+00:00",
+   "first_seen": "2026-11-29T17:18:37.413559+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "KI-Kosten steigen: Was im KI-Regelbetrieb auf Finanzchefs zukommt",
+   "summary": "Die nächste Phase der Künstlichen Intelligenz entscheidet sich nicht technologisch, sondern betriebswirtschaftlich.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/wo-finanzchefs-bei-der-ki-genau-hinschauen-muessen-accg-201695261.html",
+   "published": "2026-11-29T10:03:14+00:00",
+   "first_seen": "2026-11-29T17:18:37.413559+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI: Anstelle von Künstlicher Intelligenz: Trump will Begriff „Super Intelligence“ zur Pflicht für Unternehmen machen",
+   "summary": "Der US-Präsident kündigt an, dass die Börsenaufsicht SEC anstelle von KI den Begriff „Super Intelligence“ für Firmen verbindlich machen werde. Unklar ist, wie die Techbranche darauf reagiert.",
+   "link": "https://www.handelsblatt.com/politik/international/ki-trump-will-begriff-super-intelligence-zur-pflicht-machen/100273519.html",
+   "published": "2026-11-29T09:53:27+00:00",
+   "first_seen": "2026-11-29T17:18:37.413559+00:00",
+   "paywall": true
+  },
   {
    "label": "ZEIT",
    "title": "Änderungen im Dezember 2026: Deepfake-Verbot und Flixtrain-Tickets bei der Deutschen Bahn",
@@ -802,33 +847,6 @@
    "published": "2026-11-25T11:47:38+00:00",
    "first_seen": "2026-11-25T15:10:23.079274+00:00",
    "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Nvidia: Der Zentralbank-Chef der KI",
-   "summary": "Jensen Huang ist durch sein System persönlicher Abhängigkeiten zu wichtig, um gefeuert zu werden. Donald Trumps Eingreifen hat den KI-Crash womöglich aber nur verzögert.",
-   "link": "https://www.zeit.de/wirtschaft/2026-11/nvidia-jensen-huang-aktien-blase-crash-donald-trump",
-   "published": "2026-11-25T04:56:33+00:00",
-   "first_seen": "2026-11-25T15:10:23.079274+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Künstliche Intelligenz: Deutschland hinkt beim Einkaufen mit KI hinterher",
-   "summary": "Das Einkaufen verändert sich. Künstliche Intelligenz wird für viele zum festen Berater. Allerdings werden die Tools hierzulande noch vergleichsweise wenig genutzt. Warum eigentlich?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/ki-beim-einkaufen-warum-deutschland-so-weit-hinterherhinkt-accg-201714762.html",
-   "published": "2026-11-25T03:25:08+00:00",
-   "first_seen": "2026-11-25T04:41:39.467896+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Digitale Einkaufshelfer: Deutschland hinkt beim Einkaufen mit KI deutlich hinterher",
-   "summary": "Das Einkaufen verändert sich. Künstliche Intelligenz wird für viele zum festen Berater. Allerdings werden die Tools hierzulande noch vergleichsweise wenig genutzt. Warum eigentlich?",
-   "link": "https://www.handelsblatt.com/politik/deutschland/digitale-einkaufshelfer-deutschland-hinkt-beim-einkaufen-mit-ki-deutlich-hinterher/100272554.html",
-   "published": "2026-11-25T03:01:05+00:00",
-   "first_seen": "2026-11-25T04:41:39.467896+00:00",
-   "paywall": true
   }
  ]
 }
