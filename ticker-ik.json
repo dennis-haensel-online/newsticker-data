@@ -1,7 +1,25 @@
 {
  "id": "ik",
- "updated": "2026-11-30T05:11:54.698083+00:00",
+ "updated": "2026-11-30T17:49:17.364456+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Regierung: Kristersson erneut zum Ministerpräsidenten in Schweden gewählt",
+   "summary": "Bei der Wahl in Schweden landen die Konservativen auf dem zweiten Platz. Trotzdem kann deren Chef Ulf Kristersson nun als Ministerpräsident in einer neuen Minderheitsregierung weitermachen.",
+   "link": "https://www.handelsblatt.com/politik/international/schweden-kristersson-erneut-zum-regierungschef-gewaehlt/100273795.html",
+   "published": "2026-11-30T13:42:20+00:00",
+   "first_seen": "2026-11-30T17:49:17.364456+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Wie Mehmet dank Sükrü einen Job bekam",
+   "summary": "Zwei Jahre lang suchte Sükrü Özdemir passende Mitarbeiter für seine Autowaschstraße - ohne Erfolg. Dann machte er sich auf den Weg zur Flüchtlingsunterkunft in seinem Wohnort.",
+   "link": "https://www.zdfheute.de/politik/deutschland/waschstrasse-job-migrant-syrien-bremen-100.html",
+   "published": "2026-11-30T09:22:00+00:00",
+   "first_seen": "2026-11-30T17:49:17.364456+00:00",
+   "paywall": false
+  },
   {
    "label": "tagesschau",
    "title": "Experten kritisieren vorzeitige Rente",
@@ -171,33 +189,6 @@
    "link": "https://taz.de/Paritaetischer-Armutsbericht/!6232868/",
    "published": "2026-11-26T06:13:00+00:00",
    "first_seen": "2026-11-26T16:32:38.018239+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "EU zu Westbalkan-Ländern: Nutzt Chance auf Beitritt",
-   "summary": "Auf dem EU-Westbalkan-Gipfel fordert die Kommission die Länder auf, ihre Beitrittschance zu nutzen. Anfang 2027 sollen Gespräche über eine schrittweise Integration beginnen.",
-   "link": "https://www.zdfheute.de/politik/ausland/eu-westbalkan-gipfel-beitritt-albanien-montenegro-bosnien-herzegowina-100.html",
-   "published": "2026-11-26T01:42:00+00:00",
-   "first_seen": "2026-11-26T05:59:10.698885+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Berliner Regierungsbildung - SPD-Politiker Krach: \"Emdes Ausschluss löst Antisemitismus-Problem nicht\"",
-   "summary": "Nach dem Ausschluss der umstrittenen Abgeordneten Emde aus der Berliner Linke-Fraktion fordert der Berliner SPD-Landesvorsitzende Krach in vergleichbaren Fällen ebenso zu verfahren.",
-   "link": "https://www.deutschlandfunk.de/spd-politiker-krach-emdes-ausschluss-loest-antisemitismus-problem-nicht-100.html",
-   "published": "2026-11-25T15:05:23+00:00",
-   "first_seen": "2026-11-25T15:10:23.079274+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Antisemitismus-Debatte - Nach Fraktions-Ausschluss: Berliner Linken-Landesvorsitzende fordert Emde erneut zum Mandatsverzicht auf",
-   "summary": "Die Landesvorsitzende der Berliner Linken, Wolter, hat die aus der Fraktion ausgeschlossene Politikerin Emde erneut aufgefordert, auch ihr Mandat für das Abgeordnetenhaus niederzulegen. Das wäre folgerichtig, sagte Wolter im…",
-   "link": "https://www.deutschlandfunk.de/nach-fraktions-ausschluss-berliner-linken-landesvorsitzende-fordert-emde-erneut-zum-mandatsverzicht--100.html",
-   "published": "2026-11-25T15:05:23+00:00",
-   "first_seen": "2026-11-25T15:10:23.079274+00:00",
    "paywall": false
   }
  ]
