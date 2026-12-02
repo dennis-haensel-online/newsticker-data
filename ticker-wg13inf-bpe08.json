@@ -1,7 +1,142 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-01T08:08:08.809767+00:00",
+ "updated": "2026-12-02T06:20:58.478048+00:00",
  "items": [
+  {
+   "label": "FAZ",
+   "title": "Urheberrecht: Eine Abgabe auf KI-Erzeugnisse: Neue Technologie, alte Fragen",
+   "summary": "Die Bundesregierung will KI-Anbieter zur Kasse bitten, wenn deren Produkte mit menschlichen Werken konkurrieren. Das Anliegen ist nachvollziehbar. Doch eine Abgabe auf KI-Erzeugnisse würde das dem Urheberrecht zugrunde liegende Konzept…",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/bundesregierung-plant-ki-abgabe-was-hinter-dem-vorschlag-steckt-accg-201732825.html",
+   "published": "2026-12-02T05:50:00+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Erfolg im Wettbewerb: Drei Prinzipien für eine gute europäische KI-Strategie",
+   "summary": "Mario Draghi hatte recht: Europa sollte branchenspezifische KI nutzen, um die Wettbewerbslücke zu den Vereinigten Staaten und China zu verringern. Wenn das gelingt, ist Europa in der globalen KI-Landschaft gut aufgestellt.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/europas-ki-strategie-drei-prinzipien-fuer-mehr-wettbewerbsfaehigkeit-accg-201731266.html",
+   "published": "2026-12-02T05:50:00+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Persönlichkeitsschutz - EU-Verbot von KI-Systemen für sexualisierte Deepfakes in Kraft",
+   "summary": "In der Europäischen Union gelten seit heute neue Regeln gegen den Missbrauch von Künstlicher Intelligenz. Verboten sind nun KI-Systeme, mit denen Nutzer gefälschte sexualisierte Videos oder Bilder von Menschen ohne deren Zustimmung…",
+   "link": "https://www.deutschlandfunk.de/eu-verbot-von-ki-systemen-fuer-sexualisierte-deepfakes-in-kraft-110.html",
+   "published": "2026-12-02T05:40:53+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Nikkei, Topix, CSI 300: Asiens Börsen legen zu – KI-Werte erholen sich",
+   "summary": "Die Risikobereitschaft steigt, nachdem die Sorgen um den KI-Boom leicht nachlassen. Zu den Gewinnern zählen vor allem Chipwerte wie Furukawa Electric.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-legen-zu-ki-werte-erholen-sich/100274318.html",
+   "published": "2026-12-02T05:00:11+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldanlage: Gierig sein, wenn andere ängstlich sind? Warum Experten wieder auf KI-Aktien setzen",
+   "summary": "Auch wenn die Risiken weiterhin hoch sind, raten immer mehr Experten an der Wall Street zum Einstieg am Aktienmarkt. Die Stimmung hat sich in den vergangenen Tagen deutlich gedreht.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/geldanlage-warum-experten-jetzt-wieder-an-ki-aktien-glauben/100274062.html",
+   "published": "2026-12-02T03:03:07+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: Googles Krebs-KI besteht ersten Labortest",
+   "summary": "Google Deepmind hat ein KI-Modell veröffentlicht, das vorhersagt, wie menschliche Zellen auf bestimmte Wirkstoffe reagieren. Die ersten Ergebnisse wecken Hoffnung auf baldige Durchbrüche.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-googles-krebs-ki-besteht-ersten-labortest/100274291.html",
+   "published": "2026-12-02T02:58:15+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: OpenAI peilt 105 Milliarden Dollar Umsatz an – und verbrennt Geld wie nie",
+   "summary": "Das Unternehmen gibt deutlich mehr aus, als es einnimmt. Die Investoren halten sich derweil zurück.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-openai-peilt-105-milliarden-dollar-umsatz-an-und-verbrennt-geld-wie-nie/100274258.html",
+   "published": "2026-12-01T20:44:17+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Business-Ticker: Nvidia stellt Supercomputer für Rechenzentren im Weltraum vor",
+   "summary": "In Zusammenarbeit mit SpaceX +++ Amazon-Cloud-Chef: Unternehmen sollten trotz KI auf Berufseinsteiger setzen +++ US-Raketenabwehr: SpaceX scheidet bei Software-Auftrag offenbar aus +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-nvidia-stellt-supercomputer-fuer-rechenzentren-im-weltraum-vor-faz-200452404.html",
+   "published": "2026-12-01T19:02:11+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Sorgen um Verschlüsselung: Wie lange sind unsere Daten noch sicher?",
+   "summary": "RSA galt lange als Goldstandard der sicheren Kommunikation, ist aber durch KI und Quantencomputer gefährdet. Spekulationen um ein Knacken haben sich nicht bewahrheitet – noch nicht.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/sorge-um-rsa-wie-lange-sind-unsere-daten-noch-sicher-201733512.html",
+   "published": "2026-12-01T16:52:46+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Von Machtfragen und KI-Klassenkampf",
+   "summary": "Die SPD arbeitet an einem neuen Grundsatzprogramm und hat heute 111 dazugehörige Thesen vorgestellt. Im Zentrum steht dabei die Verknüpfung von Demokratie- und Verteilungsfragen.",
+   "link": "https://www.zdfheute.de/politik/deutschland/vorstellung-thesenpapier-spd-grundsatzprogramm-100.html",
+   "published": "2026-12-01T16:37:00+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Börsentag: Deshalb zweifeln Investoren an OpenAI",
+   "summary": "Der ChatGPT-Entwickler tut sich schwer, neue Geldgeber zu finden – auch wegen des Börsengangs von Anthropic. Doch die Probleme reichen weiter.",
+   "link": "https://www.wiwo.de/finanzen/boerse/openai-deshalb-zweifeln-die-investoren-an-dem-ki-entwickler/100274060.html",
+   "published": "2026-12-01T15:08:00+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-News aktuell: Anthropic bremst KI-Entwicklung – Andy Burnham warnt vor Kontrollverlust",
+   "summary": "Der Claude-Anbieter bremst sein neues Modell. Die Zahl von Cyberangriffen steigt rapide und der britische Premierminister warnt vor Kontrollverlust.",
+   "link": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anthropic-bremst-entwicklung-burnham-fuerchtet-kontrollverlust/100245205.html",
+   "published": "2026-12-01T15:00:00+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Lektorin über KI und Buchbranche: „Ich finde es für alle Beteiligten so wahnsinnig bitter“",
+   "summary": "Die Buchbranche ringt um einen Umgang mit KI. Wer ihre Fähigkeiten überschätzt, unterschätze vielleicht eine Gefahr, sagt Lektorin Katharina Picandet. mehr...",
+   "link": "https://taz.de/Lektorin-ueber-kuenstliche-Intelligenz/!6233494/",
+   "published": "2026-12-01T13:08:00+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
+   "summary": "Die Jobsuche wird gerade für junge Menschen immer schwerer, denn Personaler verzichten bei Neueinstellungen vor allem auf Berufseinsteiger. Dabei spielt nicht nur KI eine wichtige Rolle.",
+   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
+   "published": "2026-12-01T12:00:43+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Künstliche Intelligenz: Anthropic muss aufhören, den Weltuntergang zu beschwören",
+   "summary": "Man müsse die KI-Entwicklung verlangsamen, um die Menschheit zu schützen, warnt der Anthropic-Chef immer wieder. Wer glaubte, seine Firma würde als Börsenunternehmen weniger alarmistisch agieren, sieht sich eines Besseren belehrt.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-rsa-verschluesselung-cybersicherheit-dario-amodei-ki-li.3588945",
+   "published": "2026-12-01T10:22:46+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Meckel & Matthes: „Das ist unser Comeback-Moment“ – eine Sonderfolge mit Digitalminister Wildberger",
@@ -216,6 +351,15 @@
    "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/ki-schriftsaetze-ueberfluten-gerichte-das-dilemma-der-justiz-201711785.html",
    "published": "2026-11-30T10:59:56+00:00",
    "first_seen": "2026-11-30T17:49:17.364456+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "überlastete Gerichte: Die Justiz braucht KI zur Gegenwehr",
+   "summary": "Ungeprüfte und mit KI generierte Schriftsätze überschwemmen die Gerichte. Die Politik fordert Einschränkungen und schwingt die Gebührenkeule. Dabei wäre jetzt der beste Zeitpunkt, massiv in die Justiz-KI zu investieren.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/ueberlastete-gerichte-wieso-die-justiz-ki-zur-gegenwehr-braucht-201711785.html",
+   "published": "2026-11-30T10:59:56+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
    "paywall": true
   },
   {
@@ -630,159 +774,6 @@
    "link": "https://www.wiwo.de/politik/deutschland/urheberrecht-bundesregierung-will-ki-anbieter-zur-kasse-bitten/100273201.html",
    "published": "2026-11-27T06:47:21+00:00",
    "first_seen": "2026-11-27T09:17:29.023451+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Medien: Bundesregierung will KI-Anbieter zur Kasse bitten",
-   "summary": "KI-Systeme erzeugen Texte, Musik und Videos, die mit den Werken von Kreativen konkurrieren. Die Bundesregierung will dafür eine Vergütung. Auch Medienunternehmen sollen besser geschützt werden.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/medien-bundesregierung-will-ki-anbieter-zur-kasse-bitten/100273189.html",
-   "published": "2026-11-27T06:04:18+00:00",
-   "first_seen": "2026-11-27T09:17:29.023451+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Morning Briefing: SAP zeigt, wie KI den Arbeitsmarkt wirklich verändert",
-   "summary": "Der Softwarekonzern steht unter Druck durch KI. Ein großes Jobabbau-Programm soll helfen – am Ende könnten dennoch mehr Menschen als bisher im Unternehmen arbeiten.",
-   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-sap-zeigt-wie-ki-den-arbeitsmarkt-wirklich-veraendert/100273130.html",
-   "published": "2026-11-27T05:21:14+00:00",
-   "first_seen": "2026-11-27T09:17:29.023451+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Börse am 27. November: Fünf Punkte, die für Anleger heute wichtig sind",
-   "summary": "Nach dem Feiertag an der Wall Street entscheidet sich heute, wie die Märkte mit dem Auf und Ab der KI-Aktien fortfahren. Rheinmetall erklärt Investoren derweil seine Strategie.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-fuenf-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-   "published": "2026-11-27T05:17:23+00:00",
-   "first_seen": "2026-11-27T09:17:29.023451+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "80-Jährige Demonstrantin geht auf Social Media viral",
-   "summary": "Seit Monaten demonstrieren Menschen in Albanien gegen die Regierung von Ministerpräsident Edi Rama. Regelmäßig unter ihnen: Die \"Oma der Revolution\".",
-   "link": "https://www.zdfheute.de/video/albanien-proteste-oma-video-100.html",
-   "published": "2026-11-27T05:17:00+00:00",
-   "first_seen": "2026-11-27T09:17:29.023451+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Morning Briefing Podcast: SAP: 10.000 Stellen weg – aber auch weniger?",
-   "summary": "Der Softwarekonzern steht unter Druck durch KI. Ein großes Jobabbau-Programm soll helfen – am Ende könnten dennoch mehr Menschen als bisher im Unternehmen arbeiten.",
-   "link": "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-sap-10.000-stellen-weg-aber-auch-weniger/100273182.html",
-   "published": "2026-11-27T05:09:48+00:00",
-   "first_seen": "2026-11-27T09:17:29.023451+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Drogerie - Landgericht erlaubt Augenscreening in \"dm\"-Filialen – \"ersetzt aber nicht den Arztbesuch\"",
-   "summary": "Die Drogeriemarktkette \"dm\" darf laut einem Urteil des Landgerichts Karlsruhe KI-unterstützte Augenuntersuchungen in ihren Filialen anbieten.",
-   "link": "https://www.deutschlandfunk.de/landgericht-erlaubt-augenscreening-in-dm-filialen-ersetzt-aber-nicht-den-arztbesuch-114.html",
-   "published": "2026-11-27T00:42:14+00:00",
-   "first_seen": "2026-11-27T00:53:10.510738+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Stellenabbau: SAP plant einen massiven Stellenabbau",
-   "summary": "SAP erwägt den Abbau von mehr als 10.000 Stellen. Das hat auch mit der Ausrichtung auf KI zu tun. Offen ist, ob die Zahl der Mitarbeiter nach dem Abbau wirklich kleiner sein wird.",
-   "link": "https://www.handelsblatt.com/technik/ki/sap-dax-konzern-plant-massiven-stellenabbau/100273115.html",
-   "published": "2026-11-26T19:43:51+00:00",
-   "first_seen": "2026-11-27T00:53:10.510738+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Rüstungs-Start-up Helsing im Clubkontext: Ein martialisches Spektakel",
-   "summary": "Eine Rüstungsfirma hat im Kraftwerk Berlin ein neues KI-System für das Militär vorgestellt. Dieser Clubauftritt sorgt in der Stadt für Aufregung. mehr...",
-   "link": "https://taz.de/Ruestungs-Start-up-hat-im-Kraftwerk-Berlin-ein-Militaer-KI-System-vorgestellt-Was-sollte-das/!6227819/",
-   "published": "2026-11-26T18:40:00+00:00",
-   "first_seen": "2026-11-27T00:53:10.510738+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Mohamed El-Erian: „Im schlimmsten Fall könnte eine Vertrauenskrise drohen, ähnlich wie damals bei Lehman Brothers“",
-   "summary": "Der US-Ökonom warnt vor den Folgen des zunehmenden Dirigismus – auch mit Blick auf Nvidia. Zugleich will er lieber Teil der chaotischen KI-Revolution sein, als abgehängt zu werden.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/boerse-inside/mohamed-el-erian-im-interview-das-ist-kein-kapitalismus-mehr-wie-wir-ihn-kannten/100272622.html",
-   "published": "2026-11-26T17:32:37+00:00",
-   "first_seen": "2026-11-27T00:53:10.510738+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Business-Ticker: Bloomberg: SAP erwägt wegen KI Abbau von 10.000 Stellen",
-   "summary": "Gericht stoppt Übernahme der irischen Bank PTSB durch Bawag +++ Chinesischer Online-Händler Temu sagt EU mehr Verbraucherschutz zu +++ Nvidia stoppt offenbar Export in vier südostasiatische Länder +++ alle Neuigkeiten im…",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-bloomberg-sap-erwaegt-wegen-ki-abbau-von-10-000-stellen-faz-200452404.html",
-   "published": "2026-11-26T17:13:00+00:00",
-   "first_seen": "2026-11-27T00:53:10.510738+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Softwarehersteller: SAP erwägt offenbar einen Abbau von rund 10 Prozent aller Stellen",
-   "summary": "Der Softwarekonzern SAP plant laut Insidern wohl den Abbau von mindestens 10.000 Stellen. Der Grund: die stärkere Ausrichtung auf KI.",
-   "link": "https://www.wiwo.de/unternehmen/dienstleister/softwarehersteller-sap-erwaegt-offenbar-einen-abbau-von-rund-10-prozent-aller-stellen/100273107.html",
-   "published": "2026-11-26T17:01:44+00:00",
-   "first_seen": "2026-11-27T00:53:10.510738+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Drogerie - Landgericht erlaubt Augenscreening in \"dm\"-Filialen – \"ersetzt aber nicht den Arztbesuch\"",
-   "summary": "Die Drogeriemarktkette \"dm\" darf laut einem Urteil des Landgerichts Karlsruhe KI-unterstützte Augenuntersuchungen in ihren Filialen anbieten.",
-   "link": "https://www.deutschlandfunk.de/landgericht-erlaubt-augenscreening-in-dm-filialen-ersetzt-aber-nicht-den-arztbesuch-100.html",
-   "published": "2026-11-26T16:16:29+00:00",
-   "first_seen": "2026-11-26T16:32:38.018239+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Heimische Lagebild-Software: Rheinmetall und Telekom wollen US-Anbieter Palantir Konkurrenz machen",
-   "summary": "Satellitenbilder, Mobilfunk- und Radardaten in einer deutschen Cloud: Rheinmetall und die Deutsche Telekom arbeiten an einer gemeinsamen Überwachungsplattform.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/rheinmetall-und-telekom-planen-deutsche-palantir-alternative/100272988.html",
-   "published": "2026-11-26T16:12:13+00:00",
-   "first_seen": "2026-11-26T16:32:38.018239+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI-Briefing: Die wahren Kosten der Rückkehr von Jensen Huang",
-   "summary": "US-Präsident Trump und Nvidia senden gerade die Botschaft: Wer wirklich mächtig ist, kann durch nichts gestürzt werden. Das ist fatal. Die KI-News der Woche.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-briefing/ki-briefing-die-wahren-kosten-der-rueckkehr-von-jensen-huang/100272741.html",
-   "published": "2026-11-26T15:52:43+00:00",
-   "first_seen": "2026-11-26T16:32:38.018239+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "SpaceX: Eine Million Satelliten – wie riskant ist Musks KI-Plan?",
-   "summary": "Elon Musk will Rechenzentren für KI-Anwendungen ins All bringen. Wie realistisch sind die Pläne, was könnte das Projekt kosten – und welche Risiken birgt es?",
-   "link": "https://www.wiwo.de/unternehmen/it/spacex-starmind-wie-realistisch-sind-rechenzentren-im-all/100272953.html",
-   "published": "2026-11-26T15:22:35+00:00",
-   "first_seen": "2026-11-26T16:32:38.018239+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Urteil: Gericht erlaubt KI-Augen-Screenings in dm-Filialen",
-   "summary": "Die Drogeriemarktkette dm bietet seit 2025 Augenscreenings in ausgewählten Märkten an. Das Landgericht Karlsruhe hat geprüft, ob das Angebot rechtlich zulässig ist.",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/urteil-gericht-erlaubt-ki-augen-screenings-in-dm-filialen/100273043.html",
-   "published": "2026-11-26T14:57:45+00:00",
-   "first_seen": "2026-11-26T16:32:38.018239+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "BörsenTag: Der Kreditmarkt erwartet erste KI-Pleiten",
-   "summary": "Anleger bezweifeln, dass KI-Konzerne ihre Schulden bedienen können. Das zeigen die drastisch gestiegenen Preise für Kreditausfallversicherungen.",
-   "link": "https://www.wiwo.de/finanzen/boerse/boersentag-der-kreditmarkt-erwartet-erste-ki-pleiten/100272998.html",
-   "published": "2026-11-26T14:00:11+00:00",
-   "first_seen": "2026-11-26T16:32:38.018239+00:00",
    "paywall": true
   }
  ]

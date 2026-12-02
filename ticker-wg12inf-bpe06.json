@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-01T08:08:08.809767+00:00",
+ "updated": "2026-12-02T06:20:58.478048+00:00",
  "items": [
+  {
+   "label": "FAZ",
+   "title": "Business-Ticker: Nvidia stellt Supercomputer für Rechenzentren im Weltraum vor",
+   "summary": "In Zusammenarbeit mit SpaceX +++ Amazon-Cloud-Chef: Unternehmen sollten trotz KI auf Berufseinsteiger setzen +++ US-Raketenabwehr: SpaceX scheidet bei Software-Auftrag offenbar aus +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-nvidia-stellt-supercomputer-fuer-rechenzentren-im-weltraum-vor-faz-200452404.html",
+   "published": "2026-12-01T19:02:11+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-News aktuell: Anthropic bremst KI-Entwicklung – Andy Burnham warnt vor Kontrollverlust",
+   "summary": "Der Claude-Anbieter bremst sein neues Modell. Die Zahl von Cyberangriffen steigt rapide und der britische Premierminister warnt vor Kontrollverlust.",
+   "link": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anthropic-bremst-entwicklung-burnham-fuerchtet-kontrollverlust/100245205.html",
+   "published": "2026-12-01T15:00:00+00:00",
+   "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Überwachungs-Software: Rheinmetalls Angriff auf Palantirs Revier",
@@ -73,15 +91,6 @@
    "published": "2026-11-27T06:48:30+00:00",
    "first_seen": "2026-11-27T09:17:29.023451+00:00",
    "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Heimische Lagebild-Software: Rheinmetall und Telekom wollen US-Anbieter Palantir Konkurrenz machen",
-   "summary": "Satellitenbilder, Mobilfunk- und Radardaten in einer deutschen Cloud: Rheinmetall und die Deutsche Telekom arbeiten an einer gemeinsamen Überwachungsplattform.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/rheinmetall-und-telekom-planen-deutsche-palantir-alternative/100272988.html",
-   "published": "2026-11-26T16:12:13+00:00",
-   "first_seen": "2026-11-26T16:32:38.018239+00:00",
-   "paywall": true
   }
  ]
 }
