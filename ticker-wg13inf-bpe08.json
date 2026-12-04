@@ -1,7 +1,115 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-04T06:55:22.013087+00:00",
+ "updated": "2026-12-04T15:32:36.316167+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Dow, S&P 500, Nasdaq: Wall Street notiert im Minus – Nvidia-Aktie fällt mehr als acht Prozent",
+   "summary": "An den US-Börsen trübt sich die Stimmung zum Wochenschluss ein. Besonders belasten Anlegerinnen und Anleger Sorgen rund um Künstliche Intelligenz.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-minus-nvidia-aktie-faellt/100275073.html",
+   "published": "2026-12-04T15:15:21+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "BörsenTag: Ein neues Risiko bedroht die Börsen",
+   "summary": "Die Gefahr, dass KI Verschlüsselungssysteme überwinden könnte, betrifft nicht nur den Bitcoin. Für mehrere Branchen könnte es teuer werden.",
+   "link": "https://www.wiwo.de/finanzen/boerse/ki-bedroht-verschluesselung-die-folgen-fuer-banken-und-bitcoin/100275146.html",
+   "published": "2026-12-04T13:52:00+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "OECD warnt vor KI-Risiken für Weltwirtschaft",
+   "summary": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe.",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
+   "published": "2026-12-04T13:46:29+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Christian Klein: »Über Menschen entscheiden bei uns Menschen«",
+   "summary": "SAP-Chef Christian Klein muss Europas größten Softwarekonzern im KI-Zeitalter neu erfinden. Ein Gespräch über die Angst seiner Mitarbeiter und Einsamkeit an der Spitze",
+   "link": "https://www.zeit.de/2026/52/christian-klein-sap-ki-unternehmen-stellenabbau",
+   "published": "2026-12-04T13:08:59+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Technologie: Liebt die Maschinen, auch wenn sie euch Angst machen",
+   "summary": "Künstliche Intelligenz löst bei manchen Panik aus. Doch wer wirklich etwas für die Menschen tun will, muss Technologie als das sehen, was sie immer war: die Zukunft der Menschheit.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/kuenstliche-intelligenz-rechenzentren-technologie-essay-ki-li.3568775",
+   "published": "2026-12-04T13:00:49+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Lauterbach über KI: \"Technisch komplett abgehängt\"",
+   "summary": "Karl Lauterbach warnt bei \"maybrit illner“ vor dem Tempo der KI-Entwicklung. Gängige Verschlüsselungsverfahren können früher geknackt werden. Die Sicherheitsfolgen seien unklar.",
+   "link": "https://www.zdfheute.de/video/politik-illner-lauterbach-ki-100.html",
+   "published": "2026-12-04T12:26:00+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Umweltfolgen von KI-Rechenzentren: Schädlich fürs Klima und gefährlich fürs Grundwasser",
+   "summary": "Deutschland will KI-Souveränität und plant deshalb, massenhaft Rechenzentren zu bauen. Umweltorganisationen warnen vor den Umweltfolgen. mehr...",
+   "link": "https://taz.de/Geplante-KI-Rechenzentren-in-Deutschland-Gefaehrlich-fuers-Grundwasser/!6235661/",
+   "published": "2026-12-04T11:32:00+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Jugendtrainer und Diskriminierung: Jens Härtel ist zurück",
+   "summary": "Ein Jugendtrainer äußert sich rassistisch und homophob, nach kurzer Auszeit darf er zurückkehren. Der Fall zeigt Fortschritte und Strukturprobleme im Fußball. mehr...",
+   "link": "https://taz.de/Jugendtrainer-und-Diskriminierung/!6231836/",
+   "published": "2026-12-04T11:30:00+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Bitcoin-Kurs: Fällt der Bitcoin unter 50.000 Dollar? Der Krypto-Ausverkauf beschleunigt sich",
+   "summary": "Neue KI-Modelle könnten die Sicherheit von Kryptowährungen aushebeln. Anleger sind alarmiert, der Bitcoin sinkt dramatisch. Wieso der Kurs weiter fallen könnte.",
+   "link": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-faellt-bitcoin-unter-50.000-dollar-krypto-crash-beschleunigt-sich/100274813.html",
+   "published": "2026-12-04T11:15:38+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "KI für den Bau: Der erste Bauroboter der Welt macht sich bereit",
+   "summary": "Ist das der „beste Bauarbeiter“ der Welt? Der KI-gestützte Montageroboter von All3 soll der Bauwirtschaft einen Produktivitätsschub geben. Nächstes Jahr wird er in Deutschland zum ersten Mal zum Einsatz kommen.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/bauroboter-mantis-ki-gesteuerter-helfer-soll-arbeitskosten-um-75-prozent-senken-accg-201740952.html",
+   "published": "2026-12-04T10:23:23+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Business-Ticker: OpenAI schwächelt und heizt KI-Sorgen an",
+   "summary": "Messe München profitiert von Auslandsgeschäft +++ Evonik gibt Wohnungssparte auf +++ US-Konzerne wollen neue Digitalverschlüsselung, BSI fordert das auch +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-open-ai-schwaechelt-und-heizt-tech-sorgen-an-faz-200452404.html",
+   "published": "2026-12-04T08:23:00+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Trump rückt von Jensen Huang ab",
+   "summary": "US-Präsident Trump stützte den umstrittenen Nvidia-Chef Huang nach seinen Affären - doch nun geht er auf Distanz. Hintergrund ist der Export hochmoderner KI-Chips nach China.",
+   "link": "https://www.zdfheute.de/politik/ausland/trump-nvidia-chef-huang-distanz-100.html",
+   "published": "2026-12-04T07:17:00+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Taste zum Ausschalten: China will Schutz vor emotionaler Abhängigkeit von Robotern",
@@ -418,6 +526,15 @@
   },
   {
    "label": "FAZ",
+   "title": "Verschlüsselungen: Irgendwann wird RSA entschlüsselt werden",
+   "summary": "Noch hat Künstliche Intelligenz die wichtige Verschlüsselung RSA nicht geknackt. Die Welt tut trotzdem gut daran, sich auf diesen Moment vorzubereiten.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/kann-eine-ki-die-wichtige-verschluesselung-rsa-knacken-201734306.html",
+   "published": "2026-12-02T07:08:29+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
    "title": "Urheberrecht: Eine Abgabe auf KI-Erzeugnisse: Neue Technologie, alte Fragen",
    "summary": "Die Bundesregierung will KI-Anbieter zur Kasse bitten, wenn deren Produkte mit menschlichen Werken konkurrieren. Das Anliegen ist nachvollziehbar. Doch eine Abgabe auf KI-Erzeugnisse würde das dem Urheberrecht zugrunde liegende Konzept…",
    "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/bundesregierung-plant-ki-abgabe-was-hinter-dem-vorschlag-steckt-accg-201732825.html",
@@ -531,6 +648,15 @@
    "link": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anthropic-bremst-entwicklung-burnham-fuerchtet-kontrollverlust/100245205.html",
    "published": "2026-12-01T15:00:00+00:00",
    "first_seen": "2026-12-02T06:20:58.478048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "KI regulieren: Ein Euratom für die Datenökonomie",
+   "summary": "Daten sind ein ganz besonderes Gut: Sie bieten große Chancen, aber auch große Risiken, auch für die staatliche Souveränität. Wer die Datenökonomie kontrollieren will, sollte an die Eigentumsrechte denken.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/ein-euratom-fuer-daten-wie-ein-datenamt-die-datenoekonomie-neu-ordnen-koennte-201660058.html",
+   "published": "2026-12-01T13:13:27+00:00",
+   "first_seen": "2026-12-04T15:32:36.316167+00:00",
    "paywall": true
   },
   {
@@ -774,78 +900,6 @@
    "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/ki-schriftsaetze-ueberfluten-gerichte-das-dilemma-der-justiz-201711785.html",
    "published": "2026-11-30T10:59:56+00:00",
    "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "überlastete Gerichte: Die Justiz braucht KI zur Gegenwehr",
-   "summary": "Ungeprüfte und mit KI generierte Schriftsätze überschwemmen die Gerichte. Die Politik fordert Einschränkungen und schwingt die Gebührenkeule. Dabei wäre jetzt der beste Zeitpunkt, massiv in die Justiz-KI zu investieren.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/ueberlastete-gerichte-wieso-die-justiz-ki-zur-gegenwehr-braucht-201711785.html",
-   "published": "2026-11-30T10:59:56+00:00",
-   "first_seen": "2026-12-02T06:20:58.478048+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Merz nach Papst-Audienz: Themen u.a. Ukraine-Diplomatie und KI",
-   "summary": "Statement nach der Privataudiuenz von Friedrich Merz (Bundeskanzler) beim Papst Leo XIV.",
-   "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-vor-ort/ua-umweltverfassungsbesch-a-5250551.html",
-   "published": "2026-11-30T09:35:00+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: Flucht in Langweiler-Titel – droht defensiven Aktien die Blase?",
-   "summary": "Titel wie Walmart, Costco, aber auch Beiersdorf und Henkel profitieren von der KI-Angst an den Märkten. Die Suche der Anleger nach Sicherheit führt zum Teil zu sehr hohen Bewertungen.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-flucht-in-langweiler-titel-droht-defensiven-aktien-die-blase/100270717.html",
-   "published": "2026-11-30T02:59:24+00:00",
-   "first_seen": "2026-11-30T05:11:54.698083+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "AfD-Kongress im Bundestag: Rechter Kongress gegen die Zivilgesellschaft",
-   "summary": "Im Bundestag kamen AfD-Parteimitglieder, rechte Medien und US-Klimaleugner zusammen. Die AfD nutzt KI, um gegen unliebsame NGOs vorzugehen. mehr...",
-   "link": "https://taz.de/AfD-Kongress-im-Bundestag/!6234248/",
-   "published": "2026-11-29T17:10:00+00:00",
-   "first_seen": "2026-11-29T17:18:37.413559+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Märkte Insight: Was der größte Zinsschock für die Märkte wäre",
-   "summary": "Viele Investoren fürchten, dass Zinserhöhungen der US-Notenbank die KI-Investitionen zu teuer machen. Doch es gibt noch ein erschreckenderes Szenario, meint Andrea Cünnen.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/zinsen-was-der-groesste-zinsschock-fuer-die-maerkte-waere/100271554.html",
-   "published": "2026-11-29T14:28:00+00:00",
-   "first_seen": "2026-11-29T17:18:37.413559+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "RWE-Chef Markus Krebber: „Ein Energiesystem sollte nicht auf Kante genäht sein“",
-   "summary": "RWE ist Deutschlands größter Kraftwerkskonzern. Vorstandschef Krebber fordert mehr Tempo beim Netzausbau und ein anderes Preismodell für Strom: KI-Konzerne sollen mehr zahlen.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/markus-krebber-rwe-auktion-netzpaket-gasspeicher-li.3582634",
-   "published": "2026-11-29T11:53:38+00:00",
-   "first_seen": "2026-11-29T17:18:37.413559+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "KI-Kosten steigen: Was im KI-Regelbetrieb auf Finanzchefs zukommt",
-   "summary": "Die nächste Phase der Künstlichen Intelligenz entscheidet sich nicht technologisch, sondern betriebswirtschaftlich.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/wo-finanzchefs-bei-der-ki-genau-hinschauen-muessen-accg-201695261.html",
-   "published": "2026-11-29T10:03:14+00:00",
-   "first_seen": "2026-11-29T17:18:37.413559+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI: Anstelle von Künstlicher Intelligenz: Trump will Begriff „Super Intelligence“ zur Pflicht für Unternehmen machen",
-   "summary": "Der US-Präsident kündigt an, dass die Börsenaufsicht SEC anstelle von KI den Begriff „Super Intelligence“ für Firmen verbindlich machen werde. Unklar ist, wie die Techbranche darauf reagiert.",
-   "link": "https://www.handelsblatt.com/politik/international/ki-trump-will-begriff-super-intelligence-zur-pflicht-machen/100273519.html",
-   "published": "2026-11-29T09:53:27+00:00",
-   "first_seen": "2026-11-29T17:18:37.413559+00:00",
    "paywall": true
   }
  ]
