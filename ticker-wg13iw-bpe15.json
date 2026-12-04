@@ -1,7 +1,34 @@
 {
  "id": "wg13iw-bpe15",
- "updated": "2026-12-03T08:29:30.297267+00:00",
+ "updated": "2026-12-04T06:55:22.013087+00:00",
  "items": [
+  {
+   "label": "ZDF",
+   "title": "IKEA",
+   "summary": "Flache Pakete, Selbstmontage und geschickt gestaltete Möbelhäuser: Was steckt hinter dem Erfolg von IKEA? Die Doku beleuchtet die Strategie des Konzerns und die Kritik an seinem Geschäftsmodell.",
+   "link": "https://www.zdf.de/video/dokus/zdfinfo-global-brands-die-macht-der-marken--100/zdfinfo-global-brands-die-macht-der-marken-ikea-100",
+   "published": "2026-12-04T04:00:00+00:00",
+   "first_seen": "2026-12-04T06:55:22.013087+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Tesla: Tesla-Verwaltungsrat sieht Fortschritte bei Fusionsgesprächen mit SpaceX",
+   "summary": "Auf der Hauptversammlung wollte Tesla die Fusion mit SpaceX eigentlich ausklammern. Dann spricht Verwaltungsratschefin Denholm doch von Fortschritten – und dämpft zugleich die Erwartungen.",
+   "link": "https://www.handelsblatt.com/mobilitaet/elektromobilitaet/tesla-tesla-verwaltungsrat-sieht-fortschritte-bei-fusionsgespraechen-mit-spacex/100274135.html",
+   "published": "2026-12-03T23:24:41+00:00",
+   "first_seen": "2026-12-04T06:55:22.013087+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "UniCredit will Misstrauensvotum gegen ganzen Commerzbank-Vorstand",
+   "summary": "Die UniCredit erhöht vor der außerordentlichen Hauptversammlung der Commerzbank den Druck auf deren Vorstände. Die italienische Großbank will die Aktionäre über einen Vertrauensentzug abstimmen lassen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/commerzbank-unicredit-uebernahme-hauptversammlung-100.html",
+   "published": "2026-12-03T16:04:18+00:00",
+   "first_seen": "2026-12-04T06:55:22.013087+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Geldanlage: „Rotation hat sich umgekehrt“: Auf diese Aktien abseits von KI setzen Profi-Investoren jetzt",
@@ -126,33 +153,6 @@
    "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-auf-diese-aktien-abseits-von-ki-setzen-profi-investoren-derzeit/100271999.html",
    "published": "2026-11-30T16:15:58+00:00",
    "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Künstliche Intelligenz: Die gefährliche Abhängigkeit von den USA",
-   "summary": "Europas Strategie für die künstliche Intelligenz sollte auf technische Souveränität abzielen. Das Risiko ist zu groß, um noch Zeit zu verschwenden. mehr...",
-   "link": "https://taz.de/Kuenstliche-Intelligenz/!6227845/",
-   "published": "2026-11-28T16:42:00+00:00",
-   "first_seen": "2026-11-28T19:19:42.673546+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Interview: Achim Steiner: „Donald Trump hat der Energiewende einen kräftigen Schub gegeben“",
-   "summary": "Der Vorsitzende der Hamburger Nachhaltigkeitskonferenz fordert eine umfassendere Debatte über globale Sicherheit. Öl, Gas und Kohle sieht Steiner als Auslaufmodell.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/achim-steiner-donald-trump-hat-der-energiewende-einen-kraeftigen-schub-gegeben/100271994.html",
-   "published": "2026-11-28T12:00:00+00:00",
-   "first_seen": "2026-11-28T19:19:42.673546+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Spanien: „Die Linken wissen nicht, wie sie reagieren sollen“ – Spaniens Rechte probiert neuen Kurs",
-   "summary": "Nach der Wahl am Sonntag könnte Vox in die spanische Regierung einziehen. Die Partei setzte sich einst gegen Separatisten ein und hofierte Trump. Jetzt ist die Strategie eine andere.",
-   "link": "https://www.handelsblatt.com/politik/international/spanien-vor-der-wahl-rechte-vox-distanziert-sich-von-trump/100268861.html",
-   "published": "2026-11-28T09:52:19+00:00",
-   "first_seen": "2026-11-28T11:08:07.204837+00:00",
    "paywall": true
   }
  ]

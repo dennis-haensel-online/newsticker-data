@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-03T08:29:30.297267+00:00",
+ "updated": "2026-12-04T06:55:22.013087+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Technologie: Diese spektakulären Cyberangriffe sind allein in den letzten Monaten passiert",
+   "summary": "Durch den leichten Zugang zu vorgefertigten Hacker-Baukästen rechnen Experten in Zukunft mit deutlich mehr Attacken im Netz. Fälle der jüngsten Vergangenheit könnten Blaupausen sein.",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-das-sind-die-spektakulaersten-ki-cyberangriffe/100274496.html",
+   "published": "2026-12-04T03:00:00+00:00",
+   "first_seen": "2026-12-04T06:55:22.013087+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "IT-Sicherheit: Das gefährlichste Tool des Internets – Wie KI Hackern die Macht über Daten, Konten und Maschinen verleiht",
+   "summary": "Datendiebstahl in fünf Minuten: Mit Software-Baukästen wie Artex können Hacker Cyberangriffe automatisieren – dank Künstlicher Intelligenz. Experten warnen vor KI-Attacken als Massenphänomen.",
+   "link": "https://www.handelsblatt.com/technik/ki/it-sicherheit-das-gefaehrlichste-tool-des-internets/100273222.html",
+   "published": "2026-12-04T03:00:00+00:00",
+   "first_seen": "2026-12-04T06:55:22.013087+00:00",
+   "paywall": true
+  },
   {
    "label": "FAZ",
    "title": "Bürokratieabbau: Bundesregierung kann auch Bürokratieabbau",
@@ -27,15 +45,6 @@
    "link": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anthropic-bremst-entwicklung-burnham-fuerchtet-kontrollverlust/100245205.html",
    "published": "2026-12-01T15:00:00+00:00",
    "first_seen": "2026-12-02T06:20:58.478048+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Überwachungs-Software: Rheinmetalls Angriff auf Palantirs Revier",
-   "summary": "Rheinmetall und die Deutsche Telekom bündeln Satelliten-, Radar- und Mobilfunkdaten in einer deutschen Cloud. Daraus soll ein neues Sicherheitsökosystem entstehen.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/palantir-rheinmetall-und-telekom-planen-deutsche-alternative/100272988.html",
-   "published": "2026-11-28T09:10:00+00:00",
-   "first_seen": "2026-11-28T11:08:07.204837+00:00",
    "paywall": true
   }
  ]
