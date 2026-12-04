@@ -1,7 +1,88 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-04T15:32:36.316167+00:00",
+ "updated": "2026-12-04T22:54:03.137467+00:00",
  "items": [
+  {
+   "label": "FAZ",
+   "title": "Business-Ticker: TSMC investiert weitere 100 Milliarden Dollar in den USA",
+   "summary": "OpenAI schwächelt und heizt KI-Sorgen an +++ Messe München profitiert von Auslandsgeschäft +++ Evonik gibt Wohnungssparte auf +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-tsmc-investiert-weitere-100-milliarden-dollar-in-den-usa-faz-200452404.html",
+   "published": "2026-12-04T21:47:45+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "ChatGPT-Entwickler: US-Berufungsgericht lässt Klage von Nachrichtenportalen gegen OpenAI wieder zu",
+   "summary": "Raw Story und AlterNet werfen ChatGPT-Entwickler OpenAI vor, Quellenangaben für das KI-Training unrechtmäßig aus Artikeln entfernt zu haben. Jetzt konnten sie einen Erfolg erzielen.",
+   "link": "https://www.wiwo.de/unternehmen/it/chatgpt-entwickler-us-berufungsgericht-laesst-klage-von-nachrichtenportalen-gegen-openai-wieder-zu/100275221.html",
+   "published": "2026-12-04T19:32:25+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Ben Buchanan: »Wenn ein Mensch befiehlt, eine Biowaffe zu bauen, wollen wir, dass die Maschine sich weigert«",
+   "summary": "Unter US-Präsident Joe Biden war Ben Buchanan Sonderberater für künstliche Intelligenz. Er sieht enorme Gefahren, aber auch einen Weg, um die Technologie zum Nutzen der Menschheit zu entwickeln.",
+   "link": "https://www.spiegel.de/wirtschaft/ben-buchanan-wenn-ein-mensch-befiehlt-eine-biowaffe-zu-bauen-wollen-wir-dass-die-maschine-sich-weigert-a-bcae5d0d-8de3-4825-a096-22fd9b11b9b7#ref=rss",
+   "published": "2026-12-04T19:05:00+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Dow, S&P 500, Nasdaq: Wall Street schließt im Minus – Nvidia-Aktie fällt",
+   "summary": "An den US-Börsen trübt sich die Stimmung zum Wochenschluss ein. Besonders belasten Anlegerinnen und Anleger Sorgen rund um Künstliche Intelligenz.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-schliesst-im-minus-nvidia-aktie-faellt/100275073.html",
+   "published": "2026-12-04T18:30:00+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Bitcoin-Kurs: Bitcoin fällt – Krypto-Ausverkauf beschleunigt sich",
+   "summary": "Neue KI-Modelle könnten die Sicherheit von Kryptowährungen aushebeln. Anleger sind alarmiert, der Bitcoin sinkt dramatisch. Wieso der Kurs weiter fallen könnte.",
+   "link": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-bitcoin-faellt-unter-50.000-dollar-krypto-ausverkauf-beschleunigt-sich/100274813.html",
+   "published": "2026-12-04T18:29:00+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "US-Börsen: Nvidia-Aktie unter Druck – Huang-Affäre und KI-Sorgen belasten",
+   "summary": "Die Nvidia-Aktie verliert deutlich. Jensen Huangs Affären und ein Dämpfer bei OpenAI verunsichern die Anleger aber auch insgesamt und ziehen den Nasdaq 100 ins Minus.",
+   "link": "https://www.wiwo.de/finanzen/boerse/nvidia-aktie-verliert-9-prozent-huang-affaere-schuert-zweifel/100275202.html",
+   "published": "2026-12-04T16:42:49+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI-Boom: Indien sieht sich als Gewinner der Nvidia-Affäre – doch in der Bevölkerung wächst die Angst",
+   "summary": "Während die USA den Chip-Export nach Südostasien beschränken, bauen Google und Reliance in Indien Rechenzentren für Milliarden. Doch Bauern fürchten um ihre Lebensgrundlage.",
+   "link": "https://www.handelsblatt.com/politik/international/ki-boom-wie-indien-von-der-nvidia-affaere-profitiert/100274794.html",
+   "published": "2026-12-04T15:58:32+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "KI knackt Verschlüsselung: Erst die Krypto-Konten – und morgen Ihr Geld?",
+   "summary": "Können KI-Agenten bald jegliche Verschlüsselungen knacken? Was gestern nach Dystopie klang, gilt heute als reale Gefahr. Im Zentrum der Sorgen steht dabei der Sicherheitsstandard RSA.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/wenn-ki-verschluesselung-bricht-sind-krypto-und-geld-noch-sicher/100275110.html",
+   "published": "2026-12-04T15:50:24+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Aktien: Crash bei Kupfer und Gold als Einstiegschance für Minenwerte?",
+   "summary": "Das Ende des KI-Hypes lässt Kupfer und Gold zeitweise auf den tiefsten Stand seit mehr als einem Jahr fallen – und Minenaktien gleich mit. Sollten Anleger zukaufen oder warten?",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/aktien-crash-bei-kupfer-und-gold-als-einstiegschance-fuer-minenwerte/100271610.html",
+   "published": "2026-12-04T15:30:19+00:00",
+   "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Dow, S&P 500, Nasdaq: Wall Street notiert im Minus – Nvidia-Aktie fällt mehr als acht Prozent",
@@ -820,87 +901,6 @@
    "published": "2026-11-30T16:18:03+00:00",
    "first_seen": "2026-11-30T17:49:17.364456+00:00",
    "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: „Rotation hat sich umgekehrt“: Auf diese Aktien abseits von KI setzen Profi-Investoren jetzt",
-   "summary": "Professionelle US-Anleger müssen vierteljährlich ihre Aktienbestände offenlegen. Das Handelsblatt hat 1000 Fonds ausgewertet – und zeigt, mit welcher neuen Strategie sie derzeit vorgehen.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-auf-diese-aktien-abseits-von-ki-setzen-profi-investoren-derzeit/100271999.html",
-   "published": "2026-11-30T16:15:58+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Business-Ticker: Anthropic verzögert KI-Modell um „mindestens sechs Wochen“",
-   "summary": "Sicherheitsverkehrungen sollen verbessert werden +++ Dangote legt größten Börsengang Afrikas hin +++ Clariant kauft in USA zu +++ Ministerpräsident Lies attackiert Volkswagen im Tarifstreit +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-anthropic-verzoegert-ki-modell-um-mindestens-sechs-wochen-faz-200452404.html",
-   "published": "2026-11-30T15:52:55+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Anthropic verzögert KI-Modell um „mindestens sechs Wochen“",
-   "summary": "Seit Monaten gibt es verstärkte Sorgen, dass KI-Modelle zu mächtig werden könnten. Der Claude-Entwickler Anthropic setzt nun die Entwicklung eines neuen Modells zunächst bis Januar aus.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-anthropic-verzoegert-ki-modell-um-mindestens-sechs-wochen/100273857.html",
-   "published": "2026-11-30T15:37:00+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Geheime Informationen: OpenAI verklagt offenbar Apple",
-   "summary": "OpenAI geht laut einem Medienbericht gerichtlich gegen Apple vor: Der ChatGPT-Entwickler wirft dem iPhone‑Konzern Geheimnisdiebstahl vor.",
-   "link": "https://www.wiwo.de/unternehmen/it/openai-chatgpt-entwickler-reicht-offenbar-gegenklage-gegen-apple-ein/100273852.html",
-   "published": "2026-11-30T15:31:00+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI: Anthropic verschiebt neues KI-Modell wegen Sicherheitsbedenken",
-   "summary": "Kurz nach dem Börsengang muss der KI-Pionier die Veröffentlichung eines neuen Modells um mindestens sechs Wochen verschieben. Gründer Dario Amodei erklärt den Schritt in einem Blogpost.",
-   "link": "https://www.handelsblatt.com/technik/ki-anthropic-verschiebt-neues-ki-modell-wegen-sicherheitsbedenken/100273842.html",
-   "published": "2026-11-30T15:22:24+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Wall Street: Ist der Ausverkauf für dieses Jahr beendet?",
-   "summary": "Starke Black-Friday-Umsätze und eine deutliche Erholung im Technologiesektor machen Anlegern Hoffnung auf eine Jahresendrally. Doch die Unsicherheit rund um künstliche Intelligenz bleibt.",
-   "link": "https://www.handelsblatt.com/audio/wall-street/wall-street-ist-der-ausverkauf-fuer-dieses-jahr-beendet/100273851.html",
-   "published": "2026-11-30T15:12:00+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Wall Street: Anleger kaufen KI-Aktien zurück – Anthropic legt zu",
-   "summary": "Nach dem Ausverkauf der vergangenen Wochen greifen Investoren bei Künstlicher Intelligenz wieder zu. Allerdings könnte der Optimismus wieder von kurzer Dauer sein – wegen Nvidia-Chef Huang.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-anleger-kaufen-ki-aktien-zurueck-anthropic-legt-zu/100273765.html",
-   "published": "2026-11-30T15:07:21+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Autobranche: Accenture übernimmt Mehrheit an VW-Entwicklungstochter IAV",
-   "summary": "VW gibt seine Mehrheit an der krisengeplagten Forschungstochter IAV ab. Künstliche Intelligenz soll bei der Erweiterung in andere Branchen helfen.",
-   "link": "https://www.wiwo.de/unternehmen/auto/vw-entwicklungstochter-accenture-uebernimmt-mehrheit-an-iav/100273787.html",
-   "published": "2026-11-30T14:47:00+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "überlastete Gerichte: Die Justiz braucht KI zur Gegenwehr",
-   "summary": "Ungeprüfte und mit KI generierte Schriftsätze überschwemmen die Gerichte. Die Politik fordert Einschränkungen und schwingt die Gebührenkeule. Dabei wäre jetzt der beste Zeitpunkt, massiv in die Justiz-KI zu investieren.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/ki-schriftsaetze-ueberfluten-gerichte-das-dilemma-der-justiz-201711785.html",
-   "published": "2026-11-30T10:59:56+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
   }
  ]
 }
