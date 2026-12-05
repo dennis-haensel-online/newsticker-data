@@ -1,7 +1,61 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-05T12:58:55.508822+00:00",
+ "updated": "2026-12-05T21:09:37.354140+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Künstliche Intelligenz - MI6-Chefin warnt vor \"potenziell katastrophalen Risiken\"",
+   "summary": "Die Chefin ​des britischen Auslandsgeheimdienstes MI6, Metreweli, hat vor \"potenziell katastrophalen Risiken\" durch Künstliche Intelligenz gewarnt.",
+   "link": "https://www.deutschlandfunk.de/mi6-chefin-warnt-vor-potenziell-katastrophalen-risiken-100.html",
+   "published": "2026-12-05T20:44:50+00:00",
+   "first_seen": "2026-12-05T21:09:37.354140+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: OpenAI und Anthropic beschleunigen Wechsel zu Post-Quanten-Verschlüsselung",
+   "summary": "Die KI-Entwickler wollen die Sicherheitsvorkehrungen für ihre Modelle bis zum Ende der ersten Jahreshälfte 2027 verschärfen. Bei Tests seien Schwachstellen in der Kryptografie entdeckt worden.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-und-anthropic-beschleunigen-wechsel-zu-post-quanten-verschluesselung/100275362.html",
+   "published": "2026-12-05T20:03:56+00:00",
+   "first_seen": "2026-12-05T21:09:37.354140+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Interview: Karsten Wildberger: „Deutschland braucht ein eigenes Zahlungssystem“",
+   "summary": "Der Digitalminister pocht auf ein europäisches KI-Spitzenmodell, warnt vor Abhängigkeit von US-Bezahldiensten – und erklärt, warum aus seiner Sicht nur noch wenige Monate bleiben, um aufzuholen.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/karsten-wildberger-deutschland-braucht-ein-eigenes-zahlungssystem/100274400.html",
+   "published": "2026-12-05T19:02:14+00:00",
+   "first_seen": "2026-12-05T21:09:37.354140+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Youtube prescht vor: Kein Geld mehr für KI-Musik?",
+   "summary": "Komplett KI-generierte Songs sollen auf Youtube keine Tantiemen aus dem Topf mit Abogebühren mehr erhalten. Wie Spotify und Co aktuell mit KI-Musik umgehen – und um welche Dimensionen es eigentlich geht.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/abo-modelle-youtube-verguetet-keine-komplett-ki-generierten-songs-mehr-201745076.html",
+   "published": "2026-12-05T18:34:43+00:00",
+   "first_seen": "2026-12-05T21:09:37.354140+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyber-Sicherheit: MI6-Chefin warnt vor „katastrophalen“ KI-Risiken",
+   "summary": "Auch die britische Geheimdienstchefin Metreweli spricht in einer Rede eine Warnung vor KI aus. Neben KI stelle auch Russland eine Gefahr für Europa dar.",
+   "link": "https://www.wiwo.de/unternehmen/it/cyber-sicherheit-mi6-chefin-warnt-vor-katastrophalen-ki-risiken/100275336.html",
+   "published": "2026-12-05T15:24:00+00:00",
+   "first_seen": "2026-12-05T21:09:37.354140+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Wort des Jahres zu KI-Müll: It's a sloppy, schrotty World",
+   "summary": "„Slopaganda“ heißt das vom Oxford Dictionary ausrerkorene Wort des Jahres. Eine weise Wahl, denn es trifft das politisch-mediale Zeitgefühl punktgenau. mehr...",
+   "link": "https://taz.de/Wort-des-Jahres-zu-KI-Muell/!6231851/",
+   "published": "2026-12-05T14:41:00+00:00",
+   "first_seen": "2026-12-05T21:09:37.354140+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Huang-Affäre - Nvidia verschiebt Quartalsbericht",
@@ -847,60 +901,6 @@
    "published": "2026-12-01T13:08:00+00:00",
    "first_seen": "2026-12-02T06:20:58.478048+00:00",
    "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Fast jeder dritte Personaler stellt keine Berufseinsteiger ein",
-   "summary": "Die Jobsuche wird gerade für junge Menschen immer schwerer, denn Personaler verzichten bei Neueinstellungen vor allem auf Berufseinsteiger. Dabei spielt nicht nur KI eine wichtige Rolle.",
-   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/berufseinsteiger-jobs-einstellungen-100.html",
-   "published": "2026-12-01T12:00:43+00:00",
-   "first_seen": "2026-12-02T06:20:58.478048+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Künstliche Intelligenz: Anthropic muss aufhören, den Weltuntergang zu beschwören",
-   "summary": "Man müsse die KI-Entwicklung verlangsamen, um die Menschheit zu schützen, warnt der Anthropic-Chef immer wieder. Wer glaubte, seine Firma würde als Börsenunternehmen weniger alarmistisch agieren, sieht sich eines Besseren belehrt.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-rsa-verschluesselung-cybersicherheit-dario-amodei-ki-li.3588945",
-   "published": "2026-12-01T10:22:46+00:00",
-   "first_seen": "2026-12-02T06:20:58.478048+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Meckel & Matthes: „Das ist unser Comeback-Moment“ – eine Sonderfolge mit Digitalminister Wildberger",
-   "summary": "In dieser Sonderfolge spricht Sebastian Matthes mit Bundesdigitalminister Karsten Wildberger über Deutschlands Chancen im KI-Zeitalter und seine Vision eines digitalen Staates.",
-   "link": "https://www.handelsblatt.com/audio/meckel-und-matthes/meckel-matthes-das-ist-unser-comeback-moment-eine-sonderfolge-mit-digitalminister-wildberger/100273926.html",
-   "published": "2026-12-01T07:39:07+00:00",
-   "first_seen": "2026-12-01T08:08:08.809767+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Warum sich KI nur schwer kontrollieren lässt",
-   "summary": "Die Fortschritte bei Künstlicher Intelligenz sind rasant. Das wirft Fragen nach Kontrolle und Regulierung auf. Die Branche setzt dabei vor allem auf Selbstregulierung. Wie effektiv ist das? Von L.-M. Hiltscher.",
-   "link": "https://www.tagesschau.de/wirtschaft/digitales/ki-regulierung-grenzen-100.html",
-   "published": "2026-12-01T07:04:17+00:00",
-   "first_seen": "2026-12-01T08:08:08.809767+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Der KI-König wird verhört",
-   "summary": "Jensen Huang ist zurück - und muss heute vor dem US-Kongress aussagen. Kann er die Wut dort besänftigen?",
-   "link": "https://www.zdfheute.de/briefing/jensen-huang-nvidia-anhoerungen-neuhann-zdfheute-update-100.html",
-   "published": "2026-12-01T05:51:00+00:00",
-   "first_seen": "2026-12-01T08:08:08.809767+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Nikkei, Topix, Hang Seng: Asiens Börsen trotz Wall-Street-Gewinnen uneinheitlich",
-   "summary": "Im Fokus der asiatischen Anleger steht die Geldpolitik der US-Notenbank. Auch eine möglicherweise stärkere Regulierung des KI-Sektors nach den Midterms verunsichert.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-hang-seng-asiens-boersen-trotz-wall-street-gewinnen-uneinheitlich/100273952.html",
-   "published": "2026-12-01T04:49:03+00:00",
-   "first_seen": "2026-12-01T08:08:08.809767+00:00",
-   "paywall": true
   }
  ]
 }
