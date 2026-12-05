@@ -1,7 +1,25 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-04T22:54:03.137467+00:00",
+ "updated": "2026-12-05T03:58:44.975970+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Bundesparteitag: Grüne beraten zu Wachstum und Rente - Spitze vor Wiederwahl",
+   "summary": "Arbeiten, bis eine Seite Schluss machen will: Die Grünen wollen den Übergang in den Ruhestand neu regeln und ihren Parteivorstand neu wählen. Beim Personal werden keine Überraschungen erwartet.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundesparteitag-gruene-beraten-zu-wachstum-und-rente-spitze-vor-wiederwahl/100275252.html",
+   "published": "2026-12-05T01:33:57+00:00",
+   "first_seen": "2026-12-05T03:58:44.975970+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Davos - EZB-Chefin Lagarde übernimmt Spitze von Weltwirtschaftsforum",
+   "summary": "Die scheidende EZB-Präsidentin Lagarde soll den Vorsitz des Weltwirtschaftsforums in Davos übernehmen.",
+   "link": "https://www.deutschlandfunk.de/ezb-chefin-lagarde-uebernimmt-spitze-von-weltwirtschaftsforum-108.html",
+   "published": "2026-12-05T00:06:58+00:00",
+   "first_seen": "2026-12-05T03:58:44.975970+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Davos - EZB-Chefin Lagarde übernimmt Spitze von Weltwirtschaftsforum",
@@ -18,6 +36,15 @@
    "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-stuerzt-unter-die-50.000-dollar-marke/27382428.html",
    "published": "2026-12-04T18:13:00+00:00",
    "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Bitcoin-Kurs aktuell: Kurs gibt in der Nacht weiter nach – Bitcoin stürzt unter die 44.000-Dollar-Marke",
+   "summary": "Die US-Inflation stieg im Oktober um 0,4 Prozent zum Vormonat. Experten hatten mit 0,3 Prozent gerechnet. Der Bitcoin-Kurs gibt nach.",
+   "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-stuerzt-schlagartig-unter-die-44.000-dollar-marke/27382428.html",
+   "published": "2026-12-04T18:13:00+00:00",
+   "first_seen": "2026-12-05T03:58:44.975970+00:00",
    "paywall": true
   },
   {
@@ -719,33 +746,6 @@
    "summary": "In Deutschland und mehreren Euro-Ländern fällt die Inflation im November, teils stärker als erwartet. Die EZB dürfte das aber kaum von ihren Absichten zum Zinskurs abhalten.",
    "link": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-kaum-noch-zweifel-an-leitzinserhoehung-trotz-sinkender-inflation/100271251.html",
    "published": "2026-11-30T14:24:59+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Statistisches Bundesamt: Inflation bei 2,6 Prozent",
-   "summary": "Derzeit entlastet der Tankrabatt die Verbraucherinnen und Verbraucher. Aber was, wenn der kommendes Jahr wegfällt?",
-   "link": "https://www.sueddeutsche.de/wirtschaft/inflation-preise-tankrabatt-statistisches-bundesamt-li.3588522",
-   "published": "2026-11-30T13:50:40+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Inflation in Deutschland schwächt sich weiter ab",
-   "summary": "Dank des Tankrabatts hat der Inflationsdruck ​in Deutschland im November ‌erneut nachgelassen. Waren und Dienstleistungen verteuerten sich nur noch um 2,6 ​Prozent im Vergleich zum Vorjahresmonat.",
-   "link": "https://www.spiegel.de/wirtschaft/statistisches-bundesamt-inflationsrate-sinkt-im-november-dank-tankrabatt-auf-2-6-prozent-a-3a828485-5924-442a-8b8d-e64b0eacd49b#ref=rss",
-   "published": "2026-11-30T13:30:00+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Inflation: Inflationsrate im November sinkt auf 2,6 Prozent",
-   "summary": "Die Inflation in Deutschland hat im November ​erneut nachgelassen. Waren und Dienstleistungen verteuerten sich nur noch um 2,6 Prozent im Vergleich zum Vorjahresmonat.",
-   "link": "https://www.zeit.de/wirtschaft/2026-11/inflationsrate-deutschland-verbraucherpreise-statistisches-bundesamt",
-   "published": "2026-11-30T13:12:47+00:00",
    "first_seen": "2026-11-30T17:49:17.364456+00:00",
    "paywall": true
   }

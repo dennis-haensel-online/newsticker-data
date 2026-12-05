@@ -1,6 +1,6 @@
 {
  "id": "wg12iw-bpe18",
- "updated": "2026-12-04T22:54:03.137467+00:00",
+ "updated": "2026-12-05T03:58:44.975970+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -27,6 +27,15 @@
    "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-stuerzt-unter-die-50.000-dollar-marke/27382428.html",
    "published": "2026-12-04T18:13:00+00:00",
    "first_seen": "2026-12-04T22:54:03.137467+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Bitcoin-Kurs aktuell: Kurs gibt in der Nacht weiter nach – Bitcoin stürzt unter die 44.000-Dollar-Marke",
+   "summary": "Die US-Inflation stieg im Oktober um 0,4 Prozent zum Vormonat. Experten hatten mit 0,3 Prozent gerechnet. Der Bitcoin-Kurs gibt nach.",
+   "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-stuerzt-schlagartig-unter-die-44.000-dollar-marke/27382428.html",
+   "published": "2026-12-04T18:13:00+00:00",
+   "first_seen": "2026-12-05T03:58:44.975970+00:00",
    "paywall": true
   },
   {
@@ -422,33 +431,6 @@
    "summary": "Um den hohen Preisen an deutschen Tankstellen nicht tatenlos zuzusehen, will die Regierung künftig per Formel Höchstpreise festlegen. Klingt gut – doch bewirken wird es so gut wie nichts. Wenn es nicht sogar schadet.",
    "link": "https://www.sueddeutsche.de/wirtschaft/spritpreisdeckel-benzinpreis-dieselpreis-bundesregierung-kommentar-li.3588276",
    "published": "2026-11-30T14:03:31+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Statistisches Bundesamt: Inflation bei 2,6 Prozent",
-   "summary": "Derzeit entlastet der Tankrabatt die Verbraucherinnen und Verbraucher. Aber was, wenn der kommendes Jahr wegfällt?",
-   "link": "https://www.sueddeutsche.de/wirtschaft/inflation-preise-tankrabatt-statistisches-bundesamt-li.3588522",
-   "published": "2026-11-30T13:50:40+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Inflation in Deutschland schwächt sich weiter ab",
-   "summary": "Dank des Tankrabatts hat der Inflationsdruck ​in Deutschland im November ‌erneut nachgelassen. Waren und Dienstleistungen verteuerten sich nur noch um 2,6 ​Prozent im Vergleich zum Vorjahresmonat.",
-   "link": "https://www.spiegel.de/wirtschaft/statistisches-bundesamt-inflationsrate-sinkt-im-november-dank-tankrabatt-auf-2-6-prozent-a-3a828485-5924-442a-8b8d-e64b0eacd49b#ref=rss",
-   "published": "2026-11-30T13:30:00+00:00",
-   "first_seen": "2026-11-30T17:49:17.364456+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Inflation: Inflationsrate im November sinkt auf 2,6 Prozent",
-   "summary": "Die Inflation in Deutschland hat im November ​erneut nachgelassen. Waren und Dienstleistungen verteuerten sich nur noch um 2,6 Prozent im Vergleich zum Vorjahresmonat.",
-   "link": "https://www.zeit.de/wirtschaft/2026-11/inflationsrate-deutschland-verbraucherpreise-statistisches-bundesamt",
-   "published": "2026-11-30T13:12:47+00:00",
    "first_seen": "2026-11-30T17:49:17.364456+00:00",
    "paywall": true
   }
