@@ -1,7 +1,43 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-06T02:53:20.283306+00:00",
+ "updated": "2026-12-06T11:10:40.702895+00:00",
  "items": [
+  {
+   "label": "taz",
+   "title": "Wahlergebnis in Spanien: Aus für Europas letzte linke Bastion",
+   "summary": "Das Ende von Pedro Sánchez ist schwer zu fassen. Mit seiner Politik, die dem Land wirtschaftliches Wachstum brachte, ist es nicht zu erklären. mehr...",
+   "link": "https://taz.de/Wahlergebnis-in-Spanien/!6231869/",
+   "published": "2026-12-06T09:49:00+00:00",
+   "first_seen": "2026-12-06T11:10:40.702895+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Umweltschutz: Per Monatsabo den Regenwald retten",
+   "summary": "Ein Münchner Start-up verkauft mit einem innovativen Ansatz Regenwald-Schutzgebiete in Peru. Aber was mit dem Geld genau passiert, ist ziemlich undurchsichtig. Und wie nachhaltig ist das Ganze überhaupt?",
+   "link": "https://www.sueddeutsche.de/projekte/artikel/wirtschaft/start-up-schutz-regenwald-amazonas-peru-e527728/",
+   "published": "2026-12-06T09:09:00+00:00",
+   "first_seen": "2026-12-06T11:10:40.702895+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Wirtschaftspolitik: Dachdeckermeister Dittrich verpackt seine Grünen-Kritik in ein Sandwich",
+   "summary": "Die Grünen setzen beim Bundesparteitag auf Wachstum, Bürokratieabbau – und eine Vermögensteuer. Handwerkspräsident Jörg Dittrich ist mit manchem davon uneins.",
+   "link": "https://www.wiwo.de/politik/deutschland/gruenen-parteitag-handwerkspraesident-warnt-vor-vermoegensteuer/100275334.html",
+   "published": "2026-12-06T08:00:00+00:00",
+   "first_seen": "2026-12-06T11:10:40.702895+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Konjunkturprognose: Deutsche Exporte steuern 2026 auf Rekord zu",
+   "summary": "Deutschen Unternehmen winkt dieses Jahr ein historisch starkes Geschäft im Ausland. Vor allem der heimische Kontinent erweist sich als Säule. Aber auch mit den USA unter Trump läuft es wieder besser.",
+   "link": "https://www.wiwo.de/politik/konjunktur/prognose-saeule-europa-deutsche-exporte-steuern-2026-auf-rekord-zu/100275388.html",
+   "published": "2026-12-06T04:00:05+00:00",
+   "first_seen": "2026-12-06T11:10:40.702895+00:00",
+   "paywall": true
+  },
   {
    "label": "ZDF",
    "title": "Brantner: Grüne wollen \"nach innen alle Kräfte befreien\"",
@@ -666,51 +702,6 @@
    "link": "https://www.spiegel.de/wirtschaft/christine-lagarde-soll-praesidentin-des-weltwirtschaftsforums-werden-a-a730a82f-3603-48ad-b14c-6249108eb38d#ref=rss",
    "published": "2026-12-01T13:46:00+00:00",
    "first_seen": "2026-12-02T06:20:58.478048+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Davos: Christine Lagarde wechselt zum Weltwirtschaftsforum",
-   "summary": "Lange war darüber spekuliert worden: Ende dieser Woche nun soll die Noch-Präsidentin der Europäischen Zentralbank (EZB) offiziell zur neuen Chefin des Forums in Davos gewählt werden.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/wef-2027-christine-lagarde-weltwirtschaftsforum-davos-ezb-li.3589049",
-   "published": "2026-12-01T13:25:34+00:00",
-   "first_seen": "2026-12-02T06:20:58.478048+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "World Economic Forum: EZB-Chefin Lagarde soll Vorsitzende des Weltwirtschaftsforums werden",
-   "summary": "Im Februar gibt Lagarde ihren Posten als EZB-Chefin auf. Laut F.A.Z.-Informationen soll sie am Freitag an die Spitze des Weltwirtschaftsforums gewählt werden.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/ezb-chefin-lagarde-soll-vorsitzende-des-wef-werden-201734229.html",
-   "published": "2026-12-01T13:09:12+00:00",
-   "first_seen": "2026-12-02T06:20:58.478048+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Inflation im Euroraum fällt auf 3,7 Prozent",
-   "summary": "Die Inflation in der Eurozone ist im November gesunken. Trotz eines leichten Rückgangs bleibt die Teuerung hoch und dürfte im Dezember für eine Zinserhöhung der Europäischen Zentralbank sorgen.",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/inflation-eurozone-november-100.html",
-   "published": "2026-12-01T11:17:37+00:00",
-   "first_seen": "2026-12-02T06:20:58.478048+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Aufweichung der Klimaziele - Bayerns umstrittenes neues Klimagesetz tritt in Kraft",
-   "summary": "In Bayern tritt heute ein umstrittenes Klimaschutzgesetz in Kraft.",
-   "link": "https://www.deutschlandfunk.de/bayerns-umstrittenes-neues-klimagesetz-tritt-in-kraft-100.html",
-   "published": "2026-12-01T08:02:44+00:00",
-   "first_seen": "2026-12-01T08:08:08.809767+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wirtschaft - Verbraucherpreise im November voraussichtlich um 2,6 Prozent gestiegen",
-   "summary": "Die Inflation hat im November weiter nachgelassen.",
-   "link": "https://www.deutschlandfunk.de/verbraucherpreise-im-november-voraussichtlich-um-2-6-prozent-gestiegen-112.html",
-   "published": "2026-12-01T08:02:44+00:00",
-   "first_seen": "2026-12-01T08:08:08.809767+00:00",
    "paywall": false
   }
  ]
