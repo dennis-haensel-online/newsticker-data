@@ -1,7 +1,43 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-07T01:37:21.972445+00:00",
+ "updated": "2026-12-07T10:45:20.367803+00:00",
  "items": [
+  {
+   "label": "tagesschau",
+   "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
+   "summary": "Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm. Die Produktion wurde weltweit gestoppt, die wirtschaftlichen Folgen sind aktuell nicht absehbar. Das setzt auch die Aktie unter Druck.",
+   "link": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
+   "published": "2026-12-07T08:08:11+00:00",
+   "first_seen": "2026-12-07T10:45:20.367803+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
+   "summary": "Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/suedkorea-cyberangriff-lg-stoppt-weltweite-batterieproduktion/100275514.html",
+   "published": "2026-12-07T07:27:00+00:00",
+   "first_seen": "2026-12-07T10:45:20.367803+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Elektromobilität: Batteriehersteller LG stoppt nach Cyberangriff Produktion weltweit",
+   "summary": "LG Energy Solution wurde Ziel eines Hackerangriffs. Der Batteriehersteller stellte daraufhin die Produktion in allen Werken weltweit ein und schaltete Netzwerksysteme ab.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/lg-energy-solution-cyberangriff-produktion-stopp-tesla-gxe",
+   "published": "2026-12-07T06:04:40+00:00",
+   "first_seen": "2026-12-07T10:45:20.367803+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "LG stoppt wegen Cyberangriffs weltweit Batterieproduktion",
+   "summary": "Netzwerksysteme ‌vorsorglich abgeschaltet: Nach einem Cyberangriff hat LG Energy Solution seine Produktion gestoppt. Von möglichen Lieferausfällen sind viele namhafte Elektroautohersteller betroffen.",
+   "link": "https://www.spiegel.de/wirtschaft/lg-stoppt-wegen-cyberangriffs-weltweit-batterieproduktion-a-e2b8ee2f-6632-4071-aa71-9326a5167154#ref=rss",
+   "published": "2026-12-07T05:41:00+00:00",
+   "first_seen": "2026-12-07T10:45:20.367803+00:00",
+   "paywall": false
+  },
   {
    "label": "taz",
    "title": "Uganda trauert um seinen Musikstar: Karma Karma Chameleone",
