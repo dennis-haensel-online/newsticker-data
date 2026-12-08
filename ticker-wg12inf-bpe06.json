@@ -1,7 +1,52 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-08T00:12:13.413448+00:00",
+ "updated": "2026-12-08T11:29:21.733290+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Geklaute Daten: Nestlé untersucht möglichen Hackerangriff",
+   "summary": "Beim weltgrößten Nahrungsmittelkonzern sollen interne Daten gestohlen worden sein. Laut einem Bericht fordern die Täter 80 Millionen Dollar – Nestlé äußert sich dazu nicht.",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/hackerangriff-nestle-untersucht-moegliche-cyberattacke/100275968.html",
+   "published": "2026-12-08T10:08:04+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Wettbewerbsaufsicht: EU reguliert Cloud-Dienste von Amazon und Microsoft strenger",
+   "summary": "Vom Einzelhandel bis zum öffentlichen Dienst – vieles hängt in Europa von einigen wenigen IT-Dienstleistern ab. Für zwei von ihnen gelten künftig striktere EU-Vorgaben.",
+   "link": "https://www.wiwo.de/politik/europa/wettbewerb-eu-reguliert-cloud-dienste-von-amazon-und-microsoft-strenger/100275938.html",
+   "published": "2026-12-08T09:50:00+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Wettbewerbsaufsicht: EU reguliert Cloud-Dienste von Amazon und Microsoft strenger",
+   "summary": "Vom Einzelhandel bis zum öffentlichen Dienst: Vieles hängt in Europa von einigen wenigen IT-Dienstleistern ab. Für zwei von ihnen gelten künftig striktere EU-Vorgaben.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/eu-kommission-cloud-dienste-amazon-microsoft-wettbewerbsaufsicht-li.3592726",
+   "published": "2026-12-08T09:27:51+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyberangriffe auf Unternehmen: Machen KI und Industrie 4.0 Unternehmen angreifbar?",
+   "summary": "Der Batteriehersteller LG Energy muss seine Fabriken nach einem Cyberangriff stilllegen. Worauf Unternehmen bei der Digitalisierung achten müssen.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/cyberangriffe-auf-unternehmen-machen-ki-und-industrie-4.0-unternehmen-angreifbar/100275633.html",
+   "published": "2026-12-08T06:30:00+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Erneut Hackerangriffe auf große Unternehmen",
+   "summary": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+   "published": "2026-12-08T00:48:33+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": false
+  },
   {
    "label": "WiWo",
    "title": "Größter Rückversicherer: Munich Re nimmt nach Cyberangriff Systeme vom Netz",

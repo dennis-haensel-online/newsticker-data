@@ -1,7 +1,61 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-08T00:12:13.413448+00:00",
+ "updated": "2026-12-08T11:29:21.733290+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Geklaute Daten: Nestlé untersucht möglichen Hackerangriff",
+   "summary": "Beim weltgrößten Nahrungsmittelkonzern sollen interne Daten gestohlen worden sein. Laut einem Bericht fordern die Täter 80 Millionen Dollar – Nestlé äußert sich dazu nicht.",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/hackerangriff-nestle-untersucht-moegliche-cyberattacke/100275968.html",
+   "published": "2026-12-08T10:08:04+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI-Jobmarkt: Forscher, Entwickler und geschulte Anwender – in diesen Branchen können Sie mit KI-Kenntnissen punkten",
+   "summary": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-wo-fachkraefte-mit-ki-kompetenz-derzeit-besonders-gefragt-sind/100251207.html",
+   "published": "2026-12-08T09:43:00+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "KI-Chatbot Grok: »New York Times« verklagt Musk-Konzern wegen KI-Training",
+   "summary": "Die »New York Times« zieht wegen möglicher Urheberrechtsverstöße beim KI-Chatbot Grok vor Gericht. Der Chatbot sei ohne Erlaubnis mit Zeitungsartikeln gefüttert worden.",
+   "link": "https://www.zeit.de/digital/2026-12/new-york-times-grok-ki-elon-musk-klage",
+   "published": "2026-12-08T07:59:52+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyberangriffe auf Unternehmen: Machen KI und Industrie 4.0 Unternehmen angreifbar?",
+   "summary": "Der Batteriehersteller LG Energy muss seine Fabriken nach einem Cyberangriff stilllegen. Worauf Unternehmen bei der Digitalisierung achten müssen.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/cyberangriffe-auf-unternehmen-machen-ki-und-industrie-4.0-unternehmen-angreifbar/100275633.html",
+   "published": "2026-12-08T06:30:00+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
+   "summary": "Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
+   "published": "2026-12-08T05:00:07+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "Erneut Hackerangriffe auf große Unternehmen",
+   "summary": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
+   "published": "2026-12-08T00:48:33+00:00",
+   "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Oberlandesgericht - KI kann keinen Anwalt ersetzen",
@@ -845,60 +899,6 @@
    "summary": "Nach kräftigen Gewinnen folgte der Einbruch: Neue Zweifel am Geschäftsmodell von OpenAI haben den südkoreanischen Aktienmarkt erschüttert. Die Volkswirtschaft hängt stark vom KI-Sektor ab.",
    "link": "https://www.handelsblatt.com/politik/deutschland/aktienmaerkte-ki-sorgen-schicken-suedkoreas-boerse-auf-talfahrt/100275006.html",
    "published": "2026-12-04T06:39:51+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: KI-Firma Anthropic rückt in Nasdaq 100 auf",
-   "summary": "Der Kurs der Anthropic-Aktie hat seit dem Börsengang im November zugelegt. Die Aufnahme in den Nasdaq 100 erfolgt noch in diesem Jahr.",
-   "link": "https://www.wiwo.de/unternehmen/it/anthropic-ki-firma-rueckt-in-nasdaq-100-auf/100274997.html",
-   "published": "2026-12-04T05:40:06+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Nikkei, Topix, CSI 300: Asiens Börsen im Minus – KI-Sorgen und Warten auf US-Jobdaten belasten",
-   "summary": "Vor der Veröffentlichung der wichtigen US-Arbeitsmarktdaten agieren Anleger vorsichtig. In Japan bremst zudem die Aussicht auf eine Zinserhöhung der Bank of Japan die Kauflaune.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-im-minus-ki-sorgen-und-warten-auf-us-jobdaten-belasten/100274981.html",
-   "published": "2026-12-04T04:29:11+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cybersicherheit: Bankenverband warnt: KI macht Betrüger schneller",
-   "summary": "Mehr als ein Drittel der Befragten hatte in den vergangenen ein bis zwei Jahren mit Online-Betrug zu tun. Der Bankenverband warnt vor einer neuen Dynamik durch KI – was das für Verbraucher bedeutet.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/cybersicherheit-bankenverband-warnt-ki-macht-betrueger-schneller/100274961.html",
-   "published": "2026-12-04T03:30:08+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Börse: KI-Firma Anthropic rückt in Nasdaq 100 auf",
-   "summary": "Erst im November ist das Unternehmen an die Börse gegangen. Mit dem Aufstieg an die Technologiebörse folgt es anderen großen Tech-Firmen wie SpaceX. Ein Kursanstieg ist aber nicht garantiert.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/boerse-ki-firma-anthropic-rueckt-in-nasdaq-100-auf/100274952.html",
-   "published": "2026-12-04T03:10:58+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Technologie: Diese spektakulären Cyberangriffe sind allein in den letzten Monaten passiert",
-   "summary": "Durch den leichten Zugang zu vorgefertigten Hacker-Baukästen rechnen Experten in Zukunft mit deutlich mehr Attacken im Netz. Fälle der jüngsten Vergangenheit könnten Blaupausen sein.",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-das-sind-die-spektakulaersten-ki-cyberangriffe/100274496.html",
-   "published": "2026-12-04T03:00:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Kapitalismus: „Den Regierungen fehlt es extrem an Mut“",
-   "summary": "Die Ökonomin Mariana Mazzucato über eine bessere Form des Kapitalismus, fähige Staaten und den klügsten Umgang mit KI. Modellhaft für sie: just ein Institut aus Deutschland.",
-   "link": "https://www.handelsblatt.com/politik/konjunktur/kapitalismus-den-regierungen-fehlt-es-extrem-an-mut/100274260.html",
-   "published": "2026-12-04T03:00:00+00:00",
    "first_seen": "2026-12-04T06:55:22.013087+00:00",
    "paywall": true
   }
