@@ -1,7 +1,79 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-08T11:29:21.733290+00:00",
+ "updated": "2026-12-08T22:49:09.080365+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Cybersicherheit: Anthropic schränkt KI-Nutzung zum Knacken von Verschlüsselungen ein",
+   "summary": "Der KI-Entwickler Anthropic verschärft seine Schutzmaßnahmen. Seine Modelle Claude dürfen nicht mehr zum Entwickeln von Methoden gegen Verschlüsselungen dienen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/cybersicherheit-anthropic-schraenkt-ki-nutzung-zum-knacken-von-verschluesselungen-ein/100276153.html",
+   "published": "2026-12-08T19:52:32+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Künstliche Intelligenz: Wie Logistiker bei Datenzentren mitverdienen",
+   "summary": "Kühne + Nagel, DSV und DHL wetteifern um Fracht für neue Rechenzentren. Die Profite der Logistiker sind so groß wie die Risiken.",
+   "link": "https://www.wiwo.de/unternehmen/dienstleister/kuehne-nagel-dhl-und-co.-wie-logistiker-bei-datenzentren-mitverdienen/100274488.html",
+   "published": "2026-12-08T19:51:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Fed-Zinsentscheid: Experten rechnen mit Leitzins-Erhöhung der Fed",
+   "summary": "Hohe Energiepreise und andauernde Investitionen in KI heizten die Inflation zuletzt weiter an. Experten sind sich einig, dass die US-Notenbank daher den Zins erhöhen wird.",
+   "link": "https://www.wiwo.de/politik/deutschland/fed-zinsentscheid-experten-rechnen-mit-leitzins-erhoehung-der-fed/100276137.html",
+   "published": "2026-12-08T19:10:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Das Meme wird 50: Clockwork Orangenkuchen",
+   "summary": "KI-generierte Backvideos verbreiten sich 50 Jahre nach Erfindung des Begriffs „Meme“ im Sinne des Wortschöpfers: wie zufällige Mutationen, ohne Kreativität. mehr...",
+   "link": "https://taz.de/Das-Meme-wird-50/!6236973/",
+   "published": "2026-12-08T18:30:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Streit mit EU-Kommission: Apple-Chef: Wollen KI-Siri für alle verfügbar machen",
+   "summary": "Apples neue Siri-Assistenzsoftware mit KI ist in der EU wegen eines Streits mit Brüssel nicht verfügbar. Konzernchef John Ternus macht deutlich, dass die Firma an ihren Grundsätzen festhält.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/streit-mit-eu-kommission-apple-chef-wollen-ki-siri-fuer-alle-verfuegbar-machen/100276146.html",
+   "published": "2026-12-08T17:46:18+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: Eine „Katastrophe“ verhindern: Microsoft-Präsident Brad Smith legt Aktionsplan gegen KI-Risiken vor",
+   "summary": "Die KI-Entwicklung schreite schneller voran als die Fähigkeit der Staaten, die Sicherheit der Bevölkerung zu gewährleisten, warnt der Tech-Manager – und entwirft einen Plan zur Gegenwehr.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/ki-microsoft-praesident-brad-smith-legt-aktionsplan-gegen-ki-risiken-vor/100275438.html",
+   "published": "2026-12-08T17:33:34+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "CDU reagiert nicht auf Skandalwahl: Merz will mit Sachsen-Anhalt nichts zu tun haben",
+   "summary": "Erstmals nach 1945 wird ein Rechtsextremer zum Ministerpräsidenten gewählt. Und der Bundeskanzler? Meldet sich mit einem Video, das nach KI riecht. mehr...",
+   "link": "https://taz.de/CDU-reagiert-nicht-auf-Skandalwahl/!6236979/",
+   "published": "2026-12-08T16:11:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
+   "summary": "KI erhöht die Gefahren für die Finanzbranche: Hacker attackieren zwei deutsche Start-ups. Auch Munich Re registriert einen Angriff – und reagiert drastisch.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
+   "published": "2026-12-08T15:48:53+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Geklaute Daten: Nestlé untersucht möglichen Hackerangriff",
@@ -802,105 +874,6 @@
    "published": "2026-12-04T13:46:29+00:00",
    "first_seen": "2026-12-04T15:32:36.316167+00:00",
    "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Christian Klein: »Über Menschen entscheiden bei uns Menschen«",
-   "summary": "SAP-Chef Christian Klein muss Europas größten Softwarekonzern im KI-Zeitalter neu erfinden. Ein Gespräch über die Angst seiner Mitarbeiter und Einsamkeit an der Spitze",
-   "link": "https://www.zeit.de/2026/52/christian-klein-sap-ki-unternehmen-stellenabbau",
-   "published": "2026-12-04T13:08:59+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Technologie: Liebt die Maschinen, auch wenn sie euch Angst machen",
-   "summary": "Künstliche Intelligenz löst bei manchen Panik aus. Doch wer wirklich etwas für die Menschen tun will, muss Technologie als das sehen, was sie immer war: die Zukunft der Menschheit.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/kuenstliche-intelligenz-rechenzentren-technologie-essay-ki-li.3568775",
-   "published": "2026-12-04T13:00:49+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Lauterbach über KI: \"Technisch komplett abgehängt\"",
-   "summary": "Karl Lauterbach warnt bei \"maybrit illner“ vor dem Tempo der KI-Entwicklung. Gängige Verschlüsselungsverfahren können früher geknackt werden. Die Sicherheitsfolgen seien unklar.",
-   "link": "https://www.zdfheute.de/video/politik-illner-lauterbach-ki-100.html",
-   "published": "2026-12-04T12:26:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Umweltfolgen von KI-Rechenzentren: Schädlich fürs Klima und gefährlich fürs Grundwasser",
-   "summary": "Deutschland will KI-Souveränität und plant deshalb, massenhaft Rechenzentren zu bauen. Umweltorganisationen warnen vor den Umweltfolgen. mehr...",
-   "link": "https://taz.de/Geplante-KI-Rechenzentren-in-Deutschland-Gefaehrlich-fuers-Grundwasser/!6235661/",
-   "published": "2026-12-04T11:32:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Jugendtrainer und Diskriminierung: Jens Härtel ist zurück",
-   "summary": "Ein Jugendtrainer äußert sich rassistisch und homophob, nach kurzer Auszeit darf er zurückkehren. Der Fall zeigt Fortschritte und Strukturprobleme im Fußball. mehr...",
-   "link": "https://taz.de/Jugendtrainer-und-Diskriminierung/!6231836/",
-   "published": "2026-12-04T11:30:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Bitcoin-Kurs: Fällt der Bitcoin unter 50.000 Dollar? Der Krypto-Ausverkauf beschleunigt sich",
-   "summary": "Neue KI-Modelle könnten die Sicherheit von Kryptowährungen aushebeln. Anleger sind alarmiert, der Bitcoin sinkt dramatisch. Wieso der Kurs weiter fallen könnte.",
-   "link": "https://www.wiwo.de/finanzen/geldanlage/bitcoin-kurs-faellt-bitcoin-unter-50.000-dollar-krypto-crash-beschleunigt-sich/100274813.html",
-   "published": "2026-12-04T11:15:38+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "KI für den Bau: Der erste Bauroboter der Welt macht sich bereit",
-   "summary": "Ist das der „beste Bauarbeiter“ der Welt? Der KI-gestützte Montageroboter von All3 soll der Bauwirtschaft einen Produktivitätsschub geben. Nächstes Jahr wird er in Deutschland zum ersten Mal zum Einsatz kommen.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/bauroboter-mantis-ki-gesteuerter-helfer-soll-arbeitskosten-um-75-prozent-senken-accg-201740952.html",
-   "published": "2026-12-04T10:23:23+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Business-Ticker: OpenAI schwächelt und heizt KI-Sorgen an",
-   "summary": "Messe München profitiert von Auslandsgeschäft +++ Evonik gibt Wohnungssparte auf +++ US-Konzerne wollen neue Digitalverschlüsselung, BSI fordert das auch +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-open-ai-schwaechelt-und-heizt-tech-sorgen-an-faz-200452404.html",
-   "published": "2026-12-04T08:23:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Trump rückt von Jensen Huang ab",
-   "summary": "US-Präsident Trump stützte den umstrittenen Nvidia-Chef Huang nach seinen Affären - doch nun geht er auf Distanz. Hintergrund ist der Export hochmoderner KI-Chips nach China.",
-   "link": "https://www.zdfheute.de/politik/ausland/trump-nvidia-chef-huang-distanz-100.html",
-   "published": "2026-12-04T07:17:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Taste zum Ausschalten: China will Schutz vor emotionaler Abhängigkeit von Robotern",
-   "summary": "Menschenähnliche Roboter dringen in immer mehr Alltagsbereiche in China vor. Peking sieht darin eine Gefahr. Die Regierung will den Roboterfirmen nun neue Richtlinien vorgeben.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/taste-zum-ausschalten-china-will-schutz-vor-emotionaler-abhaengigkeit-von-robotern/100275007.html",
-   "published": "2026-12-04T06:40:53+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Aktienmärkte: KI-Sorgen schicken Südkoreas Börse auf Talfahrt",
-   "summary": "Nach kräftigen Gewinnen folgte der Einbruch: Neue Zweifel am Geschäftsmodell von OpenAI haben den südkoreanischen Aktienmarkt erschüttert. Die Volkswirtschaft hängt stark vom KI-Sektor ab.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/aktienmaerkte-ki-sorgen-schicken-suedkoreas-boerse-auf-talfahrt/100275006.html",
-   "published": "2026-12-04T06:39:51+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
   }
  ]
 }

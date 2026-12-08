@@ -1,7 +1,115 @@
 {
  "id": "wg12iw-bpe07",
- "updated": "2026-12-08T11:29:21.733290+00:00",
+ "updated": "2026-12-08T22:49:09.080365+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Newsblog zu Sachsen-Anhalt - Merz gratuliert Siegmund und betont Bedeutung von Bund-Länder-Kooperation",
+   "summary": "Wir schließen nun unsere Berichterstattung über das Newsblog.",
+   "link": "https://www.deutschlandfunk.de/merz-gratuliert-siegmund-und-betont-bedeutung-von-bund-laender-kooperation-100.html",
+   "published": "2026-12-08T20:48:58+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Die Russlandgeschäfte der Deutschen Bank",
+   "summary": "Jahrelang verdient die Deutsche Bank Millionen mit russischen Oligarchen und Konzernen – obwohl intern immer wieder vor den Risiken des Putin-Systems gewarnt wird.",
+   "link": "https://www.zdfheute.de/video/frontal/inside-deutsche-bank-fragwuerdige-russland-geschaefte-100.html",
+   "published": "2026-12-08T20:00:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Konzernumbau: Volkswagen korrigiert Prognose erneut",
+   "summary": "Der Verkauf des Motorenbauers Everllence spült wohl noch in diesem Jahr Milliarden in die VW-Kassen. Die kann der Konzern an anderer Stelle gut gebrauchen: Denn beim Stellenabbau ist Tempo angesagt.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/konzernumbau-volkswagen-korrigiert-prognose-erneut/100276149.html",
+   "published": "2026-12-08T19:55:12+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Autoindustrie: Volkswagen will kurzfristig rund 7500 Stellen abbauen und senkt die Umsatzprognose für 2026",
+   "summary": "Der Konzern beschleunigt den Personalabbau vor allem bei der Kernmarke VW und bei Audi. Der erwartete Verkauf der Everllence-Mehrheit verbessert den Cashflow. Im laufenden Geschäft sinkt die Marge.",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/vw-volkswagen-will-kurzfristig-7500-jobs-abbauen-umsatzprognose-sinkt/100276145.html",
+   "published": "2026-12-08T18:37:27+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Mercedes: Unruhe in der Belegschaft – wackelt jetzt der Deal?",
+   "summary": "Längere Arbeitszeit gegen Standortgarantien: Mercedes hat eine historische Einigung erzielt. Nun entscheidet die Belegschaft über die Vereinbarung. Doch die Abstimmung wird zur Machtprobe.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/mercedes-unruhe-in-der-belegschaft-wackelt-jetzt-der-deal-a-24943016-77e7-4e42-9670-fbefd72eed6a#ref=rss",
+   "published": "2026-12-08T18:12:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Streit mit EU-Kommission: Apple-Chef: Wollen KI-Siri für alle verfügbar machen",
+   "summary": "Apples neue Siri-Assistenzsoftware mit KI ist in der EU wegen eines Streits mit Brüssel nicht verfügbar. Konzernchef John Ternus macht deutlich, dass die Firma an ihren Grundsätzen festhält.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/streit-mit-eu-kommission-apple-chef-wollen-ki-siri-fuer-alle-verfuegbar-machen/100276146.html",
+   "published": "2026-12-08T17:46:18+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Auto-Zulieferer Schaeffler will Arbeitszeit bei weniger Gehalt reduzieren",
+   "summary": "Schaeffler steckt tief in der Krise: Der bayerische Autozulieferer kündigte kürzlich an, Tausende Stellen abzubauen – vier deutsche Werke sollen geschlossen werden. Nun benennt der Konzernchef weitere Sparmaßnahmen.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/auto-zulieferer-schaeffler-will-arbeitszeit-bei-weniger-gehalt-reduzieren-a-97ece023-e0e2-470e-81f0-ec570a8d257e#ref=rss",
+   "published": "2026-12-08T16:19:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Toyotas Einstieg bei Hyiron: Nichts ist unmöglich",
+   "summary": "Der Einstieg von Toyota bei dem deutschen Start-up HyIron ist die Neuauflage einer allzu bekannten Geschichte: Wenn aus einer guten Idee das große Geschäft werden könnte, greifen ausländische Konzerne zu.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/toyota-steigt-bei-deutschem-start-up-hyiron-ein-nichts-ist-unmoeglich-201755988.html",
+   "published": "2026-12-08T16:17:30+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "„New York Times“ kauft „Letterboxd“: Die Geheimnisse der kinophilen Arbeitslosen",
+   "summary": "Die Filmtagebuch-Plattform „Letterboxd“ ist praktisch, aber macht Filmegucken performativ. Wenn die Übernahme Vorteile einschränkt, droht ein Abschied. mehr...",
+   "link": "https://taz.de/New-York-Times-kauft-Letterboxd/!6236945/",
+   "published": "2026-12-08T16:11:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
+   "summary": "KI erhöht die Gefahren für die Finanzbranche: Hacker attackieren zwei deutsche Start-ups. Auch Munich Re registriert einen Angriff – und reagiert drastisch.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
+   "published": "2026-12-08T15:48:53+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Autozulieferer: „Zu wenig Arbeit für zu viele Leute“ – Schaeffler will Arbeitszeit kürzen",
+   "summary": "Der Autozulieferer geht einen anderen Weg als Mercedes und will künftig die Arbeitszeit kürzen, dafür aber auch weniger Gehalt zahlen. Was der Konzernchef für die Werke erwartet.",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/schaeffler-rosenfeld-will-arbeitszeit-auf-35-stunden-kuerzen-gehalt-sinkt-mit/100276109.html",
+   "published": "2026-12-08T15:39:52+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Unternehmen: Apple investiert in Deutschland",
+   "summary": "iPhone-Hersteller Apple hat in Berlin ein Zentrum für App-Entwickler eröffnet. Auch der Standort München wird weiter ausgebaut.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/apple-deutschland-berlin-muenchen-app-entwicklung-li.3592948",
+   "published": "2026-12-08T13:35:22+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
   {
    "label": "ZEIT",
    "title": "Audi: VW-Betriebsratschefin will offenbar Audi-Werk in den USA zustimmen",
@@ -774,105 +882,6 @@
    "link": "https://www.wiwo.de/politik/deutschland/standort-deutschland-wie-vier-bundeslaender-der-krise-trotzen/100274464.html",
    "published": "2026-12-04T13:42:13+00:00",
    "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Mobilfunk: Vorstandsumbau bei Vodafone – Deutschlandchef erhält mehr Macht",
-   "summary": "Deutschlandchef Marcel de Groot rückt in die Konzernspitze, der Einfluss von Geschäftskundenchef Hagen Rickmann wird beschnitten. Dahinter stehe ein besonderer Investor, vermutet ein Insider.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/mobilfunk-vorstandsumbau-bei-vodafone-deutschlandchef-erhaelt-mehr-macht/100275114.html",
-   "published": "2026-12-04T13:15:36+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Chemieindustrie: Strategiepapier zur Rettung: IG BCE fordert Schutzzölle und staatliche Absicherung von Anlagen",
-   "summary": "Europas Chemiebranche steht unter Druck. Konzerne bauen Stellen ab und schauen auf Zukäufe. In einem Strategiepapier machen IG BCE und Stiftung Klimaneutralität Vorschläge zur Transformation.",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/chemie-ig-bce-fordert-staatliche-absicherung-von-anlagen/100274064.html",
-   "published": "2026-12-04T12:51:33+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Reformkrise in Berlin: Wie die 14-Prozent-SPD die Union vorführt – und den Standort Deutschland lähmt",
-   "summary": "Zwischen Rentenreform und Ford-Aus in Köln: Die SPD hat den Bezug zur Realität verloren, die Union kein Konzept. Für 2027 fehlt ein Plan, wie es weitergeht. Ein Kommentar",
-   "link": "https://www.wiwo.de/politik/deutschland/reformkrise-in-berlin-wie-die-14-prozent-spd-die-union-vorfuehrt-und-den-standort-deutschland-laehmt/100274838.html",
-   "published": "2026-12-04T10:55:54+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Business-Ticker: OpenAI schwächelt und heizt KI-Sorgen an",
-   "summary": "Messe München profitiert von Auslandsgeschäft +++ Evonik gibt Wohnungssparte auf +++ US-Konzerne wollen neue Digitalverschlüsselung, BSI fordert das auch +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-open-ai-schwaechelt-und-heizt-tech-sorgen-an-faz-200452404.html",
-   "published": "2026-12-04T08:23:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Indien: Was die deutsche Industrie in Indien jetzt anders machen will",
-   "summary": "Deutsche Unternehmen haben schon oft auf Indien gewettet – häufig vergeblich. Jetzt verspricht das Freihandelsabkommen eine neue Chance. Diesmal könnte die Rechnung aufgehen.",
-   "link": "https://www.wiwo.de/unternehmen/handel/die-deutsche-industrie-steht-unter-druck.-kann-indien-sie-retten/100274446.html",
-   "published": "2026-12-04T06:52:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Milliardenfusion: Tesla – noch keine Einigung über Fusion mit SpaceX",
-   "summary": "Tesla und SpaceX kommen bei den Fusionsgesprächen voran, doch eine Einigung fehlt. Was der mögliche Zusammenschluss für Anleger bedeutet.",
-   "link": "https://www.wiwo.de/unternehmen/tesla-und-spacex-tesla-noch-keine-einigung-ueber-fusion-mit-spacex/100274998.html",
-   "published": "2026-12-04T06:11:46+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "IKEA",
-   "summary": "Flache Pakete, Selbstmontage und geschickt gestaltete Möbelhäuser: Was steckt hinter dem Erfolg von IKEA? Die Doku beleuchtet die Strategie des Konzerns und die Kritik an seinem Geschäftsmodell.",
-   "link": "https://www.zdf.de/video/dokus/zdfinfo-global-brands-die-macht-der-marken--100/zdfinfo-global-brands-die-macht-der-marken-ikea-100",
-   "published": "2026-12-04T04:00:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "McDonalds",
-   "summary": "Vom Drive-in zur globalen Fast-Food-Marke: McDonald's wächst mit Franchising und cleverem Marketing - und steht zugleich seit Jahrzehnten in der Kritik.",
-   "link": "https://www.zdf.de/video/dokus/zdfinfo-global-brands-die-macht-der-marken--100/zdfinfo-global-brands-die-macht-der-marken-mcdonalds-100",
-   "published": "2026-12-04T04:00:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Disney",
-   "summary": "Micky Maus, Marvel und Star Wars: Wie wurde Disney zur Weltmarke? Die Doku zeigt, wie der Konzern mit Filmen, Freizeitparks und Merchandising wächst und warum seine Marktmacht umstritten ist.",
-   "link": "https://www.zdf.de/video/dokus/zdfinfo-global-brands-die-macht-der-marken--100/zdfinfo-global-brands-die-macht-der-marken-disney-100",
-   "published": "2026-12-04T04:00:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Zölle: EU-Kommission will Brexit-Zölle auf europäische E-Autos abwehren",
-   "summary": "Die Briten kaufen mehr als ein Drittel aller europäischen Elektroautos. Ab 1. Januar wären auf diese Exporte zehn Prozent Zoll fällig. Die EU will das verhindern.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/exportzoelle-elektroautos-grossbritannien-eu-kommission-brexit",
-   "published": "2026-12-04T03:27:42+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Michael Mronz: Der Traum von „Mister Olympia“",
-   "summary": "Der Unternehmer kennt Spitzenpolitiker, Konzernchefs und das IOC – und will nun Präsident des DOSB werden. Doch Interessenkonflikte und ein Gegenkandidat könnten ihm im Weg stehen.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/michael-mronz-der-traum-von-mister-olympia/100273578.html",
-   "published": "2026-12-04T03:00:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
    "paywall": true
   }
  ]

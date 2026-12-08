@@ -1,7 +1,61 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-08T11:29:21.733290+00:00",
+ "updated": "2026-12-08T22:49:09.080365+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Konjunktur - Zahl der Firmenpleiten steigt auf höchsten Stand seit 2012",
+   "summary": "Die Zahl der Unternehmensinsolvenzen hat den höchsten Stand seit fast anderthalb Jahrzehnten erreicht.",
+   "link": "https://www.deutschlandfunk.de/zahl-der-firmenpleiten-steigt-auf-hoechsten-stand-seit-100.html",
+   "published": "2026-12-08T20:48:58+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Fed-Zinsentscheid: Experten rechnen mit Leitzins-Erhöhung der Fed",
+   "summary": "Hohe Energiepreise und andauernde Investitionen in KI heizten die Inflation zuletzt weiter an. Experten sind sich einig, dass die US-Notenbank daher den Zins erhöhen wird.",
+   "link": "https://www.wiwo.de/politik/deutschland/fed-zinsentscheid-experten-rechnen-mit-leitzins-erhoehung-der-fed/100276137.html",
+   "published": "2026-12-08T19:10:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Höchststand seit 2012: Firmeninsolvenzen treffen 305.000 Beschäftigte",
+   "summary": "Unter der Dauerkrise leiden nicht nur traditionsreiche Industriechampions. Auch personalintensive Dienstleister und Warenhäuser geraten unter Druck. Mit Konjunkturpaketen allein lässt sich die Abwärtsspirale nicht stoppen.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/firmeninsolvenzen-auf-hoechststand-seit-2012-305-000-beschaeftigte-betroffen-201754850.html",
+   "published": "2026-12-08T19:01:16+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Arbeit: Nächstes Jahr so viele Arbeitstage wie seit Jahren nicht",
+   "summary": "Weil Feiertage wie der 1. Mai und Weihnachten aufs Wochenende fallen, steigt 2027 die Zahl der Arbeitstage. Was Beschäftigte ärgern dürfte, hilft der Konjunktur. Wunder sind aber nicht zu erwarten.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/arbeit-naechstes-jahr-so-viele-arbeitstage-wie-seit-jahren-nicht/100275914.html",
+   "published": "2026-12-08T17:29:37+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "„New York Times“ kauft „Letterboxd“: Die Geheimnisse der kinophilen Arbeitslosen",
+   "summary": "Die Filmtagebuch-Plattform „Letterboxd“ ist praktisch, aber macht Filmegucken performativ. Wenn die Übernahme Vorteile einschränkt, droht ein Abschied. mehr...",
+   "link": "https://taz.de/New-York-Times-kauft-Letterboxd/!6236945/",
+   "published": "2026-12-08T16:11:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Exportstreit: Den Haag kämpft in Amerika für Chipmaschinenhersteller ASML",
+   "summary": "Er ist einer der Schlüsselkonzerne der IT-Welt – mit wichtigen deutschen Zulieferern. Ein geplantes US-Gesetz für Handelsbeschränkungen mit China träfe ASML hart. Außenhandelsminister Sjoerdsma reist daher in die USA.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/handelsstreit-den-haag-kaempft-in-amerika-fuer-chipmaschinenhersteller-asml-201754883.html",
+   "published": "2026-12-08T13:54:29+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Neuer EZB-Präsident - Volkswirt Heinemann begrüßt Berufung von Hernandez de Cos",
@@ -9,6 +63,15 @@
    "link": "https://www.deutschlandfunk.de/volkswirt-heinemann-begruesst-berufung-von-hernandez-de-cos-100.html",
    "published": "2026-12-08T11:21:12+00:00",
    "first_seen": "2026-12-08T11:29:21.733290+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Warum Knauff ein Kandidat fürs DFB-Team ist",
+   "summary": "Ansgar Knauff trägt entscheidenden Anteil am Aufschwung von Eintracht Frankfurt. Was zu der Frage führt: Ist das einer für Jürgen Klopp?",
+   "link": "https://www.zdfheute.de/sport/fussball-knauff-klopp-nationalmannschaft-dfb-100.html",
+   "published": "2026-12-08T11:15:00+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
    "paywall": false
   },
   {
@@ -595,141 +658,6 @@
    "published": "2026-12-04T13:46:29+00:00",
    "first_seen": "2026-12-04T15:32:36.316167+00:00",
    "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Interview: „Soziale Ungleichheit ist Bedingung von Wirtschaftswachstum und nicht vermeidbar“",
-   "summary": "Der Historiker Werner Plumpe befasst sich seit Jahrzehnten mit Wirtschaftskrisen – und sagt: Es ist wirklich schlimm derzeit. Aber es gäbe Auswege.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/werner-plumpe-wirtschaftskrise-soziale-ungleichheit-agenda-2010-interview-li.3564546",
-   "published": "2026-12-04T13:03:59+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Weltwirtschaft: OECD-Ökonomen machen sich Sorgen um die Inflation",
-   "summary": "Die Organisation reduziert die Wachstumsaussichten für Deutschland leicht nach unten. Die Experten machen auch Vorschläge, wie es besser laufen könnte.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/oecd-wachstumsprognose-deutschland-inflation-wirtschaft-li.3590917",
-   "published": "2026-12-04T12:07:34+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Parteitag in Berlin: Ein Mittelständler will heimatlose FDP-Anhänger für die Grünen werben",
-   "summary": "Der Chef der parteinahen Wirtschaftsvereinigung der Grünen, Karl Haeusgen, hält einen Leitantrag zur Wirtschaftspolitik für attraktiv – auch für aufgeschlossene Liberale.",
-   "link": "https://www.wiwo.de/politik/deutschland/gruene-wirtschaftspolitik-karl-haeusgen-wirbt-um-fdp-waehler/100274877.html",
-   "published": "2026-12-04T11:33:37+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "EZB-Forschungschef bescheinigt Europas Techbranche gute Wettbewerbsfähigkeit",
-   "summary": "Die Sorge vor der Übermacht der US-Technikgiganten hält viele Europäer in Atem. Luc Laeven, Forschungschef der EZB, sieht Grund für mehr Selbstbewusstsein.",
-   "link": "https://www.spiegel.de/wirtschaft/ezb-forschungschef-bescheinigt-europas-techbranche-gute-wettbewerbsfaehigkeit-a-a8d984b2-2732-4b5b-9cc9-5f0ee30a6e8c#ref=rss",
-   "published": "2026-12-04T10:58:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Wirtschaftsprognose: OECD geht von verhaltenem Wirtschaftsaufschwung in Deutschland aus",
-   "summary": "Die Organisation OECD erwartet in den nächsten zwei Jahren ein geringes Wachstum der deutschen Wirtschaft. Mit Blick auf die globale Entwicklung ist sie optimistischer.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/oecd-prognose-deutschland-wirtschaftswachstum-auf-schung-energiepreise-inflation-gxe",
-   "published": "2026-12-04T10:44:54+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Neue OECD-Prognose: Weltwirtschaft wächst drei Mal so stark wie Deutschland",
-   "summary": "Die Industriestaatenorganisation OECD erwartet höheres Wachstum. Ihr Chefökonom verweist im Gespräch mit der F.A.Z. aber auch auf beträchtliche Risiken. Wie sind die Aussichten für Deutschland",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/oecd-hebt-wachstumsprognose-an-weltwirtschaft-waechst-dreimal-so-stark-wie-deutschland-accg-201743874.html",
-   "published": "2026-12-04T10:02:17+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Deutsche Wirtschaft: Der Aufschwung verliert an Kraft",
-   "summary": "Im Sommer hat sich das Wirtschaftswachstum abgeschwächt. Unser Überblick über die Konjunkturdaten zeigt, ob es sich nur um einen vorübergehenden Rückschlag handelt.",
-   "link": "https://www.zeit.de/wirtschaft/bundesregierung-tracker-performance-wirtschaft-bip-arbeitslosigkeit",
-   "published": "2026-12-04T09:54:59+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Ifo Institut: Jeder vierte Einzelhändler blickt pessimistisch auf Weihnachtsgeschäft",
-   "summary": "Nur wenige Unternehmen im Einzelhandel rechnen mit einem guten Weihnachtsgeschäft. Besonders schlecht sind die Erwartungen bei Unterhaltungselektronik.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/weihnachtsgeschaeft-einzelhandel-ifo-umfrage-unterhaltungselektronik-gxe",
-   "published": "2026-12-04T08:15:31+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Argentiniens Sparpolitik: 20 Millionen in Armut",
-   "summary": "Argentiniens rechter Präsident Milei kämpft gegen eine hohe Inflation. Doch gegen Verarmung hilft das kaum: Die Zahl der Armutsbetroffenen steigt. mehr...",
-   "link": "https://taz.de/Argentiniens-Sparpolitik/!6235658/",
-   "published": "2026-12-04T07:05:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Marktbericht: Anleger warten auf US-Jobdaten",
-   "summary": "Vor dem monatlichen US-Arbeitsmarktbericht dürften sich die Anleger zurückhalten. Er hat große Bedeutung für die Geldpolitik der US-Notenbank. Ist der Jobmarkt zu stark, könnte das den Aktienmarkt belasten.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-anthropic-cybersicherheit-100.html",
-   "published": "2026-12-04T06:29:50+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Konjunktur in Deutschland: Dieser Aufschwung könnte ein Strohfeuer sein",
-   "summary": "Die deutsche Wirtschaft wächst erstaunlich stark, der Ausblick hellt sich auf. Getragen wird die Erholung jedoch vor allem von Staatsausgaben.",
-   "link": "https://www.wiwo.de/politik/konjunktur/konjunktur-in-deutschland-echter-aufschwung-oder-strohfeuer/100273790.html",
-   "published": "2026-12-04T06:23:23+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Migration - Deutschland will auch 2027 Aufnahme von Flüchtlingen aus anderen EU-Ländern vermeiden",
-   "summary": "Deutschland will im Rahmen des europäischen Verteilungsmechanismus bei der Migration auch im kommenden Jahr keine zusätzlichen Flüchtlinge aus anderen EU-Ländern aufnehmen.",
-   "link": "https://www.deutschlandfunk.de/deutschland-will-auch-2027-aufnahme-von-fluechtlingen-aus-anderen-eu-laendern-vermeiden-108.html",
-   "published": "2026-12-04T05:40:08+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Börse am 4. Dezember: Sechs Punkte, die für Anleger heute wichtig sind",
-   "summary": "Vor der Fed-Sitzung in der kommenden Woche halten sich Anlegerinnen und Anleger zurück. Neue Impulse könnte heute der US-Arbeitsmarktbericht liefern.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sechs-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
-   "published": "2026-12-04T05:21:01+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Bitcoin-Kurs aktuell: Bitcoin weiter unter Druck – Kurs gibt auch am Freitag nach",
-   "summary": "Die US-Inflation stieg im Oktober um 0,4 Prozent zum Vormonat. Experten hatten mit 0,3 Prozent gerechnet. Der Bitcoin-Kurs gibt nach.",
-   "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-btc-weiter-unter-druck-kurs-gibt-auch-am-freitag-nach/27382428.html",
-   "published": "2026-12-04T05:21:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Nikkei, Topix, CSI 300: Asiens Börsen im Minus – KI-Sorgen und Warten auf US-Jobdaten belasten",
-   "summary": "Vor der Veröffentlichung der wichtigen US-Arbeitsmarktdaten agieren Anleger vorsichtig. In Japan bremst zudem die Aussicht auf eine Zinserhöhung der Bank of Japan die Kauflaune.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-im-minus-ki-sorgen-und-warten-auf-us-jobdaten-belasten/100274981.html",
-   "published": "2026-12-04T04:29:11+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
   }
  ]
 }

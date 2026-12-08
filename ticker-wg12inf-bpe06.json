@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-08T11:29:21.733290+00:00",
+ "updated": "2026-12-08T22:49:09.080365+00:00",
  "items": [
+  {
+   "label": "FAZ",
+   "title": "Nvidia-Affäre: US-Ermittler: Megaspeed ermöglichte Chip-Schmuggel nach China",
+   "summary": "Die Singapurer Firma Megaspeed gebe nur vor Clouddienstleister zu sein – und habe tatsächlich Export-Kontrollen für Nvidia-Chips umgangen. Das sagen US-Ermittler nun offiziell.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-ermittler-megaspeed-ermoeglichte-chip-schmuggel-nach-china-201757594.html",
+   "published": "2026-12-08T20:54:27+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
+   "summary": "KI erhöht die Gefahren für die Finanzbranche: Hacker attackieren zwei deutsche Start-ups. Auch Munich Re registriert einen Angriff – und reagiert drastisch.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
+   "published": "2026-12-08T15:48:53+00:00",
+   "first_seen": "2026-12-08T22:49:09.080365+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Geklaute Daten: Nestlé untersucht möglichen Hackerangriff",
@@ -109,33 +127,6 @@
    "published": "2026-12-07T05:41:00+00:00",
    "first_seen": "2026-12-07T10:45:20.367803+00:00",
    "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Uganda trauert um seinen Musikstar: Karma Karma Chameleone",
-   "summary": "Ugandas berühmtester Musiker ist tot. Am Freitag wollte Chameleone sein letztes Konzert geben – jetzt wird es ein Megaabschied mit gläsernem Sarg. mehr...",
-   "link": "https://taz.de/Uganda-trauert-um-seinen-Musikstar/!6235688/",
-   "published": "2026-12-04T07:09:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Technologie: Diese spektakulären Cyberangriffe sind allein in den letzten Monaten passiert",
-   "summary": "Durch den leichten Zugang zu vorgefertigten Hacker-Baukästen rechnen Experten in Zukunft mit deutlich mehr Attacken im Netz. Fälle der jüngsten Vergangenheit könnten Blaupausen sein.",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-das-sind-die-spektakulaersten-ki-cyberangriffe/100274496.html",
-   "published": "2026-12-04T03:00:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "IT-Sicherheit: Das gefährlichste Tool des Internets – Wie KI Hackern die Macht über Daten, Konten und Maschinen verleiht",
-   "summary": "Datendiebstahl in fünf Minuten: Mit Software-Baukästen wie Artex können Hacker Cyberangriffe automatisieren – dank Künstlicher Intelligenz. Experten warnen vor KI-Attacken als Massenphänomen.",
-   "link": "https://www.handelsblatt.com/technik/ki/it-sicherheit-das-gefaehrlichste-tool-des-internets/100273222.html",
-   "published": "2026-12-04T03:00:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
   }
  ]
 }
