@@ -1,7 +1,304 @@
 {
  "id": "wg12iw-bpe07",
- "updated": "2026-12-07T10:45:20.367803+00:00",
+ "updated": "2026-12-08T00:12:13.413448+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Autobranche - Audi-Werk in Neckarsulm soll bleiben, auch Beschluss für geplanten US-Standort",
+   "summary": "Das Audi-Werk in Neckarsulm soll auch nach dem Jahr 2031 bestehen bleiben.",
+   "link": "https://www.deutschlandfunk.de/audi-werk-in-neckarsulm-soll-bleiben-auch-beschluss-fuer-geplanten-us-standort-106.html",
+   "published": "2026-12-07T23:58:55+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Keine FUsion: Tesla-Aktie verliert zehn Prozent –auch SpaceX im Minus",
+   "summary": "Tesla hat Gespräche über einen rekordträchtigen Zusammenschluss mit SpaceX vorerst beendet. Die Fusion hätte ein Unternehmen im Wert von rund 3,5 Billionen ⁠Dollar geschaffen. Die Aktie von Tesla gab deutlich nach.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/fusion-vorerst-gescheitert-kurse-von-tesla-und-spacex-fallen-accg-201752389.html",
+   "published": "2026-12-07T21:55:46+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Facebook-Konzern: Reisen buchen, Mails schreiben – Metas KI „Muse“ startet",
+   "summary": "„Muse“ soll Einkäufe erledigen und E-Mails verschicken – vor wichtigen Aktionen will Meta eine Freigabe einholen. Warum warnen Sicherheitsexperten trotzdem vor dem Assistenten?",
+   "link": "https://www.handelsblatt.com/technik/it-internet/facebook-konzern-reisen-buchen-mails-schreiben-metas-ki-muse-startet/100275808.html",
+   "published": "2026-12-07T20:57:52+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Audi will 12.500 Stellen abbauen und Gehälter massiv kürzen",
+   "summary": "Audi steht vor einem weiteren Stellenabbau: 12.500 Jobs sollen wegfallen. Wer bleibt, soll zudem weniger verdienen. Eine neue Perspektive gibt es für den Standort Neckarsulm.",
+   "link": "https://www.zdfheute.de/wirtschaft/unternehmen/audi-stellenabbau-gehalt-reduzierung-100.html",
+   "published": "2026-12-07T19:42:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Wahl in Sachsen-Anhalt: Kein Chef eines DAX-Konzerns trifft sich mit Chrupalla",
+   "summary": "Die AfD will in Sachsen-Anhalt regieren und plant, die dortige Wirtschaft zu stärken. Parteichef Tino Chrupalla will sich schon mit mehreren DAX-Vorständen getroffen haben. Die F.A.Z. hat nachgefragt.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/afd-und-die-wirtschaft-kein-chef-eines-dax-konzerns-trifft-sich-mit-chrupalla-201734683.html",
+   "published": "2026-12-07T19:16:16+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Deep Read: „Gute Erfolgsaussichten“ – Investoren und Kanzleien prüfen Klagen gegen Unicredit",
+   "summary": "Mehrere Kanzleien erwägen, wegen der Übernahme der Commerzbank gegen Unicredit vorzugehen. Das Handelsblatt war bei einem Treffen mit Hedgefonds in einem Londoner Luxushotel dabei.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/commerzbank-deal-hedgefonds-und-anwaelte-bereiten-klagen-gegen-unicredit-vor/100273266.html",
+   "published": "2026-12-07T18:58:28+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Wie Ikea den Möbelmarkt revolutionierte",
+   "summary": "Ikea ist weltweit der erfolgreichste Möbelhändler. Zunächst verkaufte er noch Strümpfe, mit Möbeln entwickelte sich der Konzern zum Exporthit. Doch immer wieder hagelte es Kritik.",
+   "link": "https://www.zdfheute.de/wirtschaft/unternehmen/ikea-moebel-moebelhaus-nachhaltigkeit-kinderarbeit-100.html",
+   "published": "2026-12-07T18:41:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Autoindustrie: Audi segnet US-Werk ab und hat Plan für Neckarsulm – 12.500 Jobs in Gefahr",
+   "summary": "Auch die Einkommen könnten massiv sinken. Gewerkschaft und Betriebsrat sprechen von einer „Operation Kahlschlag“. Kurz davor gab es noch gute Nachrichten.",
+   "link": "https://www.wiwo.de/unternehmen/auto/autoindustrie-laut-ig-metall-bis-zu-12500-stellen-bei-audi-bedroht/100275780.html",
+   "published": "2026-12-07T18:22:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+   "summary": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+   "published": "2026-12-07T18:09:17+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Business-Ticker: Export von Maschinen aus China nach Deutschland 2026 erstmals höher als umgekehrt",
+   "summary": "Audi-Aufsichtsrat stimmt für neues Werk in Amerika +++ Bitcoin erholt sich vom Preisrutsch: Kurs über 48.000 Dollar +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-export-von-maschinen-aus-china-nach-deutschland-2026-erstmals-hoeher-als-umgekehrt-faz-200452404.html",
+   "published": "2026-12-07T17:26:09+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Musk-Unternehmen: Fusion von Tesla und SpaceX vorerst gescheitert – Tesla-Aktie verliert deutlich",
+   "summary": "Hauptstreitpunkt war offenbar die Unternehmensbewertung. Der zuständige Tesla-Ausschuss wurde mit sofortiger Wirkung aufgelöst. Die Aktien des Elektroautobauers trifft das schwer.",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/tesla-und-spacex-fusion-von-elon-musks-unternehmen-vorerst-gescheitert/100275680.html",
+   "published": "2026-12-07T17:11:20+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Autoindustrie: Audi: US-Werk, Plan für Neckarsulm und 12.500 Jobs in Gefahr",
+   "summary": "Der Aufsichtsrat von Audi stellt wichtige Weichen – doch dafür muss massiv gespart werden. Laut Arbeitnehmerseite geht es um eine lange und harte Forderungsliste. Und auch im VW-Konzern droht Ärger.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/autoindustrie-audi-us-werk-plan-fuer-neckarsulm-und-12500-jobs-in-gefahr/100275749.html",
+   "published": "2026-12-07T17:03:23+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Today: Fusion von Tesla und SpaceX gescheitert: Wie geht es jetzt weiter?",
+   "summary": "Woran die größte Firmenfusion der Welt gescheitert ist – und wie es jetzt weitergeht für Tesla und SpaceX. Außerdem: Der 23-Stunden-Aktienhandel an der Wall Street startet.",
+   "link": "https://www.handelsblatt.com/audio/today/today-fusion-von-tesla-und-spacex-gescheitert-wie-geht-es-jetzt-weiter/100275782.html",
+   "published": "2026-12-07T16:41:49+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Autoindustrie: Audi will in Deutschland mehr als 12 000 Stellen streichen",
+   "summary": "Der Autobauer aus Ingolstadt will im Bundesstaat Georgia Milliarden investieren. In der Heimat soll dafür zwar das Werk in Neckarsulm erhalten bleiben – aber es soll auch drastisch gespart werden.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/audi-usa-stellenabbau-neckarsulm-georgia-li.3591978",
+   "published": "2026-12-07T16:00:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Betriebsrat alarmiert: Audi will weitere 12.500 Stellen streichen",
+   "summary": "Die Marke mit den vier Ringen beschließt ihre neue US-Fabrik und verhandelt über weitere Einsparungen. Für das gefährdete Werk in Neckarsulm gibt es aber eine Perspektive: ein Elektroauto.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/audi-will-weitere-12-500-stellen-streichen-lichtblick-fuer-neckarsulm-201752541.html",
+   "published": "2026-12-07T16:00:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Elon Musks Unternehmen: Fusion von Tesla und SpaceX vorerst geplatzt",
+   "summary": "Schwerer Schlag für Elon Musks KI-Ambitionen: Die Unternehmen des US-Milliardärs haben die Gespräche über einen Zusammenschluss abgebrochen. Während die SpaceX-Aktie vorbörslich zwei Prozent zulegte, gaben die Papiere von Tesla neun…",
+   "link": "https://www.handelsblatt.com/video/unternehmen/elon-musks-unternehmen-fusion-von-tesla-und-spacex-vorerst-geplatzt/100275771.html",
+   "published": "2026-12-07T15:58:27+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelskonflikt: Wadephul sieht bei Peking „ernsthaften Verhandlungswillen“",
+   "summary": "Der deutsche Außenminister fordert bei seinem zweiten China-Besuch von der Staatsführung faire Handelsregeln und mehr Druck auf Russland. Er reise „vorsichtig optimistisch“ ab.",
+   "link": "https://www.handelsblatt.com/politik/international/handelskonflikt-wadephul-sieht-bei-peking-ernsthaften-verhandlungswillen/100274197.html",
+   "published": "2026-12-07T15:55:29+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Industrie: Audis Aufseher stimmen für US-Werk – Standort Neckarsulm soll bleiben",
+   "summary": "Der Audi-Aufsichtsrat gibt seine Zustimmung für den Bau einer Fabrik im US-Bundesstaat Georgia. Parallel soll das Werk in Neckarsulm auch nach 2031 bestehen bleiben.",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/audi-aufseher-stimmen-fuer-us-werk-neckarsulm-soll-bleiben/100275746.html",
+   "published": "2026-12-07T15:54:48+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Audi: Aufsichtsrat billigt US-Werk, Standort Neckarsulm erhält Perspektive",
+   "summary": "Nach Kritik am Auftritt von Audi-Chef Döllner mit US-Präsident Trump hat der Aufsichtsrat die erste Audi-Fabrik in den USA gebilligt. Zudem gibt es eine Perspektive für das bedrohte Werk in Neckarsulm – unter einer Bedingung.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/audi-aufsichtsrat-billigt-us-werk-standort-neckarsulm-erhaelt-perspektive-a-924a8f43-ba46-448b-b157-241fe3fb56ec#ref=rss",
+   "published": "2026-12-07T15:42:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Gemeinschaftsproduktion im Rüstungsbereich: Rüstungskonzerne Diehl und Renk vereinbaren Kooperation",
+   "summary": "Erste Auftragnehmer gibt es bereits aus Skandinavien. Mitte 2027 soll ein funktionsfertiger Prototyp eines unbemannten Fahrzeugs entwickelt sein.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/gemeinschaftsproduktion-im-ruestungsbereich-ruestungskonzerne-diehl-und-renk-vereinbaren-kooperation/100275753.html",
+   "published": "2026-12-07T15:38:01+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Lufthansa und Tap Air Portugal: Lufthansa will portugiesische Airline Tap vollständig übernehmen",
+   "summary": "Fast die Hälfte der portugiesischen Airline Tap hatte die Lufthansa schon nahezu sicher – für gut eine Milliarde Euro. Jetzt dringt der Konzern auf eine volle Übernahme.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/lufthansa-tap-air-portugal-uebernahme-angebot",
+   "published": "2026-12-07T15:38:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Musk-Konzerne: Fusion von Tesla und SpaceX vorerst gescheitert – Tesla-Aktie fällt",
+   "summary": "Die Unternehmen konnten sich nicht auf den Wert einigen. Die Tesla-Aktie reagierte darauf deutlich. Zudem könnten die Demokraten eine Fusion kritisch beäugen.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/musk-konzerne-tesla-fusion-mit-spacex-vorerst-gescheitert/100275697.html",
+   "published": "2026-12-07T15:30:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Neuer Banksy in London aufgetaucht",
+   "summary": "Der Streetart-Künstler Banksy widmet dem verstorbenen Schauspieler Michael Caine ein neues Werk in London. Der Künstler bestätigte dies mit einem Foto auf Social-Media.",
+   "link": "https://www.zdfheute.de/video/panorama-banksy-neu-video-100.html",
+   "published": "2026-12-07T15:29:07+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Konzernumbau: Wie sich Thyssenkrupps Tochtergesellschaften schlagen",
+   "summary": "Thyssenkrupp will nicht länger ein Gemischtwarenladen sein, sondern alle seine Sparten ausgliedern. Marineschiffbauer TKMS und Materialhändler TK Accelis mussten nun mit eigenen Bilanzen die Bewährungsprobe bestehen.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/thyssenkrupp-wie-sich-tkms-und-tk-accelis-an-der-boerse-schlagen-201751877.html",
+   "published": "2026-12-07T15:06:55+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Nach CEO-Auftritt bei Trump: Audi Aufsichtsrat für Werk in USA – Zukunft für Neckarsulm",
+   "summary": "Als der Audi-Chef im US-Wahlkampf ein Werk ankündigt, ist die Kritik groß. Nun haben die Aufseher den Plan abgesegnet, mit Folgen für eine deutsche Fabrik.",
+   "link": "https://www.wiwo.de/unternehmen/auto/nach-ceo-auftritt-bei-trump-audi-aufsichtsrat-fuer-werk-in-usa-zukunft-fuer-neckarsulm/100275751.html",
+   "published": "2026-12-07T14:44:59+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Übernahmekampf: Unicredit steigert Commerzbank-Anteil auf fast 50 Prozent",
+   "summary": "Die Unicredit hatte im Mai ein Angebot für die Commerzbank vorlegt. Nun werden Aktien, die Commerzbank-Aktionäre den Italienern angedient hatten, umgewandelt. Der Anteil der Unicredit steigt kräftig.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/uebernahmekampf-unicredit-steigert-commerzbank-anteil-auf-fast-50-prozent/100275748.html",
+   "published": "2026-12-07T14:38:53+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Übernahmekampf: Unicredit steigert Commerzbank-Anteil auf fast 50 Prozent",
+   "summary": "Die Unicredit hatte im Mai ein Angebot für die Commerzbank vorlegt. Nun werden Aktien, die Commerzbank-Aktionäre den Italienern angedient hatten, umgewandelt.",
+   "link": "https://www.wiwo.de/unternehmen/banken/uebernahmekampf-unicredit-steigert-commerzbank-anteil-auf-fast-50-prozent/100275750.html",
+   "published": "2026-12-07T14:38:53+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Autobauer und Raumfahrtunternehmen: Fusion von Tesla und SpaceX vorerst gescheitert",
+   "summary": "E-Autos und Starlink kommen nicht unter ein Dach: Die beide Konzerne Tesla und SpaceX, die von Elon Musk geleitet werden, bleiben vorerst eigenständig. mehr...",
+   "link": "https://taz.de/Tesla-Fusion-mit-SpaceX-vorerst-gescheitert/!6236833/",
+   "published": "2026-12-07T14:38:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Facebook-Mutterkonzern: Meta bringt seinen KI-Assistenten „Muse“ nach Deutschland",
+   "summary": "Die Software soll Einkäufe erledigen und E-Mails verschicken – vor wichtigen Aktionen will der US-Konzern eine Freigabe einholen. Sicherheitsexperten warnen dennoch vor dem Assistenten.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/meta-ki-assistent-muse-deutschland-datenschutz-li.3592422",
+   "published": "2026-12-07T14:17:23+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Tesla und SpaceX beenden Fusionsgespräche",
+   "summary": "Die angedachte Mega-Fusion von Tesla und SpaceX ist vorerst vom Tisch. Man habe sich unter anderem über Bewertungsfragen nicht einigen können. Das Scheitern belastet vor allem die Tesla-Aktien.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/spacex-tesla-fusion-geplatzt-100.html",
+   "published": "2026-12-07T13:11:08+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Elon Musk: Fusion von Tesla und SpaceX ist vorerst gescheitert",
+   "summary": "Aus der größten Fusion zweier Konzerne wird vorerst nichts: Elon Musks Unternehmen SpaceX und Tesla konnten sich unter anderem wegen Bewertungsfragen nicht einigen.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/tesla-spacex-fusion-elon-musk-aktien",
+   "published": "2026-12-07T13:06:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Elon Musk: Tesla und SpaceX beenden Fusionsgespräche",
+   "summary": "Ein Zusammenschluss von Elon Musks Firmen Tesla und ​SpaceX ist vorerst vom Tisch. Wie aus einer Börsenmitteilung hervorgeht, konnten sich die Unterhändler beider Unternehmen nicht einigen.",
+   "link": "https://www.spiegel.de/wirtschaft/tesla-und-spacex-beenden-fusionsgespraeche-a-48dfc1b2-c250-4e26-88d4-e9f7bbd59b4e#ref=rss",
+   "published": "2026-12-07T12:46:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Firmen von Elon Musk: Fusion von Space-X und Tesla vorerst gescheitert",
+   "summary": "Die Fusion des Autobauers und des Weltraumkonzerns hätte ein Unternehmen im Wert von rund 3,5 Billionen Dollar geschaffen, das in einer Liga mit Apple, Nvidia, Alphabet und Microsoft gespielt hätte.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/tesla-space-x-elon-musk-li.3592217",
+   "published": "2026-12-07T12:15:20+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
   {
    "label": "FAZ",
    "title": "Neue Strategie: Der schwierige Aufbruch von Siemens",
@@ -523,69 +820,6 @@
    "published": "2026-12-03T09:47:12+00:00",
    "first_seen": "2026-12-04T06:55:22.013087+00:00",
    "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Milliarden-Schenkung - Grünen-Vorsitzender Banaszak bezeichnet Springer-Chef Döpfner als \"Erbschleicher\"",
-   "summary": "Der Grünen-Vorsitzende Banaszak hat den Chef des Axel-Springer-Konzerns, Mathias Döpfner, kritisiert.",
-   "link": "https://www.deutschlandfunk.de/gruenen-vorsitzender-banaszak-bezeichnet-springer-chef-doepfner-als-erbschleicher-100.html",
-   "published": "2026-12-03T08:26:24+00:00",
-   "first_seen": "2026-12-03T08:29:30.297267+00:00",
-   "paywall": false
-  },
-  {
-   "label": "FAZ",
-   "title": "Business-Ticker: Tech-Konzerne und Geheimdienst NSA fordern schnell neue Verschlüsselung",
-   "summary": "Nvidia-Chefjurist bringt Huang unter Druck: Wollte er seiner Freundin sogar einen Nvidia-Posten verschaffen? +++ Auslieferungsziel von Airbus für 2026 wackelt +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-openai-und-nsa-fordern-schnell-neuen-verschluesselungsstandard-faz-200452404.html",
-   "published": "2026-12-03T07:38:16+00:00",
-   "first_seen": "2026-12-03T08:29:30.297267+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Automobilindustrie: Stimmung in deutscher Autoindustrie sinkt – „Zick-Zack-Kurs“",
-   "summary": "Der Ifo-Geschäftsklimaindex der deutschen Autoindustrie sinkt deutlich. Warum der Strukturwandel und Chinas Konkurrenz den Standort belasten.",
-   "link": "https://www.wiwo.de/unternehmen/auto/ifo-geschaeftsklimaindex-stimmung-in-deutscher-autoindustrie-sinkt-zick-zack-kurs/100274670.html",
-   "published": "2026-12-03T07:25:13+00:00",
-   "first_seen": "2026-12-03T08:29:30.297267+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Politikwissenschaftler über Attac: „Die Militarisierung rechtfertigt heute vieles“",
-   "summary": "Das Netzwerk Attac stellt seinen Beirat neu auf. Mitglied Ulrich Brand über Fehler der globalisierungskritischen Bewegung und Chancen für heutige Proteste. mehr...",
-   "link": "https://taz.de/Politikwissenschaftler-ueber-Attac/!6234781/",
-   "published": "2026-12-03T06:02:00+00:00",
-   "first_seen": "2026-12-03T08:29:30.297267+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Mobilfunk: Apple gehen die Ersatzdisplays für das iPhone Duo aus",
-   "summary": "Risse im Bildschirm, Beulen am Scharnier, wartende Kunden: Beim 1999-Dollar-Falthandy kämpft der Konzern mit der Ersatzteilversorgung. Bei Neugeräten entspannt sich die Lage.",
-   "link": "https://www.handelsblatt.com/technik/iphone-duo-apple-gehen-die-ersatzdisplays-fuer-das-falthandy-aus/100274647.html",
-   "published": "2026-12-03T05:19:19+00:00",
-   "first_seen": "2026-12-03T08:29:30.297267+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "»Tech Creators«-Gipfel in Paris: Europäische Großkonzerne kündigen gemeinsame KI-Projekte an",
-   "summary": "Europa soll bei KI-Technologie und Rechenkapazität unabhängiger von China und den USA werden. Konzerne wie BMW, SAP und Siemens wollen dafür zusammenarbeiten.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/ki-initiative-europa-emmanuel-macron-rob-jetten-airbus-asml-bmw-mistral",
-   "published": "2026-12-03T01:20:16+00:00",
-   "first_seen": "2026-12-03T08:29:30.297267+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Videoplattform: Der Weg zu einem Verkauf von TikTok in Europa ist weit",
-   "summary": "Medienstaatsminister Wolfram Weimer will mit TikTok über ein europäisches Gemeinschaftsunternehmen verhandeln. In Amerika kam es wegen US-Sanktionen so. Wie realistisch ist ein Joint Venture in Europa?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/tiktok-in-europa-wolfram-weimer-will-joint-venture-erzwingen-201732881.html",
-   "published": "2026-12-02T17:58:03+00:00",
-   "first_seen": "2026-12-03T08:29:30.297267+00:00",
-   "paywall": true
   }
  ]
 }

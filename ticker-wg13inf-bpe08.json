@@ -1,7 +1,115 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-07T10:45:20.367803+00:00",
+ "updated": "2026-12-08T00:12:13.413448+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Oberlandesgericht - KI kann keinen Anwalt ersetzen",
+   "summary": "Rechtsanwälte dürfen ihre Schriftsätze nicht komplett von KI-Anwendungen schreiben lassen.",
+   "link": "https://www.deutschlandfunk.de/ki-kann-keinen-anwalt-ersetzen-102.html",
+   "published": "2026-12-07T23:58:55+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Legal Tech Monitor 2026: Wie der Rechtsmarkt wirklich mit KI arbeitet",
+   "summary": "Die Honorare beginnen sich zu bewegen, die Arbeitsabläufe von Anwälten bislang aber kaum. Der zweite Legal Tech Monitor zeigt, wie Kanzleien und Rechtsabteilungen auf KI reagieren und wo sie noch zögern.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/kostendruck-und-ki-rechtsabteilungen-holen-viel-von-kanzleien-zurueck-201753153.html",
+   "published": "2026-12-07T23:01:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Facebook-Konzern: Reisen buchen, Mails schreiben – Metas KI „Muse“ startet",
+   "summary": "„Muse“ soll Einkäufe erledigen und E-Mails verschicken – vor wichtigen Aktionen will Meta eine Freigabe einholen. Warum warnen Sicherheitsexperten trotzdem vor dem Assistenten?",
+   "link": "https://www.handelsblatt.com/technik/it-internet/facebook-konzern-reisen-buchen-mails-schreiben-metas-ki-muse-startet/100275808.html",
+   "published": "2026-12-07T20:57:52+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Sport und KI: Das Boxen im Zeitalter seiner technischen Reproduzierbarkeit",
+   "summary": "Um die Veränderungen zu verstehen, die künstliche Intelligenz im Boxsport und bei seinen Punktrichtern bewirkt, lohnt die Lektüre Walter Benjamins. mehr...",
+   "link": "https://taz.de/Sport-und-KI/!6236435/",
+   "published": "2026-12-07T18:43:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Größter Rückversicherer: Munich Re nimmt nach Cyberangriff Systeme vom Netz",
+   "summary": "Nach einem Hackerangriff führt der Rückversicherer einen kontrollierten Neustart aller Online-Systeme durch. Doch bis zur vollen Funktion könnte es einige Zeit dauern.",
+   "link": "https://www.wiwo.de/unternehmen/versicherer/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz/100275801.html",
+   "published": "2026-12-07T18:42:06+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyberangriff auf LG: Machen KI und Industrie 4.0 Unternehmen angreifbar?",
+   "summary": "Der Batteriehersteller LG Energy muss seine Fabriken nach einem Cyberangriff stilllegen. Worauf Unternehmen bei der Digitalisierung achten müssen.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/cyberangriff-auf-lg-machen-ki-und-industrie-4.0-unternehmen-angreifbar/100275633.html",
+   "published": "2026-12-07T17:55:07+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Meta, Google & Co: Wenn KI-Agenten Persönlichkeitsprofile erstellen",
+   "summary": "Künstliche Intelligenz kann E-Mails auswerten und Formulare ausfüllen. Wo liegen die rechtlichen Grenzen?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/meta-google-co-kollidieren-ki-agenten-mit-dem-datenschutz-201728228.html",
+   "published": "2026-12-07T16:19:34+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Elon Musks Unternehmen: Fusion von Tesla und SpaceX vorerst geplatzt",
+   "summary": "Schwerer Schlag für Elon Musks KI-Ambitionen: Die Unternehmen des US-Milliardärs haben die Gespräche über einen Zusammenschluss abgebrochen. Während die SpaceX-Aktie vorbörslich zwei Prozent zulegte, gaben die Papiere von Tesla neun…",
+   "link": "https://www.handelsblatt.com/video/unternehmen/elon-musks-unternehmen-fusion-von-tesla-und-spacex-vorerst-geplatzt/100275771.html",
+   "published": "2026-12-07T15:58:27+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "SZ-Depotcheck: „Ich bin nicht sicher, ob ich der KI da komplett vertrauen kann“",
+   "summary": "Maria muss sich einen neuen Job suchen und hat eine Künstliche Intelligenz befragt, wie sie am besten mit ihrem Ersparten umgehen soll. Im „SZ-Depotcheck“ gibt ein Experte seine Einschätzung zur Situation ab.",
+   "link": "https://www.sueddeutsche.de/projekte/artikel/wirtschaft/geldanlage-ki-arbeitslosigkeit-etf-anleihen-e822926/",
+   "published": "2026-12-07T14:54:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-News aktuell: Anduril und Palantir unter größten Rüstungskonzernen – MI6-Chefin warnt vor KI",
+   "summary": "Laut dem Friedensforschungsinstitut Sipri und der Geheimdienstchefin spielt Künstliche Intelligenz in der Kriegsführung eine immer größere Rolle.",
+   "link": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anduril-und-palantir-gehoeren-zu-den-groessten-ruestungskonzernen-der-welt/100245205.html",
+   "published": "2026-12-07T14:51:00+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Facebook-Mutterkonzern: Meta bringt seinen KI-Assistenten „Muse“ nach Deutschland",
+   "summary": "Die Software soll Einkäufe erledigen und E-Mails verschicken – vor wichtigen Aktionen will der US-Konzern eine Freigabe einholen. Sicherheitsexperten warnen dennoch vor dem Assistenten.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/meta-ki-assistent-muse-deutschland-datenschutz-li.3592422",
+   "published": "2026-12-07T14:17:23+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Wirtschaftspodcast: »Ist das eine Blase?«: Wie schützen wir uns besser vor Cyberangriffen, Frau Plattner?",
+   "summary": "Immer mehr Attacken treffen Unternehmen, Behörden und Privatpersonen. Wir haben Deutschlands höchste Cyberschützerin gefragt, was wir dagegen tun können.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/wirtschaftspodcast-cyberangriffe-bsi-claudia-plattner-unternehmen",
+   "published": "2026-12-07T11:12:51+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
+   "paywall": true
+  },
   {
    "label": "FAZ",
    "title": "Neue Strategie: Der schwierige Aufbruch von Siemens",
@@ -90,6 +198,15 @@
    "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/ki-nutzung-unter-gruendern-recherche-dominiert-laut-kfw-studie-accg-201744442.html",
    "published": "2026-12-07T08:05:31+00:00",
    "first_seen": "2026-12-07T10:45:20.367803+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Fast die Hälfte nutzt KI: Wofür Gründer Künstliche Intelligenz einsetzen",
+   "summary": "Klassische Recherche und Informationssuche dominieren gegenüber kreativem und automatisiertem Einsatz von KI-Werkzeugen.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/wofuer-ki-von-gruendern-am-haeufigsten-eingesetzt-wird-accg-201744442.html",
+   "published": "2026-12-07T08:05:31+00:00",
+   "first_seen": "2026-12-08T00:12:13.413448+00:00",
    "paywall": true
   },
   {
@@ -784,123 +901,6 @@
    "published": "2026-12-04T03:00:00+00:00",
    "first_seen": "2026-12-04T06:55:22.013087+00:00",
    "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "IT-Sicherheit: Das gefährlichste Tool des Internets – Wie KI Hackern die Macht über Daten, Konten und Maschinen verleiht",
-   "summary": "Datendiebstahl in fünf Minuten: Mit Software-Baukästen wie Artex können Hacker Cyberangriffe automatisieren – dank Künstlicher Intelligenz. Experten warnen vor KI-Attacken als Massenphänomen.",
-   "link": "https://www.handelsblatt.com/technik/ki/it-sicherheit-das-gefaehrlichste-tool-des-internets/100273222.html",
-   "published": "2026-12-04T03:00:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Lauterbach: Trump ist bei KI ein Sicherheitsrisiko",
-   "summary": "SPD-Politiker Lauterbach wünscht sich mehr Regulierung bei Künstlicher Intelligenz, wo eine Revolution kurz bevorstehe. Kritisch betrachtet er die Rolle von US-Präsident Trump.",
-   "link": "https://www.zdfheute.de/politik/ausland/maybrit-illner-ki-boom-sicherheit-gesetze-100.html",
-   "published": "2026-12-04T00:48:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": false
-  },
-  {
-   "label": "FAZ",
-   "title": "Humanoide Roboter: Nähen für die Roboter",
-   "summary": "Massenhaft sammelt die Industrie Videos von Menschen bei der Arbeit. Mit den Aufnahmen werden KI-Roboter trainiert. Schon bald könnten diese die Jobs der Menschen übernehmen.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wie-indiens-naeherinnen-humanoide-roboter-trainieren-die-ihre-jobs-ersetzen-sollen-201696048.html",
-   "published": "2026-12-03T21:41:22+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "KI-kritisches Buch von Sherry Turkle: Die Speichelleckerei wird uns umbringen",
-   "summary": "Die US-Soziologin Sherry Turkle ist eine der prominentesten KI-Skeptikerinnen. In ihrem neuen Buch warnt sie vor „künstlicher Intimität“. mehr...",
-   "link": "https://taz.de/Buch-von-US-Soziologin-ueber-KI-Die-Speichelleckerei-Sycophantism-wird-uns-umbringen/!6234709/",
-   "published": "2026-12-03T18:51:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: Dieses Projekt bei Siemens Healthineers zeigt, wie weit die SAP-KI ist",
-   "summary": "Der Medizintechniker optimiert die Wartung seiner Röntgen- und MRT-Geräte mithilfe von SAP. Projekte wie dieses sollen zeigen, dass die KI des Softwarekonzerns besser ist als ihr Ruf.",
-   "link": "https://www.wiwo.de/unternehmen/it/sap-ki-was-das-vorzeigeprojekt-bei-siemens-healthineers-zeigt/100274011.html",
-   "published": "2026-12-03T17:44:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Smarte Brille: Der Dieb, der sich selbst filmte",
-   "summary": "Die teuren, smarten Brillen von Meta sind begehrt. Wer sie stiehlt, sollte vorher allerdings wissen, was sie kann: Digitalisierung macht den klassischen Diebstahl schwieriger.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/diebstahl-kanada-meta-ray-ban-brille-li.3589286",
-   "published": "2026-12-03T15:58:17+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Risiken durch KI: Tech-Konzerne fordern raschen Wechsel bei Verschlüsselung",
-   "summary": "Acht Unternehmen schließen sich einer Warnung der US-Regierung an: Neue KI-Entwicklungen könnten verbreitete Verschlüsselung gefährden. Worauf die Konzerne drängen und was Verbraucher beachten müssen.",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/risiken-durch-ki-tech-konzerne-fordern-raschen-wechsel-bei-verschluesselung/100274573.html",
-   "published": "2026-12-03T15:32:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "KI in der US-Wirtschaft: So abhängig sind die USA vom KI-Boom",
-   "summary": "Jensen Huang muss sich im Senat kritischen Fragen stellen. Donald Trump dagegen verteidigt den Nvidia-Chef. Wer das verstehen will, sollte diese Grafiken kennen.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/ki-usa-wirtschaft-nvidia-jensen-huang-donald-trump",
-   "published": "2026-12-03T15:27:14+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Greenpeace: Verheerendes Umweltzeugnis für KI-Rechenzentren",
-   "summary": "Immer mehr KI-Rechenzentren werden gebaut - häufig auf Kosten der Umwelt. Greenpeace hat untersucht, wie 33 Projekte in Deutschland nach ökologischen und sozialen Kriterien abschneiden. Das Ergebnis: bemerkenswert schlecht.",
-   "link": "https://www.tagesschau.de/wirtschaft/greenpeace-kritik-rechenzentren-100.html",
-   "published": "2026-12-03T15:09:54+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Börse: Bitcoin bricht wegen Sicherheitsbedenken nach KI-Fortschritten ein",
-   "summary": "Der Kurs der Kryptowährung Bitcoin ist um fast zwölf Prozent eingebrochen. Der KI-Konzern Anthropic hatte Anfälligkeiten der gängigen Verschlüsselungstechnik nahegelegt.",
-   "link": "https://www.zeit.de/geld/2026-12/bitcoin-absturz-ki-verschluesselung-anthropic",
-   "published": "2026-12-03T15:02:46+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Business-Ticker: Auch BSI rät zu anderer Verschlüsselung wegen KI-Fortschritts",
-   "summary": "Urteil im Wirecard-Prozess soll im Januar 2027 gefällt werden +++ US-Konzerne wollen neue Digitalverschlüsselung +++ Nvidia-Chefjurist bringt Huang unter Druck +++ alle Neuigkeiten im Unternehmen-Liveblog",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-auch-bsi-raet-zu-anderer-verschluesselung-wegen-ki-fortschritts-faz-200452404.html",
-   "published": "2026-12-03T12:33:00+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "KI-Gipfel in Paris: „Wir können dieses Rennen gewinnen“",
-   "summary": "Frankreichs Präsident mahnt im KI-Wettrennen zur Eile und zu konkreten Fortschritten. BMW, Siemens und sechs andere europäische Unternehmen folgen dem Aufruf.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/milliardenprojekte-paris-und-berlin-blasen-zur-grossen-ki-offensive-accg-201739896.html",
-   "published": "2026-12-03T08:44:52+00:00",
-   "first_seen": "2026-12-04T06:55:22.013087+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "KI und Internet - EU verbietet \"Nudifier-Apps\": Digitales Ausziehen beliebiger Personen ohne Zustimmung",
-   "summary": "Ab heute sind in der Europäischen Union Online-Anwendungen verboten, mit denen sich Menschen auf Fotos ohne deren Zustimmung digital ausziehen lassen.",
-   "link": "https://www.deutschlandfunk.de/eu-verbietet-nudifier-apps-digitales-ausziehen-beliebiger-personen-ohne-zustimmung-106.html",
-   "published": "2026-12-03T08:26:24+00:00",
-   "first_seen": "2026-12-03T08:29:30.297267+00:00",
-   "paywall": false
   }
  ]
 }
