@@ -1,7 +1,88 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-08T22:49:09.080365+00:00",
+ "updated": "2026-12-09T07:21:30.417832+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Cybersicherheit - KI-Unternehmen Anthropic untersagt Nutzung von Claude zum Knacken von Verschlüsselungen",
+   "summary": "Das KI-Unternehmen Anthropic hat seine Nutzungsrichtlinien verschärft und den Einsatz seines Modells Claude zum Überwinden von Verschlüsselungen untersagt.",
+   "link": "https://www.deutschlandfunk.de/ki-unternehmen-anthropic-untersagt-nutzung-von-claude-zum-knacken-von-verschluesselungen-100.html",
+   "published": "2026-12-09T07:18:03+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Ana Paula Assis: »Man muss sich damit wohlfühlen, sich unwohl zu fühlen.«",
+   "summary": "Ana Paula Assis verantwortet das Geschäft von IBM in mehr als 170 Ländern. Ihr Rat an Deutschland: mehr Mut zum Risiko. Hören Sie die Folge hier in einer KI-Übersetzung.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/ana-paula-assis-ibm-risikobereitschaft-ceo-podcast",
+   "published": "2026-12-09T07:07:27+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Marktbericht: DAX vor positivem Start",
+   "summary": "Die weltweiten Sorgen um die Nachhaltigkeit des KI-Booms halten an, dennoch haben sich die US-Börsen am Dienstag im späten Geschäft noch deutlich erholt. Dem DAX winkt daher ein höherer Start.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+   "published": "2026-12-09T06:38:29+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Künstliche Intelligenz: Anthropic verbietet das Knacken von Verschlüsselung mit Claude",
+   "summary": "Anthropic untersagt Kunden das Knacken von Verschlüsselungen mit dem KI‑Modell Claude. Welche Rolle die NSA und Post-Quanten-Kryptografie dabei spielen.",
+   "link": "https://www.wiwo.de/unternehmen/it/anthropic-verbietet-das-knacken-von-verschluesselung-mit-claude/100276237.html",
+   "published": "2026-12-09T05:57:15+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Nikkei, Topix, CSI 300: Asiens Börsen geben nach – Sorgen um KI-Sektor und US-Zinsen belasten",
+   "summary": "Die Stimmung der Anleger wird von geopolitischen Spannungen und regulatorischen Risiken gedämpft. In Japan ziehen vor allem Halbleiterwerte den Markt ins Minus.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-geben-nach-sorgen-um-ki-sektor-und-us-zinsen-belasten/100276181.html",
+   "published": "2026-12-09T04:48:20+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Geldanlage: Das sind die fünf Aktien-Enttäuschungen des Jahres",
+   "summary": "Rüstung, KI-Chips, Abnehmspritzen: Mit Aktien solcher Firmen lässt sich doch bestimmt ein Vermögen machen, oder? Ein Blick auf das Börsenjahr 2026 zeigt, wie weit Anleger damit danebenliegen konnten.",
+   "link": "https://www.spiegel.de/wirtschaft/service/geldanlage-das-sind-die-fuenf-aktien-enttaeuschungen-des-jahres-a-8869c524-e954-4928-92e8-c9239587fd1e#ref=rss",
+   "published": "2026-12-09T04:30:00+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "US-Notenbank: „Schrecklicher Fehler“ oder Befreiungsschlag? Die heikle Mission der Fed in ihrer Dezember-Sitzung",
+   "summary": "Die Inflation bleibt hartnäckig, gleichzeitig erschüttern Sorgen um das KI-Geschäft die Börsen. Vor dem letzten Zinsentscheid des Jahres gehen selbst unter Experten die Meinungen auseinander.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/federal-reserve-droht-ein-schrecklicher-fehler-bei-der-zinspolitik/100274502.html",
+   "published": "2026-12-09T03:00:00+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: Samsung baut KI-Kühlgeschäft mit Rekordübernahme aus",
+   "summary": "Samsung Electronics übernimmt den US-Kühltechnikhersteller Modexus Solutions für rund 14,5 Milliarden Dollar. Es ist der größte Kauf in der Geschichte des südkoreanischen Elektronikriesen.",
+   "link": "https://www.handelsblatt.com/unternehmen/kuenstliche-intelligenz-samsung-baut-ki-kuehlgeschaeft-mit-rekorduebernahme-aus/100276177.html",
+   "published": "2026-12-09T01:44:41+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
+   "summary": "Die Beschränkungen gelten selbst für geprüfte IT-Sicherheitsexperten. Sie erfassen auch Forschung an Verfahren, die vor Angriffen mit Quantencomputern schützen sollen.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
+   "published": "2026-12-09T00:02:55+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Cybersicherheit: Anthropic schränkt KI-Nutzung zum Knacken von Verschlüsselungen ein",
@@ -820,60 +901,6 @@
    "published": "2026-12-04T16:42:49+00:00",
    "first_seen": "2026-12-04T22:54:03.137467+00:00",
    "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI-Boom: Indien sieht sich als Gewinner der Nvidia-Affäre – doch in der Bevölkerung wächst die Angst",
-   "summary": "Während die USA den Chip-Export nach Südostasien beschränken, bauen Google und Reliance in Indien Rechenzentren für Milliarden. Doch Bauern fürchten um ihre Lebensgrundlage.",
-   "link": "https://www.handelsblatt.com/politik/international/ki-boom-wie-indien-von-der-nvidia-affaere-profitiert/100274794.html",
-   "published": "2026-12-04T15:58:32+00:00",
-   "first_seen": "2026-12-04T22:54:03.137467+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "KI knackt Verschlüsselung: Erst die Krypto-Konten – und morgen Ihr Geld?",
-   "summary": "Können KI-Agenten bald jegliche Verschlüsselungen knacken? Was gestern nach Dystopie klang, gilt heute als reale Gefahr. Im Zentrum der Sorgen steht dabei der Sicherheitsstandard RSA.",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/wenn-ki-verschluesselung-bricht-sind-krypto-und-geld-noch-sicher/100275110.html",
-   "published": "2026-12-04T15:50:24+00:00",
-   "first_seen": "2026-12-04T22:54:03.137467+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Aktien: Crash bei Kupfer und Gold als Einstiegschance für Minenwerte?",
-   "summary": "Das Ende des KI-Hypes lässt Kupfer und Gold zeitweise auf den tiefsten Stand seit mehr als einem Jahr fallen – und Minenaktien gleich mit. Sollten Anleger zukaufen oder warten?",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/aktien-crash-bei-kupfer-und-gold-als-einstiegschance-fuer-minenwerte/100271610.html",
-   "published": "2026-12-04T15:30:19+00:00",
-   "first_seen": "2026-12-04T22:54:03.137467+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Dow, S&P 500, Nasdaq: Wall Street notiert im Minus – Nvidia-Aktie fällt mehr als acht Prozent",
-   "summary": "An den US-Börsen trübt sich die Stimmung zum Wochenschluss ein. Besonders belasten Anlegerinnen und Anleger Sorgen rund um Künstliche Intelligenz.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-wall-street-notiert-im-minus-nvidia-aktie-faellt/100275073.html",
-   "published": "2026-12-04T15:15:21+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "BörsenTag: Ein neues Risiko bedroht die Börsen",
-   "summary": "Die Gefahr, dass KI Verschlüsselungssysteme überwinden könnte, betrifft nicht nur den Bitcoin. Für mehrere Branchen könnte es teuer werden.",
-   "link": "https://www.wiwo.de/finanzen/boerse/ki-bedroht-verschluesselung-die-folgen-fuer-banken-und-bitcoin/100275146.html",
-   "published": "2026-12-04T13:52:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "OECD warnt vor KI-Risiken für Weltwirtschaft",
-   "summary": "Künstlichen Intelligenz berge erhebliche Risiken und könne \"realen Schaden\" anrichten, warnt die Industrieländer-Organisation OECD - auch wenn sie gleichzeitig zu Wirtschaftswachstum führe.",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/oecd-konjunkturprognose-ki-gefahr-weltwirtschaft-100.html",
-   "published": "2026-12-04T13:46:29+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
   }
  ]
 }

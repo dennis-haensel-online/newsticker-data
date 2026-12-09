@@ -1,7 +1,25 @@
 {
  "id": "wg11iw-bpe01",
- "updated": "2026-12-08T22:49:09.080365+00:00",
+ "updated": "2026-12-09T07:21:30.417832+00:00",
  "items": [
+  {
+   "label": "tagesschau",
+   "title": "Marktbericht: DAX vor positivem Start",
+   "summary": "Die weltweiten Sorgen um die Nachhaltigkeit des KI-Booms halten an, dennoch haben sich die US-Börsen am Dienstag im späten Geschäft noch deutlich erholt. Dem DAX winkt daher ein höherer Start.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
+   "published": "2026-12-09T06:38:29+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Beyond the obvious: Mit Netz und doppelten Kosten",
+   "summary": "IRIS² ist ein europäisches Satellitennetz, speziell für Resilienz, Interkonnektivität und Sicherheit; SATCOMBw 4 ist als eigenes deutsches geplant – was soll das?",
+   "link": "https://www.handelsblatt.com/audio/bto/beyond-the-obvious-mit-netz-und-doppelten-kosten/100276250.html",
+   "published": "2026-12-09T05:30:00+00:00",
+   "first_seen": "2026-12-09T07:21:30.417832+00:00",
+   "paywall": true
+  },
   {
    "label": "taz",
    "title": "Lieferkettengesetz: Widerstandsfähig durch gute Arbeitsbedingungen",
@@ -91,15 +109,6 @@
    "published": "2026-12-05T15:53:31+00:00",
    "first_seen": "2026-12-05T21:09:37.354140+00:00",
    "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Natur - Große Blaue Holzbiene ist Insekt des Jahres 2027",
-   "summary": "Die Große Blaue Holzbiene ist Insekt des Jahres 2027 in Deutschland, Österreich und der Schweiz. Sie stehe beispielhaft für Veränderungen der Insektenfauna im Zuge des Klimawandels, befand die Senckenberg Gesellschaft für Naturforschung.",
-   "link": "https://www.deutschlandfunk.de/grosse-blaue-holzbiene-ist-insekt-des-jahres-102.html",
-   "published": "2026-12-04T15:16:00+00:00",
-   "first_seen": "2026-12-04T15:32:36.316167+00:00",
-   "paywall": false
   }
  ]
 }
