@@ -1,6 +1,6 @@
 {
  "id": "wg13iw-bpe21",
- "updated": "2026-12-09T22:56:28.016049+00:00",
+ "updated": "2026-12-10T10:59:13.363301+00:00",
  "items": [
   {
    "label": "ZDF",
@@ -9,6 +9,15 @@
    "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5253741",
    "published": "2026-12-09T15:40:00+00:00",
    "first_seen": "2026-12-09T22:56:28.016049+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Integrationsklima: \"Zugewanderte [...] bewerten das Integrationsklima weiterhin deutlich positiver\"",
+   "summary": "Vorstellung des Integrationsbarometers 2026 durch den Sachverständigenrat für Integration und Migration",
+   "link": "https://www.phoenix.de/svr-integrationsbarometer-a-5253193.html",
+   "published": "2026-12-09T15:40:00+00:00",
+   "first_seen": "2026-12-10T10:59:13.363301+00:00",
    "paywall": false
   },
   {
@@ -199,60 +208,6 @@
    "published": "2026-12-06T12:00:59+00:00",
    "first_seen": "2026-12-06T19:40:41.341300+00:00",
    "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Wirtschaftspolitik: Dachdeckermeister Dittrich verpackt seine Grünen-Kritik in ein Sandwich",
-   "summary": "Die Grünen setzen beim Bundesparteitag auf Wachstum, Bürokratieabbau – und eine Vermögensteuer. Handwerkspräsident Jörg Dittrich ist mit manchem davon uneins.",
-   "link": "https://www.wiwo.de/politik/deutschland/gruenen-parteitag-handwerkspraesident-warnt-vor-vermoegensteuer/100275334.html",
-   "published": "2026-12-06T08:00:00+00:00",
-   "first_seen": "2026-12-06T11:10:40.702895+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Konjunkturprognose: Deutsche Exporte steuern 2026 auf Rekord zu",
-   "summary": "Deutschen Unternehmen winkt dieses Jahr ein historisch starkes Geschäft im Ausland. Vor allem der heimische Kontinent erweist sich als Säule. Aber auch mit den USA unter Trump läuft es wieder besser.",
-   "link": "https://www.wiwo.de/politik/konjunktur/prognose-saeule-europa-deutsche-exporte-steuern-2026-auf-rekord-zu/100275388.html",
-   "published": "2026-12-06T04:00:05+00:00",
-   "first_seen": "2026-12-06T11:10:40.702895+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Berlin - Grünen-Bundesparteitag: Brantner und Banaszak als Vorsitzende wiedergewählt",
-   "summary": "Die Grünen-Bundesvorsitzenden Brantner und Banaszak sind auf dem Parteitag in Berlin wiedergewählt worden. Bei dem Treffen stand heute außerdem die Wirtschaftspolitik im Mittelpunkt. Beim Thema Vermögenssteuer musste die Parteiführung eine…",
-   "link": "https://www.deutschlandfunk.de/gruenen-bundesparteitag-brantner-und-banaszak-als-vorsitzende-wiedergewaehlt-100.html",
-   "published": "2026-12-05T20:44:50+00:00",
-   "first_seen": "2026-12-05T21:09:37.354140+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Wirtschaftspolitik: Der Handwerkspräsident bringt den Grünen ein Sandwich mit",
-   "summary": "Die Grünen setzen beim Bundesparteitag auf Wachstum, Bürokratieabbau - und eine Vermögensteuer. Handwerkspräsident Jörg Dittrich ist mit manchem davon uneins.",
-   "link": "https://www.wiwo.de/politik/deutschland/wirtschaftspolitik-der-handwerkspraesident-bringt-den-gruenen-ein-sandwich-mit/100275334.html",
-   "published": "2026-12-05T17:06:33+00:00",
-   "first_seen": "2026-12-05T21:09:37.354140+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Parteitag: Grüne wollen Krisen-Preisdeckel für Nahrung und Energie, Vermögenssteuer soll ab 100 Millionen Euro kommen",
-   "summary": "Nach dem Zwist um die Ausrichtung der Wirtschaftspolitik hat der Grünen-Parteitag Kompromisse gefasst: Die Partei will Wachstum und Deregulierung – aber auch Bezahlbarkeit und Preiseingriffe.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/parteitag-gruene-wollen-krisen-preisdeckel-und-vermoegenssteuer/100273880.html",
-   "published": "2026-12-05T16:57:50+00:00",
-   "first_seen": "2026-12-05T21:09:37.354140+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Grüner Bundesparteitag: Grüne melden Führungsanspruch in der Wirtschaftspolitik an",
-   "summary": "Die Ökopartei will Wachstum. Die Basis setzt sich aber in einem Punkt gegen die Spitze durch: Vermögen sollen ab 100 Millionen Euro besteuert werden. mehr...",
-   "link": "https://taz.de/Gruener-Bundesparteitag/!6236407/",
-   "published": "2026-12-05T16:19:00+00:00",
-   "first_seen": "2026-12-05T21:09:37.354140+00:00",
-   "paywall": false
   }
  ]
 }

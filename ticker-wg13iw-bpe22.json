@@ -1,7 +1,16 @@
 {
  "id": "wg13iw-bpe22",
- "updated": "2026-12-09T22:56:28.016049+00:00",
+ "updated": "2026-12-10T10:59:13.363301+00:00",
  "items": [
+  {
+   "label": "ZEIT",
+   "title": "Automobilindustrie: China exportiert erstmals mehr als zehn Millionen Autos im Jahr",
+   "summary": "Während der Absatz innerhalb des Landes stark sinkt, steigt der Export chinesischer Autos weiter an. Mehr als die Hälfte der Exporte sind E-Autos oder Hybridautos.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/autoexport-china-automobilindustrie-e-autos-absatz-gxe",
+   "published": "2026-12-10T08:27:03+00:00",
+   "first_seen": "2026-12-10T10:59:13.363301+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Migration - USA: Supreme Court wird Abschiebungen in Drittländer wohl nicht stoppen",
@@ -63,6 +72,15 @@
    "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5253741",
    "published": "2026-12-09T15:40:00+00:00",
    "first_seen": "2026-12-09T22:56:28.016049+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Integrationsklima: \"Zugewanderte [...] bewerten das Integrationsklima weiterhin deutlich positiver\"",
+   "summary": "Vorstellung des Integrationsbarometers 2026 durch den Sachverständigenrat für Integration und Migration",
+   "link": "https://www.phoenix.de/svr-integrationsbarometer-a-5253193.html",
+   "published": "2026-12-09T15:40:00+00:00",
+   "first_seen": "2026-12-10T10:59:13.363301+00:00",
    "paywall": false
   },
   {
@@ -324,60 +342,6 @@
    "link": "https://www.faz.net/aktuell/wirtschaft/mercedes-mitarbeiter-arbeiten-laenger-werke-bleiben-erhalten-accg-201748880.html",
    "published": "2026-12-06T12:00:59+00:00",
    "first_seen": "2026-12-06T19:40:41.341300+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Globalisierungskritiker Dani Rodrik: Warum Deutschlands Zeit als Industrieriese endet",
-   "summary": "Deutschlands Tage als Industrieriese sind gezählt, sagt Dani Rodrik. Der Harvard-Ökonom sieht darin aber kein Drama: Die Regierung müsse daraus nur die richtigen Schlüsse ziehen.",
-   "link": "https://www.spiegel.de/wirtschaft/globalisierungskritiker-dani-rodrik-warum-deutschlands-zeit-als-industrieriese-endet-a-c0221474-5ad2-4a89-a937-344399f75efb#ref=rss",
-   "published": "2026-12-06T08:40:00+00:00",
-   "first_seen": "2026-12-06T11:10:40.702895+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Prognose: Säule Europa – Deutsche Exporte steuern 2026 auf Rekord zu",
-   "summary": "Deutschen Unternehmen winkt dieses Jahr ein historisch starkes Geschäft im Ausland – vor allem in Europa. Aber auch mit den USA unter Trump läuft es wieder besser.",
-   "link": "https://www.handelsblatt.com/politik/konjunktur/prognose-saeule-europa-deutsche-exporte-steuern-2026-auf-rekord-zu/100275408.html",
-   "published": "2026-12-06T08:29:41+00:00",
-   "first_seen": "2026-12-06T11:10:40.702895+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Prognose: Säule Europa: Deutsche Exporte steuern 2026 auf Rekord zu",
-   "summary": "Deutschen Unternehmen winkt dieses Jahr ein historisch starkes Geschäft im Ausland. Vor allem der heimische Kontinent erweist sich als Säule. Aber auch mit den USA unter Trump läuft es wieder besser.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/prognose-saeule-europa-deutsche-exporte-steuern-2026-auf-rekord-zu/100275385.html",
-   "published": "2026-12-06T04:00:05+00:00",
-   "first_seen": "2026-12-06T11:10:40.702895+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Konjunkturprognose: Deutsche Exporte steuern 2026 auf Rekord zu",
-   "summary": "Deutschen Unternehmen winkt dieses Jahr ein historisch starkes Geschäft im Ausland. Vor allem der heimische Kontinent erweist sich als Säule. Aber auch mit den USA unter Trump läuft es wieder besser.",
-   "link": "https://www.wiwo.de/politik/konjunktur/prognose-saeule-europa-deutsche-exporte-steuern-2026-auf-rekord-zu/100275388.html",
-   "published": "2026-12-06T04:00:05+00:00",
-   "first_seen": "2026-12-06T11:10:40.702895+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Volksrepublik in der WTO: Chinas Urknall",
-   "summary": "Vor 25 Jahren trat China der Welthandelsorganisation bei. Hunderte Millionen Chinesen haben davon profitiert, die Bilanz im Westen fällt gemischter aus.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/volksrepublik-25-jahre-in-der-wto-chinas-urknall-201743709.html",
-   "published": "2026-12-05T18:17:45+00:00",
-   "first_seen": "2026-12-05T21:09:37.354140+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Wirtschaftsbücher: Die Globalisierung ist auch nicht mehr, was sie mal war",
-   "summary": "Ein Buch erzählt die Geschichte der Globalisierung anhand eines Schiffes. Für die Zeit danach liefern zwei Autoren eine Anleitung zum Handelskrieg.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/globalisierung-im-wandel-was-ein-schiff-darueber-erzaehlt-accg-201298751.html",
-   "published": "2026-12-05T15:53:31+00:00",
-   "first_seen": "2026-12-05T21:09:37.354140+00:00",
    "paywall": true
   }
  ]
