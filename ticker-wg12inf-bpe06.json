@@ -1,7 +1,52 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-11T04:12:07.759114+00:00",
+ "updated": "2026-12-11T21:35:18.778887+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Bericht - Für Cyberabwehr zuständiges US-Militärkommando von Hackerangriff betroffen",
+   "summary": "Das für die Cyberabwehr zuständige US-Militärkommando ist einem Medienbericht zufolge Ziel eines Hackerangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/fuer-cyberabwehr-zustaendiges-us-militaerkommando-von-hackerangriff-betroffen-102.html",
+   "published": "2026-12-11T21:16:15+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cybersicherheit: Kunden kritisieren Fintech Kontist für Umgang mit Cyberangriff",
+   "summary": "Auch eine Woche nach dem IT-Sicherheitsvorfall sagen einige Kontist-Kunden, sie hätten keinen Zugriff auf ihr Konto. Sie werfen dem Berliner Fintech eine mangelhafte Kommunikation vor.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-kunden-kritisieren-fintech-kontist-fuer-umgang-mit-cyberangriff/100274433.html",
+   "published": "2026-12-11T19:20:11+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Automatische Angriffe: Die plötzliche Flut KI-gestützter Hackerangriff",
+   "summary": "Cyberattacken durch KI-Agenten ­erschüttern die Wirtschaft. Es gibt Gegenmaßnahmen. Ob sie auf ­Dauer helfen gegen technologisch hochgerüstete Netzkriminelle?",
+   "link": "https://www.wiwo.de/unternehmen/it/cyberangriffe-durch-ki-wie-ki-agenten-die-wirtschaft-bedrohen/100276495.html",
+   "published": "2026-12-11T17:18:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Statt Automontage: VW will Chips in Dresden entwickeln",
+   "summary": "Die letzten Autos rollten in der Gläsernen Manufaktur in Dresden bereits 2025 vom Band. Ab den 2030er Jahren will Volkswagen dort eigene Chips entwickeln.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/vw-dresden-halbleiter-100.html",
+   "published": "2026-12-11T15:15:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "VW: Volkswagen will in Dresden künftig Chips entwickeln",
+   "summary": "Autos werden in der Gläsernen Manufaktur von VW in Dresden nicht mehr gebaut. Jetzt sollen Halbleiter die Zukunft des Standorts sichern.",
+   "link": "https://www.wiwo.de/unternehmen/auto/vw-autobauer-will-in-dresden-kuenftig-chips-entwickeln/100277046.html",
+   "published": "2026-12-11T13:04:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Nvidia: Huang sagt US-Kongress schärfere Ausfuhr-Kontrollen von KI-Chips zu",
@@ -127,51 +172,6 @@
    "published": "2026-12-07T17:55:07+00:00",
    "first_seen": "2026-12-08T00:12:13.413448+00:00",
    "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Wirtschaftspodcast: »Ist das eine Blase?«: Wie schützen wir uns besser vor Cyberangriffen, Frau Plattner?",
-   "summary": "Immer mehr Attacken treffen Unternehmen, Behörden und Privatpersonen. Wir haben Deutschlands höchste Cyberschützerin gefragt, was wir dagegen tun können.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/wirtschaftspodcast-cyberangriffe-bsi-claudia-plattner-unternehmen",
-   "published": "2026-12-07T11:12:51+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
-   "summary": "Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm. Die Produktion wurde weltweit gestoppt, die wirtschaftlichen Folgen sind aktuell nicht absehbar. Das setzt auch die Aktie unter Druck.",
-   "link": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
-   "published": "2026-12-07T08:08:11+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
-   "summary": "Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/suedkorea-cyberangriff-lg-stoppt-weltweite-batterieproduktion/100275514.html",
-   "published": "2026-12-07T07:27:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Elektromobilität: Batteriehersteller LG stoppt nach Cyberangriff Produktion weltweit",
-   "summary": "LG Energy Solution wurde Ziel eines Hackerangriffs. Der Batteriehersteller stellte daraufhin die Produktion in allen Werken weltweit ein und schaltete Netzwerksysteme ab.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/lg-energy-solution-cyberangriff-produktion-stopp-tesla-gxe",
-   "published": "2026-12-07T06:04:40+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "LG stoppt wegen Cyberangriffs weltweit Batterieproduktion",
-   "summary": "Netzwerksysteme ‌vorsorglich abgeschaltet: Nach einem Cyberangriff hat LG Energy Solution seine Produktion gestoppt. Von möglichen Lieferausfällen sind viele namhafte Elektroautohersteller betroffen.",
-   "link": "https://www.spiegel.de/wirtschaft/lg-stoppt-wegen-cyberangriffs-weltweit-batterieproduktion-a-e2b8ee2f-6632-4071-aa71-9326a5167154#ref=rss",
-   "published": "2026-12-07T05:41:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
   }
  ]
 }

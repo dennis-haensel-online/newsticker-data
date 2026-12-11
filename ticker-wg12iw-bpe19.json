@@ -1,7 +1,61 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-11T04:12:07.759114+00:00",
+ "updated": "2026-12-11T21:35:18.778887+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Statistik - Über 60-Jährige überdurchschnittlich häufiger arbeitslos",
+   "summary": "Erwerbsfähige Menschen sind laut einem Zeitungsbericht in den letzten Jahren vor der Rente häufiger arbeitslos als Jüngere.",
+   "link": "https://www.deutschlandfunk.de/ueber-60-jaehrige-ueberdurchschnittlich-haeufiger-arbeitslos-104.html",
+   "published": "2026-12-11T21:16:15+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Evonik: Chemiekonzern will Raketentreibstoff in Deutschland herstellen",
+   "summary": "Die Luft- und Raumfahrtbranche ist ein Wachstumsmarkt: Der Chemiekonzern Evonik plant deshalb in Deutschland eine Anlage für eine Komponente von Raketentreibstoffen. Binnen drei Jahren soll der Betrieb losgehen.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/evonik-chemiekonzern-will-raketentreibstoff-in-deutschland-herstellen-a-a265596c-086b-4985-b557-c71a9745c464#ref=rss",
+   "published": "2026-12-11T16:31:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Riedls Dax-Radar: Drei Signale, die über die Zukunft des Dax entscheiden",
+   "summary": "Die US-Notenbank zeigt Muskeln, die EZB dürfte nachziehen. Aktien rutschen ab, Bonds halten sich noch. Rettet wieder billigeres Rohöl den Trend? Eine Kolumne.",
+   "link": "https://www.wiwo.de/finanzen/boerse/dax-nach-der-fed-entscheidung-welche-kursrisiken-jetzt-drohen/100277054.html",
+   "published": "2026-12-11T14:13:42+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Bauministerium: Wohngelderhöhung zum Januar fällt aus",
+   "summary": "Die geplante Erhöhung beim Wohngeld fällt aus: Der Bundestag setzt die Teuerungsanpassung aus. Was der Beschluss für Rentner und Familien bedeutet.",
+   "link": "https://www.wiwo.de/politik/deutschland/bauministerium-wohngelderhoehung-zum-januar-faellt-aus/100277111.html",
+   "published": "2026-12-11T13:23:30+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Deindustrialisierung in Deutschland: Jede vierte deutsche Region verliert Industrie",
+   "summary": "Die Deindustrialisierung trifft einzelne Regionen besonders hart. Anderswo in Deutschland wächst sie hingegen, wie eine neue Studie des Ifo-Instituts zeigt.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/deindustrialisierung-industrie-deutschland-ifo-studie-gxe",
+   "published": "2026-12-11T10:10:44+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Sachsen-Anhalt: Wie wäre es mit einer Offensive für bezahlbares Leben? So ließe sich die AfD stoppen",
+   "summary": "Die AfD profitiert vom wirtschaftlichen Frust von Menschen, ohne Lösungen anzubieten. Höchste Zeit, dass die demokratischen Parteien kluge Wirtschaftspolitik entgegensetzen.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/afd-wirtschaftspolitik-kommentar-sachsen-anhalt-buerger-lebenshaltungskosten-bundesregierung-li.3593549",
+   "published": "2026-12-11T06:06:26+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "+++ USA unter Trump +++: Trump lädt laut Bericht Eisenkot nach Washington ein",
@@ -549,114 +603,6 @@
    "link": "https://www.wiwo.de/politik/europa/euro-waechter-de-cos-will-als-ezb-chef-an-massvollem-tempo-bei-inflationsbekaempfung-festhalten/100275784.html",
    "published": "2026-12-07T18:03:52+00:00",
    "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Ökonomenkrach: Ohrfeige für Wirtschaftsweise",
-   "summary": "Im Streit der Wirtschaftsweisen hat das Verwaltungsgericht Wiesbaden gegen die Vorsitzende und die Ratsmehrheit entschieden. Es ist Zeit, über persönliche Konsequenzen nachzudenken.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/streit-im-sachverstaendigenrat-ohrfeige-fuer-wirtschaftsweise-201752631.html",
-   "published": "2026-12-07T15:00:42+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Konjunktur: Die „zerrissene“ Industrie: Wie sich 15 Branchen in Deutschland in völlig konträre Richtungen entwickeln",
-   "summary": "Ein neuer Bericht zeigt: Die deutsche Industrie droht das fünfte Jahr in Folge zu schrumpfen. Es zeigt sich eine erhebliche Zweiteilung: Vielen Branchen geht es miserabel – andere laufen rund.",
-   "link": "https://www.handelsblatt.com/politik/konjunktur/konjunktur-wie-es-die-15-grossen-industriebranchen-zerreisst/100274929.html",
-   "published": "2026-12-07T14:43:43+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Wirtschaftskrise: Die Regierung braucht einen Plan für mehr Wachstum",
-   "summary": "SPD und Union müssen viel mehr für eine gute wirtschaftliche Zukunft tun. Die Rezepte dafür liegen auf dem Tisch.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/wirtschaftskrise-bundesregierung-deutschland-wachstum-afd-kommentar-li.3591960",
-   "published": "2026-12-07T14:34:29+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Wirtschaftswachstum in der Eurozone: Wirtschaft im Euroraum wuchs im Sommer weniger schnell",
-   "summary": "Das Bruttoinlandsprodukt der Eurozone wächst immer langsamer. Laut Prognosen dürfte selbst das Weihnachtsgeschäft keine Trendwende bringen.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/wirtschaftswachstum-euro-zone-bip-oelpreise-sp-global-gxe",
-   "published": "2026-12-07T11:53:35+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Statistisches Bundesamt - Niedriglohnsektor in Deutschland schrumpft - höherer Mindestlohn wirkt",
-   "summary": "Der Niedriglohn-Sektor in Deutschland ist geschrumpft. Wie das Statistische Bundesamt in Wiesbaden mitteilte, gab es im vergangenen April rund 5,1 Millionen solcher Beschäftigungsverhältnisse. Das entspricht knapp 13 Prozent aller Jobs.…",
-   "link": "https://www.deutschlandfunk.de/niedriglohnsektor-in-deutschland-schrumpft-hoeherer-mindestlohn-wirkt-102.html",
-   "published": "2026-12-07T10:29:50+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Ifo-Institut - Umfrage: Ein Viertel aller Eltern hat Schwierigkeiten bei Kitaplatz-Suche",
-   "summary": "​Fast jede vierte Familie in Deutschland hat laut einer repräsentativen Umfrage des Ifo-Instituts große Schwierigkeiten, einen Platz in einer Kindertagesstätte zu ‌finden.",
-   "link": "https://www.deutschlandfunk.de/umfrage-ein-viertel-aller-eltern-hat-schwierigkeiten-bei-kitaplatz-suche-100.html",
-   "published": "2026-12-07T10:29:50+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "19 neue Messen geplant: Deutschlands Messebranche präsentiert 2027 viele Premieren",
-   "summary": "Deutschlands Konjunktur schwächelt, das bekommen auch Messeanbieter zu spüren: Viele Firmen kommen zwar noch zu Messen, buchen aber weniger Ausstellungsfläche. Wie geht es im kommenden Jahr weiter?",
-   "link": "https://www.handelsblatt.com/politik/deutschland/19-neue-messen-geplant-deutschlands-messebranche-praesentiert-2027-viele-premieren/100275652.html",
-   "published": "2026-12-07T10:26:08+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geschäftsklima: Deutsche Firmen wollen mehr in China investieren",
-   "summary": "Mit den Investitionen wollen die deutschen Unternehmen nicht nur besser mit der chinesischen Konkurrenz mithalten, sondern weltweit wettbewerbsfähiger werden. Doch es bleiben Probleme.",
-   "link": "https://www.handelsblatt.com/unternehmen/geschaeftsklima-deutsche-firmen-wollen-mehr-in-china-investieren/100275595.html",
-   "published": "2026-12-07T09:54:04+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Konjunktur: Industrie mit unerwartetem Auftragsminus – Auto- und Maschinenbauer schwach",
-   "summary": "Die Industrieaufträge sind überraschend um mehr als drei Prozent gesunken. Experten machen dafür mehrere Gründe aus und sehen die Branche weiter unter Druck.",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/konjunktur-industrie-mit-unerwartetem-auftragsminus/100275581.html",
-   "published": "2026-12-07T09:18:54+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Gen Z: „Die Demut kehrt zurück – aber nicht bei allen“",
-   "summary": "Vier-Tage-Woche, Homeoffice – lange bestimmte die Generation Z die Bedingungen am Arbeitsmarkt. Jetzt schrumpft das Jobangebot für Einsteiger massiv. Wie forsch können sie noch auftreten?",
-   "link": "https://www.handelsblatt.com/karriere/gen-z-sie-koennen-ihre-wuensche-besser-durchsetzen-als-fruehere-generationen/100256476.html",
-   "published": "2026-12-07T09:13:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Vermögen: Bin ich schon reich oder nicht? Dieser Rechner liefert die Antwort",
-   "summary": "Trotz Inflation zeigen aktuelle Daten, dass die Vermögen in Deutschland gewachsen sind. Der Handelsblatt-Rechner zeigt Ihnen, wo Sie im Vergleich zur deutschen Bevölkerung stehen.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/reichtum-wo-ihr-vermoegen-im-grossen-deutschland-vergleich-steht/100149729.html",
-   "published": "2026-12-07T08:38:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Bitcoin-Kurs aktuell: Bitcoin-Kurs bewegt sich nahe seines Drei-Jahres-Tief",
-   "summary": "Die US-Inflation stieg im Oktober um 0,4 Prozent zum Vormonat. Experten hatten mit 0,3 Prozent gerechnet. Der Bitcoin-Kurs gibt nach.",
-   "link": "https://www.wiwo.de/finanzen/boerse/bitcoin-kurs-aktuell-bitcoin-bewegt-sich-nahe-seines-drei-jahres-tief/27382428.html",
-   "published": "2026-12-07T08:17:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
    "paywall": true
   }
  ]

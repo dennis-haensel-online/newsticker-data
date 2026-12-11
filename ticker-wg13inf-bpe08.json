@@ -1,7 +1,124 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-11T04:12:07.759114+00:00",
+ "updated": "2026-12-11T21:35:18.778887+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Bericht - Für Cyberabwehr zuständiges US-Militärkommando von Hackerangriff betroffen",
+   "summary": "Das für die Cyberabwehr zuständige US-Militärkommando ist einem Medienbericht zufolge Ziel eines Hackerangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/fuer-cyberabwehr-zustaendiges-us-militaerkommando-von-hackerangriff-betroffen-102.html",
+   "published": "2026-12-11T21:16:15+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cybersicherheit: Kunden kritisieren Fintech Kontist für Umgang mit Cyberangriff",
+   "summary": "Auch eine Woche nach dem IT-Sicherheitsvorfall sagen einige Kontist-Kunden, sie hätten keinen Zugriff auf ihr Konto. Sie werfen dem Berliner Fintech eine mangelhafte Kommunikation vor.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-kunden-kritisieren-fintech-kontist-fuer-umgang-mit-cyberangriff/100274433.html",
+   "published": "2026-12-11T19:20:11+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Automatische Angriffe: Die plötzliche Flut KI-gestützter Hackerangriff",
+   "summary": "Cyberattacken durch KI-Agenten ­erschüttern die Wirtschaft. Es gibt Gegenmaßnahmen. Ob sie auf ­Dauer helfen gegen technologisch hochgerüstete Netzkriminelle?",
+   "link": "https://www.wiwo.de/unternehmen/it/cyberangriffe-durch-ki-wie-ki-agenten-die-wirtschaft-bedrohen/100276495.html",
+   "published": "2026-12-11T17:18:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Marktbericht: Ist der KI-Boom zu Ende?",
+   "summary": "Zinssorgen sowie Ängste um den Fortgang des KI-Booms in den USA schwappen derzeit geballt über den Atlantik. Dem konnte sich der DAX nicht entziehen. Er beendet die Woche mit Verlusten.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
+   "published": "2026-12-11T17:12:44+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Today: KI- und Zinssorgen lösen globalen Kursrutsch aus | Bundestag beschließt Pflegereform – wer ab 2027 draufzahlen muss",
+   "summary": "Der Stopp eines wichtigen Rechenzentrumsprojekts in den USA und der Kurs der Fed verunsichern die Anleger weltweit. Außerdem: Wer künftig für die steigenden Kosten in der Pflege aufkommt.",
+   "link": "https://www.handelsblatt.com/audio/today/today-ki-und-zinssorgen-loesen-globalen-kursrutsch-aus/100277169.html",
+   "published": "2026-12-11T16:47:30+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelsblatt Live: US-Börsenexperte Koch: „Die Wall Street hat das Jahr 2026 abgeschrieben“",
+   "summary": "Der Nasdaq hat seit Jahresbeginn lediglich rund 0,4 Prozent an Volumen gewonnen. Und auch zum Jahresende erwartet Markus Koch keinen Umschwung mehr. Die Gründe für den Pessimismus sieht er beim KI-Vertrauensverlust und den Entscheidungen…",
+   "link": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-us-boersenexperte-koch-die-wall-street-hat-das-jahr-2026-abgeschrieben/100277171.html",
+   "published": "2026-12-11T16:25:23+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldanlage: Neue Angst um den KI‑Boom – „Investoren verkaufen nahezu alles“",
+   "summary": "Der Stopp eines Rechenzentrumsprojekts in den USA verunsichert Anleger weltweit. SpaceX-Chef Elon Musk verstärkt diesen Effekt. Die Folgen reichen weit über Chip-Aktien hinaus.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/geldanlage-neue-angst-um-den-kiboom-finanzierungssorgen-belasten-boersen/100276990.html",
+   "published": "2026-12-11T16:08:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Wall Street: Cybersicherheit rückt in den Fokus des KI-Booms an den Märkten",
+   "summary": "Die US-Börsen verarbeiten zum Start in den Freitag noch die Verluste vom Vortag. Probleme rund um KI-Werte lassen Anleger nicht los – Sorgen um die US-Wirtschaft auch nicht.",
+   "link": "https://www.handelsblatt.com/audio/wall-street/wall-street-cybersicherheit-rueckt-in-den-fokus-des-ki-booms-an-den-maerkten/100277147.html",
+   "published": "2026-12-11T15:06:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "KI im Krieg: „Im Zweifel vertraue ich der Beschränktheit der Maschine mehr als der Bosheit von Menschen“",
+   "summary": "Entwickler wie Sebastian Clauß erschaffen gerade KI, die den Krieg verändert. Wie groß ist das Risiko, dass sie versehentlich eine Schule als Ziel identifiziert – und niemand merkt es?",
+   "link": "https://www.sueddeutsche.de/wirtschaft/ki-im-krieg-autonome-drohnen-kuenstliche-intelligenz-ruestungsindustrie-ethische-fragen-li.3531108",
+   "published": "2026-12-11T14:30:13+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Autoindustrie: VW will in Dresden Chips entwickeln",
+   "summary": "Der Autobauer will mit Partnern Halbleiter für Assistenzsysteme, Infotainment und KI konstruieren. Die ersten Fahrzeuge mit den Chips sollen Anfang der 2030er-Jahre auf den Markt kommen.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/vw-chips-dresden-volkswagen-autoindustrie-li.3594837",
+   "published": "2026-12-11T13:58:05+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Verteidigung: Drohnen und KI – Bundeswehr-Innovationszentrum in Kiel offiziell eröffnet",
+   "summary": "Die Marine soll schneller auf neue Bedrohungen reagieren können. Dafür eröffnet die Bundeswehr in Kiel ein Innovationszentrum. Es ist das zweite Deutschlandweit.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verteidigung-drohnen-und-ki-kiel-testet-neue-technik-fuer-die-marine/100277120.html",
+   "published": "2026-12-11T13:53:53+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Podcast „klima update°“: Was ist aus Reiches Energiewende-Kahlschlag geworden?",
+   "summary": "Der Bundestag hat Energie-Gesetze beschlossen. Die AfD hat mit Fake News E-Autos diskreditiert. Der November lag über der 2-Grad-Grenze. mehr...",
+   "link": "https://taz.de/Podcast-klima-updatedeg/!6237949/",
+   "published": "2026-12-11T12:47:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Nvidia-Partner Nscale stoppt Bau von Rechenzentrum für Anthropic",
+   "summary": "Die Finanzierung der KI-Rechenzentren auf Pump gerät zum echten Stressfaktor für die kleineren Mitspieler auf dem Markt. Jetzt musste erneut ein Großprojekt verschoben werden.",
+   "link": "https://www.spiegel.de/wirtschaft/nvidia-partner-nscale-stoppt-bau-von-rechenzentrum-fuer-anthropic-a-66efc0e6-6e53-4387-b37d-628c978484fa#ref=rss",
+   "published": "2026-12-11T06:44:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "+++ USA unter Trump +++: Trump lädt laut Bericht Eisenkot nach Washington ein",
@@ -100,6 +217,15 @@
    "published": "2026-12-10T14:52:12+00:00",
    "first_seen": "2026-12-11T04:12:07.759114+00:00",
    "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Nvidia-Affäre: Wie die KI-Chips trotz Sanktionen nach China gelangen",
+   "summary": "SPIEGEL-Recherchen zeigen, dass Nvidias KI-Chips in China weitverbreitet sind. Trotz seit Jahren bestehender Sanktionen. Steckt Schmuggel dahinter – oder Strategie?",
+   "link": "https://www.spiegel.de/wirtschaft/nvidia-affaere-wie-die-ki-chips-trotz-sanktionen-nach-china-gelangen-a-d514615a-0414-4a66-bfe5-e259047ed670#ref=rss",
+   "published": "2026-12-10T12:00:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
   },
   {
    "label": "SZ",
@@ -559,177 +685,6 @@
    "published": "2026-12-07T15:58:27+00:00",
    "first_seen": "2026-12-08T00:12:13.413448+00:00",
    "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "SZ-Depotcheck: „Ich bin nicht sicher, ob ich der KI da komplett vertrauen kann“",
-   "summary": "Maria muss sich einen neuen Job suchen und hat eine Künstliche Intelligenz befragt, wie sie am besten mit ihrem Ersparten umgehen soll. Im „SZ-Depotcheck“ gibt ein Experte seine Einschätzung zur Situation ab.",
-   "link": "https://www.sueddeutsche.de/projekte/artikel/wirtschaft/geldanlage-ki-arbeitslosigkeit-etf-anleihen-e822926/",
-   "published": "2026-12-07T14:54:00+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-News aktuell: Anduril und Palantir unter größten Rüstungskonzernen – MI6-Chefin warnt vor KI",
-   "summary": "Laut dem Friedensforschungsinstitut Sipri und der Geheimdienstchefin spielt Künstliche Intelligenz in der Kriegsführung eine immer größere Rolle.",
-   "link": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anduril-und-palantir-gehoeren-zu-den-groessten-ruestungskonzernen-der-welt/100245205.html",
-   "published": "2026-12-07T14:51:00+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Facebook-Mutterkonzern: Meta bringt seinen KI-Assistenten „Muse“ nach Deutschland",
-   "summary": "Die Software soll Einkäufe erledigen und E-Mails verschicken – vor wichtigen Aktionen will der US-Konzern eine Freigabe einholen. Sicherheitsexperten warnen dennoch vor dem Assistenten.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/meta-ki-assistent-muse-deutschland-datenschutz-li.3592422",
-   "published": "2026-12-07T14:17:23+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Wirtschaftspodcast: »Ist das eine Blase?«: Wie schützen wir uns besser vor Cyberangriffen, Frau Plattner?",
-   "summary": "Immer mehr Attacken treffen Unternehmen, Behörden und Privatpersonen. Wir haben Deutschlands höchste Cyberschützerin gefragt, was wir dagegen tun können.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/wirtschaftspodcast-cyberangriffe-bsi-claudia-plattner-unternehmen",
-   "published": "2026-12-07T11:12:51+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Neue Strategie: Der schwierige Aufbruch von Siemens",
-   "summary": "Der Vorstandsvorsitzende Roland Busch setzt auf die industrielle KI. Doch wie der Konzern in Zukunft aussehen soll, bleibt im Trüben.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/roland-busch-und-der-schwierige-aufbruch-von-siemens-201709506.html",
-   "published": "2026-12-07T10:20:04+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Immobilien: Was das Luxushaus aus der Lotterie wirklich am Leben der Gewinner ändert",
-   "summary": "Auf Social Media gibt es einen Hype um Traumhausverlosungen. Doch wer eine perfekt eingerichtete Luxusimmobilie gewinnt, ist seine Sorgen nicht automatisch los. Unser Reporter hat zwei Gewinner getroffen.",
-   "link": "https://www.spiegel.de/wirtschaft/service/immobilien-was-das-luxushaus-aus-der-lotterie-wirklich-am-leben-der-gewinner-aendert-a-94bd2657-787a-455d-bc66-823bd4fcf763#ref=rss",
-   "published": "2026-12-07T10:07:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Ranking 2026: Amazons neues KI-Modell Ergo verdrängt Elon Musks Grok aus den Top Ten",
-   "summary": "Der Onlinehändler hat mit Amazon Ergo sein erstes Open-Weights-Modell veröffentlicht und damit den Spitzen in China und den USA Konkurrenz gemacht.",
-   "link": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-die-besten-ki-modelle-im-aktuellen-ranking-2026/100222175.html",
-   "published": "2026-12-07T09:48:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Umfrage: Viele sehen Rechnen oder selbst Denken durch KI in Gefahr",
-   "summary": "Komplexe Lerninhalte zusammenfassen oder Themen recherchieren: Viele Menschen nutzen inzwischen KI beim Lernen. Doch sie sehen auch Risiken.",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/umfrage-viele-sehen-rechnen-oder-selbst-denken-durch-ki-in-gefahr/100275530.html",
-   "published": "2026-12-07T09:28:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Deutschland: Warum Bürger gegen neue KI-Rechenzentren protestieren",
-   "summary": "Bundesweit sind gigantische KI-Rechenzentren geplant. Nun könnte die Bevölkerung vielerorts die Pläne von Wirtschaft und Politik torpedieren. Ein Projekt in Bayern droht am fehlenden Stromanschluss zu scheitern.",
-   "link": "https://www.spiegel.de/wirtschaft/deutschland-warum-buerger-gegen-neue-ki-rechenzentren-protestieren-a-0750aaaa-a750-48a3-bfce-b46e2d4aa101#ref=rss",
-   "published": "2026-12-07T08:57:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "In der Anti-KI-Bewegung: Chattie, wie zündet man ein Rechenzentrum an?",
-   "summary": "Vielerorts regt sich Protest gegen künstliche Intelligenz. Linke Ak­ti­vis­t*in­nen glauben, die Bewegung hat Potenzial. Was will sie? mehr...",
-   "link": "https://taz.de/In-der-Anti-KI-Bewegung/!6231954/",
-   "published": "2026-12-07T08:48:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: „Rotation hat sich umgekehrt“: Auf diese Aktien abseits von KI setzen Profi-Investoren jetzt",
-   "summary": "Professionelle US-Anleger müssen vierteljährlich ihre Aktienbestände offenlegen. Das Handelsblatt hat 1000 Fonds ausgewertet – und zeigt, mit welcher neuen Strategie sie derzeit vorgehen.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-auf-welche-branchen-profi-anleger-jetzt-setzen/100271999.html",
-   "published": "2026-12-07T08:43:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Wissensmanagement: Will die KI nur mein Wissen – oder auch meinen Job?",
-   "summary": "Wenn Mitarbeiter in Rente gehen, nehmen sie ihr Know-how mit. Künstliche Intelligenz kann helfen, es zu erhalten. Doch viele scheuen sich, ihren Schatz zu teilen.",
-   "link": "https://www.zeit.de/zeit-fuer-unternehmer/2026/04/wissensmanagement-ki-mitarbeiter-ruhestand",
-   "published": "2026-12-07T08:39:10+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
-   "summary": "Ein Cyberangriff legt den Batteriehersteller LG Energy Solution lahm. Die Produktion wurde weltweit gestoppt, die wirtschaftlichen Folgen sind aktuell nicht absehbar. Das setzt auch die Aktie unter Druck.",
-   "link": "https://www.tagesschau.de/wirtschaft/lg-batterieproduktion-stopp-cyberangriff-100.html",
-   "published": "2026-12-07T08:08:11+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "FAZ",
-   "title": "Fast die Hälfte nutzt KI: Wofür Gründer Künstliche Intelligenz einsetzen",
-   "summary": "Klassische Recherche und Informationssuche dominieren gegenüber kreativem und automatisiertem Einsatz von KI-Werkzeugen.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/ki-nutzung-unter-gruendern-recherche-dominiert-laut-kfw-studie-accg-201744442.html",
-   "published": "2026-12-07T08:05:31+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Fast die Hälfte nutzt KI: Wofür Gründer Künstliche Intelligenz einsetzen",
-   "summary": "Klassische Recherche und Informationssuche dominieren gegenüber kreativem und automatisiertem Einsatz von KI-Werkzeugen.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/wofuer-ki-von-gruendern-am-haeufigsten-eingesetzt-wird-accg-201744442.html",
-   "published": "2026-12-07T08:05:31+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Cyberangriff: LG stoppt weltweite Batterieproduktion",
-   "summary": "Nach einem Cyberangriff hat LG Energy Solution seine Produktion an allen Standorten gestoppt. Das südkoreanische Unternehmen ist einer der führenden Batterieproduzenten für Elektroautos.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/suedkorea-cyberangriff-lg-stoppt-weltweite-batterieproduktion/100275514.html",
-   "published": "2026-12-07T07:27:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Rüstungsindustrie wächst: Mehr Waffen, mehr KI, mehr Geld",
-   "summary": "Das Stockholmer Friedensforschungsinstitut Sipri meldet ein neues Rekordjahr für die 100 größten Rüstungskonzerne. Aber nicht alles ist wie immer. mehr...",
-   "link": "https://taz.de/Ruestungsindustrie-waechst/!6236617/",
-   "published": "2026-12-07T06:05:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Elektromobilität: Batteriehersteller LG stoppt nach Cyberangriff Produktion weltweit",
-   "summary": "LG Energy Solution wurde Ziel eines Hackerangriffs. Der Batteriehersteller stellte daraufhin die Produktion in allen Werken weltweit ein und schaltete Netzwerksysteme ab.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/lg-energy-solution-cyberangriff-produktion-stopp-tesla-gxe",
-   "published": "2026-12-07T06:04:40+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "LG stoppt wegen Cyberangriffs weltweit Batterieproduktion",
-   "summary": "Netzwerksysteme ‌vorsorglich abgeschaltet: Nach einem Cyberangriff hat LG Energy Solution seine Produktion gestoppt. Von möglichen Lieferausfällen sind viele namhafte Elektroautohersteller betroffen.",
-   "link": "https://www.spiegel.de/wirtschaft/lg-stoppt-wegen-cyberangriffs-weltweit-batterieproduktion-a-e2b8ee2f-6632-4071-aa71-9326a5167154#ref=rss",
-   "published": "2026-12-07T05:41:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
   }
  ]
 }

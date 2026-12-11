@@ -1,7 +1,61 @@
 {
  "id": "ik",
- "updated": "2026-12-11T04:12:07.759114+00:00",
+ "updated": "2026-12-11T21:35:18.778887+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Turner Prize - Künstler Simeon Barclay gewinnt wichtigste britische Auszeichnung",
+   "summary": "Der Künstler Simeon Barclay ist mit dem Turner Prize geehrt worden. Er erhielt die wichtigste britische Auszeichnung für zeitgenössische Kunst für eine Performance über Männlichkeit und Rassismus.",
+   "link": "https://www.deutschlandfunk.de/kuenstler-simeon-barclay-gewinnt-wichtigste-britische-auszeichnung-100.html",
+   "published": "2026-12-11T21:16:15+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "AfD: Wie Siegmunds AfD-Regierung in Sachsen-Anhalt loslegt",
+   "summary": "Rundfunkstaatsverträge, Haushaltssperre, Migration: Siegmund hat sich bei einer Pressekonferenz zu den ersten größeren Vorhaben seiner AfD-Regierung geäußert. Nicht alles läuft nach Plan.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/afd-wie-siegmunds-afd-regierung-in-sachsen-anhalt-loslegt/100277200.html",
+   "published": "2026-12-11T18:49:30+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Sachsen-Anhalt: Erste Hürden: Wie Siegmunds AfD-Regierung loslegt",
+   "summary": "Rundfunkstaatsverträge, Haushaltssperre, Migration: Ulrich Siegmund hat sich bei einer Pressekonferenz zu den ersten größeren Vorhaben seiner AfD-Regierung geäußert. Nicht alles läuft nach Plan.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-erste-huerden-wie-siegmunds-afd-regierung-loslegt/100277187.html",
+   "published": "2026-12-11T18:02:42+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Migrantenorganisationen unter Druck: Manifest für ein Einwanderungsland",
+   "summary": "Migrantische Organisationen übergeben ein Manifest an die Bundesregierung und machen deutlich: Ohne verlässliche Förderung ist ihre Arbeit in Gefahr. mehr...",
+   "link": "https://taz.de/Migrantenorganisationen-unter-Druck/!6237930/",
+   "published": "2026-12-11T16:37:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Antisemitismus als Staatsziel: Linke wollen noch mehr Schutz",
+   "summary": "Die CDU will ein Bekenntnis gegen Antisemitismus in der Landesverfassung verankern. Warum das Linken, Grünen und SPD nicht reicht. mehr...",
+   "link": "https://taz.de/Landesverfassung-von-Berlin/!6234439/",
+   "published": "2026-12-11T12:26:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Elif Eralp über Antisemitismus: „Es gab massenhaft haltlose Vorwürfe“",
+   "summary": "Elif Eralp könnte die erste Berliner Bürgermeisterin der Linkspartei werden. Der taz gibt sie ihr erstes Interview, seit der „Spiegel“ interne Notizen veröffentlichte. mehr...",
+   "link": "https://taz.de/Elif-Eralp-ueber-Antisemitismus/!6234322/",
+   "published": "2026-12-11T11:12:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Machtwechsel in Israel: Eisenkot löst Netanjahu ab – Israels neue Regierung startet",
@@ -36,6 +90,15 @@
    "link": "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-markus-braun-im-gefaengnis-interview-podcast-firewall-a-49e03ae8-f8c6-429a-9638-4773f2e806fb#ref=rss",
    "published": "2026-12-10T16:53:00+00:00",
    "first_seen": "2026-12-11T04:12:07.759114+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Land schreibt Klima in Verfassung: Norden erhöht Deiche gegen Faschismus",
+   "summary": "Als erstes Bundesland schützt Schleswig-Holstein per Verfassung nun Minderheiten, Kinder und Klima: Dafür stimmten alle Fraktionen des AfD-freien Landtags. mehr...",
+   "link": "https://taz.de/Land-schreibt-Klima-in-Verfassung/!6237091/",
+   "published": "2026-12-10T16:13:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
    "paywall": false
   },
   {
@@ -306,69 +369,6 @@
    "link": "https://www.zdfheute.de/video/politik-protest-landtag-magdeburg-greenpeace-video-100.html",
    "published": "2026-12-07T15:56:00+00:00",
    "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Knesset: Eisenkot strebt Minderheitsregierung in Israel an",
-   "summary": "In Israel zeichnet sich ein Ende der Netanjahu-Ära ab. Nach der Wahl ohne klare Mehrheiten will Ex-Militärchef Eisenkot der Knesset eine Regierung mit 47 von 120 Sitzen zur Billigung vorlegen. Er bräuchte die Unterstützung arabischer…",
-   "link": "https://www.handelsblatt.com/video/politik/knesset-eisenkot-strebt-minderheitsregierung-in-israel-an/100275628.html",
-   "published": "2026-12-07T09:54:40+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Eisenkot-Regierung in Israel: Neuwahlen sind schon vorprogrammiert",
-   "summary": "Eisenkots geplante Minderheitsregierung würde Netanjahu endlich entthronen. Doch das Machtkonstrukt ist so wackelig, dass es langfristig kaum halten kann. mehr...",
-   "link": "https://taz.de/Eisenkot-Regierung-in-Israel/!6236647/",
-   "published": "2026-12-07T08:40:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Eisenkot will Ära Netanjahu beenden: Was sich ändern könnte",
-   "summary": "Eisenkot will Netanjahu an der Regierungsspitze ablösen - und plant eine Minderheitsregierung. Er steht vor vielen Herausforderungen, ist ein Kurswechsel in Israel zu erwarten?",
-   "link": "https://www.zdfheute.de/politik/ausland/israel-regierung-eisenkot-nahostpolitik-100.html",
-   "published": "2026-12-07T08:24:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Regierungsbildung: Eisenkot will Netanjahu mit „Notstandsregierung“ ablösen",
-   "summary": "Israels Ex-Militärchef Eisenkot will eine Minderheitsregierung bilden – und braucht dafür eventuell arabische Hilfe. Er will die Ära Netanjahu beenden und einen Wandel einleiten. Gelingt ihm das?",
-   "link": "https://www.wiwo.de/politik/ausland/die-lage-im-ueberblick-eisenkot-will-netanjahu-mit-notstandsregierung-abloesen/100275535.html",
-   "published": "2026-12-07T07:35:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Regierungsbildung in Israel: Eisenkot will Netanjahu mit „Notstandsregierung“ ablösen",
-   "summary": "Israels Ex-Militärchef Eisenkot will eine Minderheitsregierung bilden und so die Ära Netanjahu beenden und einen Wandel einleiten. mehr...",
-   "link": "https://taz.de/Regierungsbildung-in-Israel/!6236642/",
-   "published": "2026-12-07T06:56:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Klimagerechtigkeit in Brasilien: Grüner Handel, alte Ungleichheiten?",
-   "summary": "Brasilianische Aktivistinnen fordern, dass das Mercosur-EU-Abkommen den Klimaschutz mit dem Kampf gegen Rassismus verbindet. mehr...",
-   "link": "https://taz.de/Klimagerechtigkeit-in-Brasilien/!6233289/",
-   "published": "2026-12-07T06:00:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nahost - Israel: Oppositionsführer Eisenkot gibt Einigung zur Bildung einer Minderheitsregierung bekannt",
-   "summary": "Israels Oppositionsführer Eisenkot hat die Einigung zur Bildung einer Minderheitsregierung bekanntgegeben. Der Vorsitzende der Mitte-Partei Jaschar und ehemalige Militärchef teilte Staatspräsident Herzog nach eigenen Angaben kurz vor…",
-   "link": "https://www.deutschlandfunk.de/israel-oppositionsfuehrer-eisenkot-gibt-einigung-zur-bildung-einer-minderheitsregierung-bekannt-102.html",
-   "published": "2026-12-07T01:25:28+00:00",
-   "first_seen": "2026-12-07T01:37:21.972445+00:00",
    "paywall": false
   }
  ]

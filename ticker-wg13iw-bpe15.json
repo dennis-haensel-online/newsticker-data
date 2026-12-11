@@ -1,7 +1,25 @@
 {
  "id": "wg13iw-bpe15",
- "updated": "2026-12-11T04:12:07.759114+00:00",
+ "updated": "2026-12-11T21:35:18.778887+00:00",
  "items": [
+  {
+   "label": "SZ",
+   "title": "Unternehmensberatung: PwC: 130 Millionen Euro Bußgeld – und ein großer Imageschaden",
+   "summary": "Das Beratungsunternehmen PwC zahlt ein hohes Bußgeld, weil es Behörden jahrelang zu hohe Rechnungen gestellt haben soll. Das dürfte sich auf das künftige Geschäft der Wirtschaftsprüfer auswirken.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/pwc-wirtschaftspruefer-bussgeld-betrug-oeffentliche-auftraege-li.3594096",
+   "published": "2026-12-11T13:56:20+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldanlage: Vier bis acht Prozent Rendite und ein „Notfallkoffer“: So funktionieren die Strategien der Superreichen",
+   "summary": "Finanzprofis erklären, wie sie große Vermögen sicher durch jede Krise steuern, womit sich unnötige Steuern vermeiden lassen – und was Privatanleger von ihnen lernen können.",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/vermoegen-diese-anlagestrategien-eignen-sich-gut-fuer-spitzenverdiener/100217036.html",
+   "published": "2026-12-11T12:55:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Mercedes-Benz - Aufsichtsrat stimmt Pakt zur Standortsicherung zu",
@@ -55,6 +73,15 @@
    "published": "2026-12-10T16:55:00+00:00",
    "first_seen": "2026-12-11T04:12:07.759114+00:00",
    "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Nvidia-Affäre: Wie die KI-Chips trotz Sanktionen nach China gelangen",
+   "summary": "SPIEGEL-Recherchen zeigen, dass Nvidias KI-Chips in China weitverbreitet sind. Trotz seit Jahren bestehender Sanktionen. Steckt Schmuggel dahinter – oder Strategie?",
+   "link": "https://www.spiegel.de/wirtschaft/nvidia-affaere-wie-die-ki-chips-trotz-sanktionen-nach-china-gelangen-a-d514615a-0414-4a66-bfe5-e259047ed670#ref=rss",
+   "published": "2026-12-10T12:00:00+00:00",
+   "first_seen": "2026-12-11T21:35:18.778887+00:00",
+   "paywall": false
   },
   {
    "label": "WiWo",
@@ -253,51 +280,6 @@
    "published": "2026-12-07T15:42:00+00:00",
    "first_seen": "2026-12-08T00:12:13.413448+00:00",
    "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Nach CEO-Auftritt bei Trump: Audi Aufsichtsrat für Werk in USA – Zukunft für Neckarsulm",
-   "summary": "Als der Audi-Chef im US-Wahlkampf ein Werk ankündigt, ist die Kritik groß. Nun haben die Aufseher den Plan abgesegnet, mit Folgen für eine deutsche Fabrik.",
-   "link": "https://www.wiwo.de/unternehmen/auto/nach-ceo-auftritt-bei-trump-audi-aufsichtsrat-fuer-werk-in-usa-zukunft-fuer-neckarsulm/100275751.html",
-   "published": "2026-12-07T14:44:59+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Wirtschaftsbücher: Was in Deutschland zur Nachhaltigkeit fehlt",
-   "summary": "Auch Deutschland hat noch einige Defizite auf dem Weg zu den Nachhaltigkeitszielen der Vereinten Nationen. Yvonne Zwick diskutiert, wie sich dieser Weg am besten gestalten lässt.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/wirtschaftswissen/wirtschaftsbuecher-yvonne-zwick-nachhaltigkeit-machen-17-radikale-thesen-fuer-echten-wandel-accg-201141307.html",
-   "published": "2026-12-07T11:31:54+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Neue Strategie: Der schwierige Aufbruch von Siemens",
-   "summary": "Der Vorstandsvorsitzende Roland Busch setzt auf die industrielle KI. Doch wie der Konzern in Zukunft aussehen soll, bleibt im Trüben.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/roland-busch-und-der-schwierige-aufbruch-von-siemens-201709506.html",
-   "published": "2026-12-07T10:20:04+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Autobranche: BMWs großes Mini-Dilemma – und wie der Konzern es lösen will",
-   "summary": "Die kultigen Kleinwagen der englischen Marke verkaufen sich gut. Das Problem: Die Kosten sind viel zu hoch. Nun berät der Aufsichtsrat am Dienstag über einen Ausweg.",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/autobranche-bmws-grosses-mini-dilemma-und-wie-der-konzern-es-loesen-will/100275187.html",
-   "published": "2026-12-07T10:17:38+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: „Rotation hat sich umgekehrt“: Auf diese Aktien abseits von KI setzen Profi-Investoren jetzt",
-   "summary": "Professionelle US-Anleger müssen vierteljährlich ihre Aktienbestände offenlegen. Das Handelsblatt hat 1000 Fonds ausgewertet – und zeigt, mit welcher neuen Strategie sie derzeit vorgehen.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/aktien-auf-welche-branchen-profi-anleger-jetzt-setzen/100271999.html",
-   "published": "2026-12-07T08:43:00+00:00",
-   "first_seen": "2026-12-07T10:45:20.367803+00:00",
-   "paywall": true
   }
  ]
 }
