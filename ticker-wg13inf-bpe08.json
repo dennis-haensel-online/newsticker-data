@@ -1,7 +1,115 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-11T21:35:18.778887+00:00",
+ "updated": "2026-12-12T11:37:30.600948+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Cyberkriminalität - Hacker erbeuten Daten von 575.000 \"Billigflieger\"-Kunden",
+   "summary": "Bei Cyberangriffen haben Hacker einem Medienbericht zufolge persönliche Daten von rund 575.000 Passagieren von sogenannten Billigfluglinien gestohlen.",
+   "link": "https://www.deutschlandfunk.de/hacker-erbeuten-daten-von-575-000-billigflieger-kunden-100.html",
+   "published": "2026-12-12T11:16:31+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Cyberangriffe: Hacker erbeuten Daten von mehr als 575 000 Fluggästen",
+   "summary": "Es geht um persönliche Daten von Passagieren der Fluggesellschaften Ryanair, Wizz Air und Jet2. Wer für die Cyberangriffe verantwortlich ist, ist unklar.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/cyberangriff-ryanair-wizz-air-jet2-daten-li.3595129",
+   "published": "2026-12-12T11:02:59+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Start-up der Woche: Wie Kläranlagen durch Software Energie sparen",
+   "summary": "Mit Algorithmen will das Kölner Start-up Nerou Kläranlagen steuern und Energie sparen. Was hält Investorin Hanna Sasse von der Idee?",
+   "link": "https://www.wiwo.de/erfolg/gruender/start-up-nerou-wie-klaeranlagen-durch-software-energie-sparen/100276694.html",
+   "published": "2026-12-12T11:01:00+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Anthropic Claude: Microsoft holt jetzt auch Anthropic in die eigene Software",
+   "summary": "Microsoft schaltet nach ChatGPT nun auch Claude in Copilot für EU-Unternehmen frei. Was sich für Nutzer ändert und was Firmen zu Datenschutz und Kosten wissen müssen.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/anthropic-claude-in-microsoft-copilot-start-fuer-eu-firmen/100276366.html",
+   "published": "2026-12-12T10:58:00+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyberangriffe: KI-Angriffe auf US-Versicherungsportal – Notstand in Maryland",
+   "summary": "Arbeitslose in den USA können über ein Portal Leistungen beantragen. Doch in Maryland wurde die Seite vom Netz genommen. Der Gouverneur erklärt die Maßnahme.",
+   "link": "https://www.wiwo.de/politik/ausland/cyberangriffe-ki-angriffe-auf-us-versicherungsportal-notstand-in-maryland/100277271.html",
+   "published": "2026-12-12T10:10:25+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Wie Bots uns Tickets und Termine wegschnappen",
+   "summary": "Platz 84.312 in der Warteschlange für Taylor-Swift-Tickets? Gegen Bots haben Fans kaum eine Chance. Nun bekommt jeder seinen eigenen KI-Agenten - was das fürs Netz bedeutet.",
+   "link": "https://www.zdfheute.de/wissen/ki-agenten-bots-buchung-aufgaben-alltag-100.html",
+   "published": "2026-12-12T06:44:00+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Today Plus: Mit KI reich werden – geht das?",
+   "summary": "Investiert ein KI-Agent besser als ein Portfoliomanager? Das Handelsblatt hat den Versuch gestartet und beide gegeneinander antreten lassen.",
+   "link": "https://www.handelsblatt.com/audio/today/today-plus-mit-ki-reich-werden-geht-das/100277008.html",
+   "published": "2026-12-12T04:10:00+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Today Plus: Mit KI reich werden – geht das?",
+   "summary": "Investiert ein KI-Agent besser als ein Portfoliomanager? Das Handelsblatt hat den Versuch gestartet und beide gegeneinander antreten lassen.",
+   "link": "https://www.handelsblatt.com/audio/today/today-plus-mit-ki-reich-werden-geht-das/100277155.html",
+   "published": "2026-12-12T04:05:00+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
+   "summary": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
+   "published": "2026-12-12T04:00:25+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: OpenAI: Neues KI-Modell besser bei Video und Programmieren",
+   "summary": "Der ChatGPT-Entwickler OpenAI hat sein neues KI-Modell herausgebracht. Laut OpenAI kann es besonders gut Video erzeugen - ohne dass man es speziell darauf ausgerichtet habe.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-neues-ki-modell-besser-bei-video-und-programmieren/100277234.html",
+   "published": "2026-12-12T03:02:07+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberangriffe: Hacker erbeuten Daten von mehr als 575.000 Billigflieger-Kunden",
+   "summary": "Die Airlines Ryanair, Wizz Air und Jet2 sind von einem Datenleck beim Zahlungsdienstleister Apexx betroffen. Dabei wurden unter anderem Namen und Kontaktdaten von Flugreisenden gestohlen.",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriffe-hacker-erbeuten-daten-von-mehr-als-575.000-billigflieger-kunden/100277225.html",
+   "published": "2026-12-12T02:21:38+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelsblatt-Adventskalender: Wie stark wird Künstliche Intelligenz 2027 die Produktivität deutscher Unternehmen steigern?",
+   "summary": "Geben Sie Ihre Prognose ab und vergleichen Sie sich mit anderen Leserinnen und Lesern. Heute haben Sie die Chance, einen von drei Amazon-Gutscheinen im Wert von je 100 Euro zu gewinnen.",
+   "link": "https://www.handelsblatt.com/wie-stark-wird-kuenstliche-intelligenz-2027-die-produktivitaet-deutscher-unternehmen-steigern/100090976.html",
+   "published": "2026-12-11T23:15:00+00:00",
+   "first_seen": "2026-12-12T11:37:30.600948+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Bericht - Für Cyberabwehr zuständiges US-Militärkommando von Hackerangriff betroffen",
@@ -594,96 +702,6 @@
    "link": "https://www.wiwo.de/unternehmen/industrie/cyberangriffe-auf-unternehmen-machen-ki-und-industrie-4.0-unternehmen-angreifbar/100275633.html",
    "published": "2026-12-08T06:30:00+00:00",
    "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Der Elektroindustrie gehen die Chips für Künstliche Intelligenz aus",
-   "summary": "Die Elektroindustrie profitiert vom weltweiten KI-Boom. Viele sehen in der Branche einen Treiber der deutschen Wirtschaft. Doch immer mehr Unternehmen werden durch Engpässe bei Mikrochips ausgebremst. Von Tobias Faißt und Thomas Denzel.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ki-boom-elektroindustrie-100.html",
-   "published": "2026-12-08T05:00:07+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Erneut Hackerangriffe auf große Unternehmen",
-   "summary": "Der Rückversicherer Munich Re ist zum Ziel von Hackerangriffen geworden. Auch der Schweizer Nahrungsmittelkonzern Nestlé ist möglicherweise Opfer einer Cyberattacke geworden und prüft Hinweise.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/hackerangriff-munich-re-100.html",
-   "published": "2026-12-08T00:48:33+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Oberlandesgericht - KI kann keinen Anwalt ersetzen",
-   "summary": "Rechtsanwälte dürfen ihre Schriftsätze nicht komplett von KI-Anwendungen schreiben lassen.",
-   "link": "https://www.deutschlandfunk.de/ki-kann-keinen-anwalt-ersetzen-102.html",
-   "published": "2026-12-07T23:58:55+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": false
-  },
-  {
-   "label": "FAZ",
-   "title": "Legal Tech Monitor 2026: Wie der Rechtsmarkt wirklich mit KI arbeitet",
-   "summary": "Die Honorare beginnen sich zu bewegen, die Arbeitsabläufe von Anwälten bislang aber kaum. Der zweite Legal Tech Monitor zeigt, wie Kanzleien und Rechtsabteilungen auf KI reagieren und wo sie noch zögern.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/kostendruck-und-ki-rechtsabteilungen-holen-viel-von-kanzleien-zurueck-201753153.html",
-   "published": "2026-12-07T23:01:00+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Facebook-Konzern: Reisen buchen, Mails schreiben – Metas KI „Muse“ startet",
-   "summary": "„Muse“ soll Einkäufe erledigen und E-Mails verschicken – vor wichtigen Aktionen will Meta eine Freigabe einholen. Warum warnen Sicherheitsexperten trotzdem vor dem Assistenten?",
-   "link": "https://www.handelsblatt.com/technik/it-internet/facebook-konzern-reisen-buchen-mails-schreiben-metas-ki-muse-startet/100275808.html",
-   "published": "2026-12-07T20:57:52+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Sport und KI: Das Boxen im Zeitalter seiner technischen Reproduzierbarkeit",
-   "summary": "Um die Veränderungen zu verstehen, die künstliche Intelligenz im Boxsport und bei seinen Punktrichtern bewirkt, lohnt die Lektüre Walter Benjamins. mehr...",
-   "link": "https://taz.de/Sport-und-KI/!6236435/",
-   "published": "2026-12-07T18:43:00+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Größter Rückversicherer: Munich Re nimmt nach Cyberangriff Systeme vom Netz",
-   "summary": "Nach einem Hackerangriff führt der Rückversicherer einen kontrollierten Neustart aller Online-Systeme durch. Doch bis zur vollen Funktion könnte es einige Zeit dauern.",
-   "link": "https://www.wiwo.de/unternehmen/versicherer/munich-re-nimmt-nach-cyberangriff-systeme-vom-netz/100275801.html",
-   "published": "2026-12-07T18:42:06+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Cyberangriff auf LG: Machen KI und Industrie 4.0 Unternehmen angreifbar?",
-   "summary": "Der Batteriehersteller LG Energy muss seine Fabriken nach einem Cyberangriff stilllegen. Worauf Unternehmen bei der Digitalisierung achten müssen.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/cyberangriff-auf-lg-machen-ki-und-industrie-4.0-unternehmen-angreifbar/100275633.html",
-   "published": "2026-12-07T17:55:07+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Meta, Google & Co: Wenn KI-Agenten Persönlichkeitsprofile erstellen",
-   "summary": "Künstliche Intelligenz kann E-Mails auswerten und Formulare ausfüllen. Wo liegen die rechtlichen Grenzen?",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/meta-google-co-kollidieren-ki-agenten-mit-dem-datenschutz-201728228.html",
-   "published": "2026-12-07T16:19:34+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Elon Musks Unternehmen: Fusion von Tesla und SpaceX vorerst geplatzt",
-   "summary": "Schwerer Schlag für Elon Musks KI-Ambitionen: Die Unternehmen des US-Milliardärs haben die Gespräche über einen Zusammenschluss abgebrochen. Während die SpaceX-Aktie vorbörslich zwei Prozent zulegte, gaben die Papiere von Tesla neun…",
-   "link": "https://www.handelsblatt.com/video/unternehmen/elon-musks-unternehmen-fusion-von-tesla-und-spacex-vorerst-geplatzt/100275771.html",
-   "published": "2026-12-07T15:58:27+00:00",
-   "first_seen": "2026-12-08T00:12:13.413448+00:00",
    "paywall": true
   }
  ]
