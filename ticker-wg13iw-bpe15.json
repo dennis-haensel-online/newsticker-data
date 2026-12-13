@@ -1,7 +1,34 @@
 {
  "id": "wg13iw-bpe15",
- "updated": "2026-12-13T03:33:52.407475+00:00",
+ "updated": "2026-12-13T18:40:05.100134+00:00",
  "items": [
+  {
+   "label": "ZDF",
+   "title": "L'Oréal: Alles nur Kosmetik?",
+   "summary": "L’Oréal, der mächtigste Kosmetikkonzern der Welt, verspricht Schönheit mit Verantwortung. Sind L’Oréals Nachhaltigkeitsziele nur Marketing oder steckt dahinter echtes Engagement?",
+   "link": "https://www.zdf.de/video/reportagen/planet-e-greenwashed-102/greenwashed-loral-alles-nur-kosmetik-102",
+   "published": "2026-12-13T14:30:00+00:00",
+   "first_seen": "2026-12-13T18:40:05.100134+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Deutsche Bahn: Wie es mit DB Cargo weitergeht",
+   "summary": "Mit Spannung wird das Sanierungsgutachten zum Güterverkehr der Bahn erwartet. Droht im schlimmsten Fall das Aus? Die Belegschaft wehrt sich.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/db-cargo-deutsche-bahn-gueterverkehr-sanierung-einzelwagenverkehr-li.3594696",
+   "published": "2026-12-13T13:48:45+00:00",
+   "first_seen": "2026-12-13T18:40:05.100134+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Cyberangriffe: Kommt jetzt die Cyberkalypse?",
+   "summary": "KI-gestützte Hackerangriffe legen Behörden und Firmen lahm, erste Bankkonten wurden geleert. Die Welle führt zu einer Strategie, die man nur von Naturkatastrophen kannte.",
+   "link": "https://www.zeit.de/2026/54/cyberangriffe-ki-bka-bsi-unternehmen",
+   "published": "2026-12-13T07:28:47+00:00",
+   "first_seen": "2026-12-13T18:40:05.100134+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Milliarden für Sanierung: Bahn auf sanierter Strecke Hamburg-Berlin sogar noch unpünktlicher",
@@ -171,24 +198,6 @@
    "link": "https://www.handelsblatt.com/politik/international/sanierung-britisches-parlament-beschliesst-milliarden-sanierung/100276159.html",
    "published": "2026-12-08T20:53:41+00:00",
    "first_seen": "2026-12-08T22:49:09.080365+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "+++ Ukraine-Krieg +++: Russland-Sanktionen – EU plant Verbot von Kryptobörse KuCoin",
-   "summary": "Selenskyj kritisiert von Trump angedrohte Hilfskürzungen +++ Selenskyj zweifelt an Strategie einiger Partner gegen Russland +++ Der Newsblog.",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-russland-sanktionen-eu-plant-verbot-von-kryptoboerse-kucoin/27982126.html",
-   "published": "2026-12-08T15:34:20+00:00",
-   "first_seen": "2026-12-08T22:49:09.080365+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Banken: Griechische Banken expandieren ins Ausland – Analysten sehen Kurspotenzial",
-   "summary": "Die Athener Geldhäuser bauen ihre internationale Präsenz aus. Nach der Sanierung der Bilanzen locken hohe Gewinne und steigende Dividenden. Das macht auch ihre Aktien für Anleger attraktiv.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-griechische-banken-expandieren-analysten-sehen-kurspotenzial/100275105.html",
-   "published": "2026-12-08T11:05:34+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
    "paywall": true
   }
  ]

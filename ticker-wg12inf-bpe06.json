@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-13T03:33:52.407475+00:00",
+ "updated": "2026-12-13T18:40:05.100134+00:00",
  "items": [
+  {
+   "label": "taz",
+   "title": "Cyberangriffe auf Airlines: Mehr als eine halbe Million Kunden betroffen",
+   "summary": "Hacker erbeuten die Daten von mindestens 575.000 Kunden verschiedener Fluggesellschaften, darunter Ryanair und Wizz Air. Die Hintergründe sind noch unklar. mehr...",
+   "link": "https://taz.de/Cyberangriffe-auf-Airlines/!6238198/",
+   "published": "2026-12-13T11:55:00+00:00",
+   "first_seen": "2026-12-13T18:40:05.100134+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Cyberangriffe: Kommt jetzt die Cyberkalypse?",
+   "summary": "KI-gestützte Hackerangriffe legen Behörden und Firmen lahm, erste Bankkonten wurden geleert. Die Welle führt zu einer Strategie, die man nur von Naturkatastrophen kannte.",
+   "link": "https://www.zeit.de/2026/54/cyberangriffe-ki-bka-bsi-unternehmen",
+   "published": "2026-12-13T07:28:47+00:00",
+   "first_seen": "2026-12-13T18:40:05.100134+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Cyberkriminalität: Ryanair und Wizz Air: Cybervorfälle bei Fluggesellschaften",
@@ -161,15 +179,6 @@
    "summary": "Die Singapurer Firma Megaspeed gebe nur vor Clouddienstleister zu sein – und habe tatsächlich Export-Kontrollen für Nvidia-Chips umgangen. Das sagen US-Ermittler nun offiziell.",
    "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/us-ermittler-megaspeed-ermoeglichte-chip-schmuggel-nach-china-201757594.html",
    "published": "2026-12-08T20:54:27+00:00",
-   "first_seen": "2026-12-08T22:49:09.080365+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyberangriffe: Finanzbranche unter Druck: Hacker greifen deutsche Fintechs und Konzerne an",
-   "summary": "KI erhöht die Gefahren für die Finanzbranche: Hacker attackieren zwei deutsche Start-ups. Auch Munich Re registriert einen Angriff – und reagiert drastisch.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
-   "published": "2026-12-08T15:48:53+00:00",
    "first_seen": "2026-12-08T22:49:09.080365+00:00",
    "paywall": true
   }
