@@ -1,7 +1,16 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-12T11:37:30.600948+00:00",
+ "updated": "2026-12-13T03:33:52.407475+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberkriminalität: Ryanair und Wizz Air: Cybervorfälle bei Fluggesellschaften",
+   "summary": "Wizz Air rät Kunden nach einem Cybervorfall, ihre Passwörter zu ändern. Auch Ryanair und Jet2 sind von einem Datenleck bei einem Zahlungsdienstleister betroffen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/cyberkriminalitaet-ryanair-und-wizz-air-cybervorfaelle-bei-fluggesellschaften/100277285.html",
+   "published": "2026-12-12T11:43:10+00:00",
+   "first_seen": "2026-12-13T03:33:52.407475+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Cyberkriminalität - Hacker erbeuten Daten von 575.000 \"Billigflieger\"-Kunden",
@@ -162,42 +171,6 @@
    "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
    "published": "2026-12-08T15:48:53+00:00",
    "first_seen": "2026-12-08T22:49:09.080365+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geklaute Daten: Nestlé untersucht möglichen Hackerangriff",
-   "summary": "Beim weltgrößten Nahrungsmittelkonzern sollen interne Daten gestohlen worden sein. Laut einem Bericht fordern die Täter 80 Millionen Dollar – Nestlé äußert sich dazu nicht.",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/hackerangriff-nestle-untersucht-moegliche-cyberattacke/100275968.html",
-   "published": "2026-12-08T10:08:04+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Wettbewerbsaufsicht: EU reguliert Cloud-Dienste von Amazon und Microsoft strenger",
-   "summary": "Vom Einzelhandel bis zum öffentlichen Dienst – vieles hängt in Europa von einigen wenigen IT-Dienstleistern ab. Für zwei von ihnen gelten künftig striktere EU-Vorgaben.",
-   "link": "https://www.wiwo.de/politik/europa/wettbewerb-eu-reguliert-cloud-dienste-von-amazon-und-microsoft-strenger/100275938.html",
-   "published": "2026-12-08T09:50:00+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Wettbewerbsaufsicht: EU reguliert Cloud-Dienste von Amazon und Microsoft strenger",
-   "summary": "Vom Einzelhandel bis zum öffentlichen Dienst: Vieles hängt in Europa von einigen wenigen IT-Dienstleistern ab. Für zwei von ihnen gelten künftig striktere EU-Vorgaben.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/eu-kommission-cloud-dienste-amazon-microsoft-wettbewerbsaufsicht-li.3592726",
-   "published": "2026-12-08T09:27:51+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Cyberangriffe auf Unternehmen: Machen KI und Industrie 4.0 Unternehmen angreifbar?",
-   "summary": "Der Batteriehersteller LG Energy muss seine Fabriken nach einem Cyberangriff stilllegen. Worauf Unternehmen bei der Digitalisierung achten müssen.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/cyberangriffe-auf-unternehmen-machen-ki-und-industrie-4.0-unternehmen-angreifbar/100275633.html",
-   "published": "2026-12-08T06:30:00+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
    "paywall": true
   }
  ]

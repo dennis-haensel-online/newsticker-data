@@ -1,7 +1,34 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-12T11:37:30.600948+00:00",
+ "updated": "2026-12-13T03:33:52.407475+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Insight Innovation: Sie agieren im Schwarm: Die geheime Kommunikation der Agenten",
+   "summary": "Versteckte Botschaften, koordinierte Aktionen: KI‑Agenten führen ein Eigenleben. Gleichzeitig setzen immer mehr Unternehmen sie ein. Wie kann man sie einhegen?",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-wie-gefaehrlich-sind-ki-agenten-fuer-unternehmen/100264951.html",
+   "published": "2026-12-12T13:00:00+00:00",
+   "first_seen": "2026-12-13T03:33:52.407475+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Blackout-Angst: Selbst Amateure legen mit KI jetzt Konzerne lahm",
+   "summary": "Cyberattacken durch KI-Agenten ­erschüttern die Wirtschaft. Es gibt Gegenmaßnahmen. Ob sie auf ­Dauer helfen gegen technologisch hochgerüstete Netzkriminelle?",
+   "link": "https://www.wiwo.de/unternehmen/it/ki-cyberangriffe-bsi-warnt-vor-neuer-welle-durch-ki-agenten/100276495.html",
+   "published": "2026-12-12T12:29:00+00:00",
+   "first_seen": "2026-12-13T03:33:52.407475+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberkriminalität: Ryanair und Wizz Air: Cybervorfälle bei Fluggesellschaften",
+   "summary": "Wizz Air rät Kunden nach einem Cybervorfall, ihre Passwörter zu ändern. Auch Ryanair und Jet2 sind von einem Datenleck bei einem Zahlungsdienstleister betroffen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/cyberkriminalitaet-ryanair-und-wizz-air-cybervorfaelle-bei-fluggesellschaften/100277285.html",
+   "published": "2026-12-12T11:43:10+00:00",
+   "first_seen": "2026-12-13T03:33:52.407475+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Cyberkriminalität - Hacker erbeuten Daten von 575.000 \"Billigflieger\"-Kunden",
@@ -666,42 +693,6 @@
    "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/fintech-branche-unter-druck-hacker-greifen-deutsche-fintechs-an/100275700.html",
    "published": "2026-12-08T15:48:53+00:00",
    "first_seen": "2026-12-08T22:49:09.080365+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geklaute Daten: Nestlé untersucht möglichen Hackerangriff",
-   "summary": "Beim weltgrößten Nahrungsmittelkonzern sollen interne Daten gestohlen worden sein. Laut einem Bericht fordern die Täter 80 Millionen Dollar – Nestlé äußert sich dazu nicht.",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/hackerangriff-nestle-untersucht-moegliche-cyberattacke/100275968.html",
-   "published": "2026-12-08T10:08:04+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI-Jobmarkt: Forscher, Entwickler und geschulte Anwender – in diesen Branchen können Sie mit KI-Kenntnissen punkten",
-   "summary": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-wo-fachkraefte-mit-ki-kompetenz-derzeit-besonders-gefragt-sind/100251207.html",
-   "published": "2026-12-08T09:43:00+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "KI-Chatbot Grok: »New York Times« verklagt Musk-Konzern wegen KI-Training",
-   "summary": "Die »New York Times« zieht wegen möglicher Urheberrechtsverstöße beim KI-Chatbot Grok vor Gericht. Der Chatbot sei ohne Erlaubnis mit Zeitungsartikeln gefüttert worden.",
-   "link": "https://www.zeit.de/digital/2026-12/new-york-times-grok-ki-elon-musk-klage",
-   "published": "2026-12-08T07:59:52+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Cyberangriffe auf Unternehmen: Machen KI und Industrie 4.0 Unternehmen angreifbar?",
-   "summary": "Der Batteriehersteller LG Energy muss seine Fabriken nach einem Cyberangriff stilllegen. Worauf Unternehmen bei der Digitalisierung achten müssen.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/cyberangriffe-auf-unternehmen-machen-ki-und-industrie-4.0-unternehmen-angreifbar/100275633.html",
-   "published": "2026-12-08T06:30:00+00:00",
-   "first_seen": "2026-12-08T11:29:21.733290+00:00",
    "paywall": true
   }
  ]
