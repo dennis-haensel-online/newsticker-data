@@ -1,7 +1,124 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-13T18:40:05.100134+00:00",
+ "updated": "2026-12-14T08:23:03.942033+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "KI-Jobmarkt: Forscher, Entwickler und geschulte Anwender – in diesen Branchen können Sie mit KI-Kenntnissen punkten",
+   "summary": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-wo-ki-wissen-bei-der-jobsuche-fuer-fachkraefte-den-unterschied-macht/100251207.html",
+   "published": "2026-12-14T07:55:00+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldanlage: KI-Agent oder Vermögensverwaltung: Wo Ihr Geld besser aufgehoben ist",
+   "summary": "Das Handelsblatt hat einen Agenten programmiert, der investiert. Seit einem Monat konkurriert er mit einer Vermögensverwaltung. Wer legt das Geld besser an?",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-macht-ein-ki-agent-sie-reicher-als-ein-vermoegensverwalter/100272647.html",
+   "published": "2026-12-14T07:25:00+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI und Bewusstsein: „Ein Charakter bildet sich wie bei einem Kind“",
+   "summary": "Der Pfarrer Brendan McGuire half dabei, der KI Claude eine „Verfassung“ zu geben. Ist sie für ihn also mehr als eine Maschine? Er sagt: Anthropic baut etwas auf, das dort niemand ganz versteht.",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-wie-ein-katholischer-pfarrer-der-ki-claude-moral-beibringt/100275800.html",
+   "published": "2026-12-14T07:24:00+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-Infrastruktur: Deutschland soll laut Ifo-Chef Fuest mehr Strom erzeugen für mehr Rechenzentren",
+   "summary": "KI-Anwendungen brauchen große Rechenzentren und diese verbrauchen viel Strom. Aus Sicht des Ökonomen Fuest muss Europa seine Energiepolitik deshalb neu denken.",
+   "link": "https://www.wiwo.de/politik/deutschland/ki-infrastruktur-deutschland-soll-laut-ifo-chef-clemens-fuest-mehr-strom-erzeugen/100277501.html",
+   "published": "2026-12-14T07:01:33+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Social Media: Zahlreiche Störungen bei Instagram und Whatsapp gemeldet",
+   "summary": "Nutzer von Instagram, Facebook und Whatsapp melden seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was ist da los?",
+   "link": "https://www.handelsblatt.com/technik/it-internet/social-media-zahlreiche-stoerungen-bei-instagram-und-whatsapp-gemeldet/100277486.html",
+   "published": "2026-12-14T06:35:02+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Social Media: Zahlreiche Störungen bei Instagram und Whatsapp gemeldet",
+   "summary": "Nutzer von Instagram, Facebook und Whatsapp melden seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was ist da los?",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/social-media-zahlreiche-stoerungen-bei-instagram-und-whatsapp-gemeldet/100277483.html",
+   "published": "2026-12-14T06:35:02+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Ifo-Chef Fuest fordert Ausbau des Stromangebots",
+   "summary": "KI-Anwendungen benötigen große Rechenzentren, die wiederum viel Strom verbrauchen. Ifo-Chef Fuest fordert einen massiven Ausbau der Kraftwerke, wenn Europa auf diesem Feld nicht den Anschluss verlieren soll.",
+   "link": "https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss",
+   "published": "2026-12-14T06:34:00+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "Marktbericht: Anleger lassen zum Wochenstart Vorsicht walten",
+   "summary": "Zum Start in die neue Börsenwoche dürften die Anleger vorsichtig bleiben. Der EZB-Zinsentscheid steht an und die Sorgen um den KI-Boom reißen nicht ab. Von einer Jahresendrally spricht derzeit kaum jemand.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
+   "published": "2026-12-14T06:27:18+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyberversicherungsgeschäft: Zurich-Chef sieht „riesige“ Nachfrage nach Versicherung gegen Cyberrisiken",
+   "summary": "Cyberangriffe gegen Unternehmen, Konzerne und ganze Gesellschaften spielen eine immer wichtigere Rolle – auch für die Versicherer. Der Chef eines Schweizer Konzerns warnt nun.",
+   "link": "https://www.wiwo.de/unternehmen/versicherer/zurich-chef-mario-greco-sieht-riesige-nachfrage-nach-versicherung-gegen-cyberrisiken/100277481.html",
+   "published": "2026-12-14T06:17:23+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI: Anthropic-Chef hält kein Modell für zu gefährlich für den Markt",
+   "summary": "Amodei zufolge hat Anthropic bislang kein KI-System entwickelt, das zu riskant wäre. Intern warnt der Konzern aber: Das eigene Spitzenmodell sei schwerer einzuschätzen als alle Vorgänger.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-chef-haelt-kein-modell-fuer-zu-gefaehrlich-fuer-den-markt/100277478.html",
+   "published": "2026-12-14T05:18:23+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI: Telekom startet KI-Assistenten für Handytelefonate",
+   "summary": "Der KI-Assistent soll Telefonate in 17 Sprachen übersetzen können. Auch bei Recherchefragen soll das neue Telekom-Tool ab heute behilflich sein.",
+   "link": "https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html",
+   "published": "2026-12-14T04:31:27+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Neue Mobilfunk-Technologie: Telekom schaltet KI-Assistenten in Handytelefonate",
+   "summary": "In Gesprächen kann Künstliche Intelligenz hilfreich sein. Schnell mal das Smartphone zücken, eine App öffnen und Fragen stellen. Die Telekom will das nun einfacher machen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/neue-mobilfunk-technologie-telekom-schaltet-ki-assistenten-in-handytelefonate/100277462.html",
+   "published": "2026-12-14T04:05:05+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Mobilfunk: Telekom startet KI-Assistenten für Handytelefonate",
+   "summary": "In Gesprächen kann Künstliche Intelligenz hilfreich sein. Schnell mal das Smartphone zücken, eine App öffnen und Fragen stellen. Geht das nicht einfacher? Aber ja doch, sagt die Telekom.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/mobilfunk-telekom-startet-ki-assistenten-fuer-handytelefonate/100277459.html",
+   "published": "2026-12-14T04:00:06+00:00",
+   "first_seen": "2026-12-14T08:23:03.942033+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Simsalasim: Xing-Gründer baut Mobilfunkanbieter mit KI-Agenten",
@@ -613,105 +730,6 @@
    "published": "2026-12-09T07:18:03+00:00",
    "first_seen": "2026-12-09T07:21:30.417832+00:00",
    "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Ana Paula Assis: »Man muss sich damit wohlfühlen, sich unwohl zu fühlen.«",
-   "summary": "Ana Paula Assis verantwortet das Geschäft von IBM in mehr als 170 Ländern. Ihr Rat an Deutschland: mehr Mut zum Risiko. Hören Sie die Folge hier in einer KI-Übersetzung.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/ana-paula-assis-ibm-risikobereitschaft-ceo-podcast",
-   "published": "2026-12-09T07:07:27+00:00",
-   "first_seen": "2026-12-09T07:21:30.417832+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Marktbericht: DAX vor positivem Start",
-   "summary": "Die weltweiten Sorgen um die Nachhaltigkeit des KI-Booms halten an, dennoch haben sich die US-Börsen am Dienstag im späten Geschäft noch deutlich erholt. Dem DAX winkt daher ein höherer Start.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-nasdaq-fed-100.html",
-   "published": "2026-12-09T06:38:29+00:00",
-   "first_seen": "2026-12-09T07:21:30.417832+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: Anthropic verbietet das Knacken von Verschlüsselung mit Claude",
-   "summary": "Anthropic untersagt Kunden das Knacken von Verschlüsselungen mit dem KI‑Modell Claude. Welche Rolle die NSA und Post-Quanten-Kryptografie dabei spielen.",
-   "link": "https://www.wiwo.de/unternehmen/it/anthropic-verbietet-das-knacken-von-verschluesselung-mit-claude/100276237.html",
-   "published": "2026-12-09T05:57:15+00:00",
-   "first_seen": "2026-12-09T07:21:30.417832+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Nikkei, Topix, CSI 300: Asiens Börsen geben nach – Sorgen um KI-Sektor und US-Zinsen belasten",
-   "summary": "Die Stimmung der Anleger wird von geopolitischen Spannungen und regulatorischen Risiken gedämpft. In Japan ziehen vor allem Halbleiterwerte den Markt ins Minus.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-csi-300-asiens-boersen-geben-nach-sorgen-um-ki-sektor-und-us-zinsen-belasten/100276181.html",
-   "published": "2026-12-09T04:48:20+00:00",
-   "first_seen": "2026-12-09T07:21:30.417832+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Geldanlage: Das sind die fünf Aktien-Enttäuschungen des Jahres",
-   "summary": "Rüstung, KI-Chips, Abnehmspritzen: Mit Aktien solcher Firmen lässt sich doch bestimmt ein Vermögen machen, oder? Ein Blick auf das Börsenjahr 2026 zeigt, wie weit Anleger damit danebenliegen konnten.",
-   "link": "https://www.spiegel.de/wirtschaft/service/geldanlage-das-sind-die-fuenf-aktien-enttaeuschungen-des-jahres-a-8869c524-e954-4928-92e8-c9239587fd1e#ref=rss",
-   "published": "2026-12-09T04:30:00+00:00",
-   "first_seen": "2026-12-09T07:21:30.417832+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "US-Notenbank: „Schrecklicher Fehler“ oder Befreiungsschlag? Die heikle Mission der Fed in ihrer Dezember-Sitzung",
-   "summary": "Die Inflation bleibt hartnäckig, gleichzeitig erschüttern Sorgen um das KI-Geschäft die Börsen. Vor dem letzten Zinsentscheid des Jahres gehen selbst unter Experten die Meinungen auseinander.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/federal-reserve-droht-ein-schrecklicher-fehler-bei-der-zinspolitik/100274502.html",
-   "published": "2026-12-09T03:00:00+00:00",
-   "first_seen": "2026-12-09T07:21:30.417832+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Samsung baut KI-Kühlgeschäft mit Rekordübernahme aus",
-   "summary": "Samsung Electronics übernimmt den US-Kühltechnikhersteller Modexus Solutions für rund 14,5 Milliarden Dollar. Es ist der größte Kauf in der Geschichte des südkoreanischen Elektronikriesen.",
-   "link": "https://www.handelsblatt.com/unternehmen/kuenstliche-intelligenz-samsung-baut-ki-kuehlgeschaeft-mit-rekorduebernahme-aus/100276177.html",
-   "published": "2026-12-09T01:44:41+00:00",
-   "first_seen": "2026-12-09T07:21:30.417832+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Anthropic verbietet Einsatz von Claude zum Knacken von Verschlüsselung",
-   "summary": "Die Beschränkungen gelten selbst für geprüfte IT-Sicherheitsexperten. Sie erfassen auch Forschung an Verfahren, die vor Angriffen mit Quantencomputern schützen sollen.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verbietet-einsatz-von-claude-zum-knacken-von-verschluesselung/100276172.html",
-   "published": "2026-12-09T00:02:55+00:00",
-   "first_seen": "2026-12-09T07:21:30.417832+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cybersicherheit: Anthropic schränkt KI-Nutzung zum Knacken von Verschlüsselungen ein",
-   "summary": "Der KI-Entwickler Anthropic verschärft seine Schutzmaßnahmen. Seine Modelle Claude dürfen nicht mehr zum Entwickeln von Methoden gegen Verschlüsselungen dienen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/cybersicherheit-anthropic-schraenkt-ki-nutzung-zum-knacken-von-verschluesselungen-ein/100276153.html",
-   "published": "2026-12-08T19:52:32+00:00",
-   "first_seen": "2026-12-08T22:49:09.080365+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: Wie Logistiker bei Datenzentren mitverdienen",
-   "summary": "Kühne + Nagel, DSV und DHL wetteifern um Fracht für neue Rechenzentren. Die Profite der Logistiker sind so groß wie die Risiken.",
-   "link": "https://www.wiwo.de/unternehmen/dienstleister/kuehne-nagel-dhl-und-co.-wie-logistiker-bei-datenzentren-mitverdienen/100274488.html",
-   "published": "2026-12-08T19:51:00+00:00",
-   "first_seen": "2026-12-08T22:49:09.080365+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Fed-Zinsentscheid: Experten rechnen mit Leitzins-Erhöhung der Fed",
-   "summary": "Hohe Energiepreise und andauernde Investitionen in KI heizten die Inflation zuletzt weiter an. Experten sind sich einig, dass die US-Notenbank daher den Zins erhöhen wird.",
-   "link": "https://www.wiwo.de/politik/deutschland/fed-zinsentscheid-experten-rechnen-mit-leitzins-erhoehung-der-fed/100276137.html",
-   "published": "2026-12-08T19:10:00+00:00",
-   "first_seen": "2026-12-08T22:49:09.080365+00:00",
-   "paywall": true
   }
  ]
 }
