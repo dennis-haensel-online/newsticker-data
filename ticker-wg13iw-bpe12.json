@@ -1,7 +1,34 @@
 {
  "id": "wg13iw-bpe12",
- "updated": "2026-12-14T08:23:03.942033+00:00",
+ "updated": "2026-12-15T05:54:39.048543+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Werbung in sozialen Medien: Dubiose Wellness-Trends: Peptide, Rindertalg, Parasitenkuren",
+   "summary": "Peptide zur Regeneration, Kräuterkuren gegen Parasiten, Ganzkörper-MRTs gegen Krebs: In sozialen Medien preisen Influencer Wellness-Trends an. Doch Mediziner warnen vor Gefahren.",
+   "link": "https://www.handelsblatt.com/technik/forschung-innovation/werbung-in-sozialen-medien-dubiose-wellness-trends-peptide-rindertalg-parasitenkuren/100277787.html",
+   "published": "2026-12-15T04:00:21+00:00",
+   "first_seen": "2026-12-15T05:54:39.048543+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Social Media und Kernfusion: Aktionäre von Trump Media stimmen „verdächtig sinnloser“ Fusion zu",
+   "summary": "TMTG ist die Firma hinter der Plattform Truth Social, auf der US-Präsident Donald Trump sehr aktiv ist. Das Unternehmen schließt sich nun mit einer Energiefirma zusammen. Die US-Demokraten wittern Betrug.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/aktionaere-trump-media-truth-social-fusion-li.3596412",
+   "published": "2026-12-15T03:29:42+00:00",
+   "first_seen": "2026-12-15T05:54:39.048543+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Social Media und Kernfusion: Aktionäre von Trump Media stimmen Fusion zu",
+   "summary": "TMTG ist die Firma hinter der Online-Plattform Truth Social, auf der US-Präsident Donald Trump sehr aktiv ist. Das Unternehmen der Trump-Familie schließt sich nun mit einer Energiefirma zusammen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/social-media-und-kernfusion-aktionaere-von-trump-media-stimmen-fusion-zu/100277767.html",
+   "published": "2026-12-15T01:46:02+00:00",
+   "first_seen": "2026-12-15T05:54:39.048543+00:00",
+   "paywall": true
+  },
   {
    "label": "taz",
    "title": "+++ Nachrichten im Nahost-Krieg +++: Eisenkot will Trump in den USA treffen",
@@ -72,69 +99,6 @@
    "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/ras-el-hekma-wie-abu-dhabi-sein-luxus-paradies-in-aegypten-baut/100276799.html",
    "published": "2026-12-10T19:58:19+00:00",
    "first_seen": "2026-12-11T04:12:07.759114+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Social Media und die Wahlen 2026: How to „Wahlen verzerren“ (Speed-Version)",
-   "summary": "Auf einem Panel diskutieren Ex­per­t:in­nen den Erfolg der AfD auf Social Media – an dem Tag, an dem Ulrich Siegmund zum Ministerpräsidenten gewählt wird. mehr...",
-   "link": "https://taz.de/Social-Media-und-die-Wahlen-2026/!6236965/",
-   "published": "2026-12-09T17:00:00+00:00",
-   "first_seen": "2026-12-09T22:56:28.016049+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Tiger-Alarm in Indien: Tier flieht aus Zoo",
-   "summary": "Nach dem Ausbruch eines Tigers schließen im Süden Indiens Schulen. In sechs Dörfern sollen die Menschen zu Hause bleiben. Die Behörden suchen mit Drohnen nach dem Tier.",
-   "link": "https://www.zdfheute.de/video/tiger-indien-video-100.html",
-   "published": "2026-12-09T15:59:00+00:00",
-   "first_seen": "2026-12-09T22:56:28.016049+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Drogerie: Gericht erlaubt dm-Versandapotheke",
-   "summary": "Darf eine Drogeriekette eine Online-Apotheke eröffnen? Die Wettbewerbszentrale sieht den Patientenschutz in Gefahr und hat geklagt. Nun gibt es ein Urteil – der Streit dürfte weitergehen.",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/dm-gericht-erlaubt-dm-versandapotheke/100273840.html",
-   "published": "2026-12-09T15:38:05+00:00",
-   "first_seen": "2026-12-09T22:56:28.016049+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "dm-med: Landgericht erlaubt Versandapotheke der Drogeriemarktkette",
-   "summary": "Seit knapp einem Jahr verkauft dm online Medikamente. Dafür gründete das Unternehmen eigens eine Tochtergesellschaft in Tschechien. Die Wettbewerbszentrale klagte dagegen, in erster Instanz allerdings erfolglos.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/dm-med-landgericht-erlaubt-versandapotheke-der-drogeriemarktkette-a-08a0e111-b7e5-40de-ab37-93e4db83933d#ref=rss",
-   "published": "2026-12-09T15:37:00+00:00",
-   "first_seen": "2026-12-09T22:56:28.016049+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Gericht erlaubt Versandapotheke von dm",
-   "summary": "Die Drogeriemarktkette dm darf die Online-Apotheke dm-med weiter betreiben. Das hat das Landgericht Karlsruhe entschieden und damit eine Klage der Wettbewerbszentrale in erster Instanz abgewiesen.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dm-online-apotheke-urteil-100.html",
-   "published": "2026-12-09T14:20:31+00:00",
-   "first_seen": "2026-12-09T22:56:28.016049+00:00",
-   "paywall": false
-  },
-  {
-   "label": "FAZ",
-   "title": "Urteil: Gericht erlaubt Versandapotheke von dm",
-   "summary": "Die Wettbewerbszentrale hatte geklagt, weil sie den Patientenschutz gefährdet sah. Ein Landgericht kommt nun zu einem anderen Urteil.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/gericht-erlaubt-versandapotheke-von-dm-201760245.html",
-   "published": "2026-12-09T14:16:20+00:00",
-   "first_seen": "2026-12-09T22:56:28.016049+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Verhandlung in erster Instanz: Gericht erlaubt dm-Versandapotheke",
-   "summary": "Darf eine Drogeriemarktkette eine Online-Apotheke eröffnen? Die Wettbewerbszentrale klagte, nun hat ein Landgericht sein Urteil gesprochen.",
-   "link": "https://www.wiwo.de/unternehmen/handel/dm-med-online-apotheke-vor-gericht-welche-folgen-hat-das-urteil/100276249.html",
-   "published": "2026-12-09T14:14:00+00:00",
-   "first_seen": "2026-12-09T22:56:28.016049+00:00",
    "paywall": true
   }
  ]
