@@ -1,7 +1,25 @@
 {
  "id": "wg13iw-bpe15",
- "updated": "2026-12-16T12:59:24.000602+00:00",
+ "updated": "2026-12-16T21:32:43.633375+00:00",
  "items": [
+  {
+   "label": "tagesschau",
+   "title": "VW-Aufsichtsrat stimmt Audi-Werk in USA zu",
+   "summary": "Der VW-Aufsichtsrat hat für den Bau eines Audi-Werks in den USA gestimmt. Die Konzerntochter hofft auf Steuer- und Zollerleichterungen und auf staatliche Zuschüsse. VW-Chef Blume machte zudem Hoffnung auf einen Weiterbetrieb aller VW-Werke…",
+   "link": "https://www.tagesschau.de/inland/regional/niedersachsen/vw-chef-blume-weiterbetrieb-von-fabriken-moeglich-volkswagen,vw-aufsichtsrat-106.html",
+   "published": "2026-12-16T20:32:23+00:00",
+   "first_seen": "2026-12-16T21:32:43.633375+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Resilienz in der Wirtschaft: Fragt lieber mal die eigenen Leute",
+   "summary": "Viele Chefs versuchen, ihre Firma gegen jedes Szenario zu wappnen. Es gibt bessere Strategien. Etwa: Nicht über dem Team schweben – sondern mit ihm nach Lösungen suchen.",
+   "link": "https://www.zeit.de/zeit-fuer-unternehmer/2026/04/resilienz-wirtschaft-unternehmen-krisen-handelskonflikte",
+   "published": "2026-12-16T16:33:43+00:00",
+   "first_seen": "2026-12-16T21:32:43.633375+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Automobilindustrie - Volkswagen billigt Bau eines Audi-Werks in den USA - Blume hält Weiterbetrieb der Werke in Hannover, Emden und Zwickau für möglich",
@@ -45,6 +63,15 @@
    "link": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-aufsichtsrat-winkt-audi-werk-in-den-usa-durch-a-09bb59a2-37a8-4cee-a3b6-c0cbad10d9d2#ref=rss",
    "published": "2026-12-16T11:58:00+00:00",
    "first_seen": "2026-12-16T12:59:24.000602+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Volkswagen: VW-Aufsichtsrat winkt Audi-Werk in Georgia, USA durch",
+   "summary": "Mit seinem Auftritt an der Seite Donald Trumps sorgte der Audi-Chef für Wirbel. Nun macht VW die damalige Ankündigung offiziell, das Werk in Georgia ist genehmigt. Auch für VW-Standorte in Deutschland gibt es Hoffnung.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-vw-aufsichtsrat-winkt-audi-werk-in-georgia-usa-durch-a-09bb59a2-37a8-4cee-a3b6-c0cbad10d9d2#ref=rss",
+   "published": "2026-12-16T11:58:00+00:00",
+   "first_seen": "2026-12-16T21:32:43.633375+00:00",
    "paywall": false
   },
   {
@@ -190,33 +217,6 @@
    "published": "2026-12-12T03:01:04+00:00",
    "first_seen": "2026-12-12T11:37:30.600948+00:00",
    "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Unternehmensberatung: PwC: 130 Millionen Euro Bußgeld – und ein großer Imageschaden",
-   "summary": "Das Beratungsunternehmen PwC zahlt ein hohes Bußgeld, weil es Behörden jahrelang zu hohe Rechnungen gestellt haben soll. Das dürfte sich auf das künftige Geschäft der Wirtschaftsprüfer auswirken.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/pwc-wirtschaftspruefer-bussgeld-betrug-oeffentliche-auftraege-li.3594096",
-   "published": "2026-12-11T13:56:20+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: Vier bis acht Prozent Rendite und ein „Notfallkoffer“: So funktionieren die Strategien der Superreichen",
-   "summary": "Finanzprofis erklären, wie sie große Vermögen sicher durch jede Krise steuern, womit sich unnötige Steuern vermeiden lassen – und was Privatanleger von ihnen lernen können.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/vermoegen-diese-anlagestrategien-eignen-sich-gut-fuer-spitzenverdiener/100217036.html",
-   "published": "2026-12-11T12:55:00+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Mercedes-Benz - Aufsichtsrat stimmt Pakt zur Standortsicherung zu",
-   "summary": "Der Pakt zur Standortsicherung bei Mercedes-Benz ist besiegelt.",
-   "link": "https://www.deutschlandfunk.de/aufsichtsrat-stimmt-pakt-zur-standortsicherung-zu-108.html",
-   "published": "2026-12-11T03:38:39+00:00",
-   "first_seen": "2026-12-11T04:12:07.759114+00:00",
-   "paywall": false
   }
  ]
 }
