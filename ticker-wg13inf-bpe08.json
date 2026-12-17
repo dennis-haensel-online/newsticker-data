@@ -1,7 +1,115 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-17T08:07:02.331361+00:00",
+ "updated": "2026-12-17T15:29:47.084718+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Dots, Muse, Eigen: Das trauen die Konzerne ihren neuen KI-Agenten schon zu",
+   "summary": "KI-Agenten verhandeln mit Lieferanten und schreiben Programme für Industrieanlagen. Jetzt bringen Meta und OpenAI ihre Agenten nach Deutschland. Das Kartellamt sieht das kritisch.",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-welche-risiken-bestehen-bei-der-nutzung-neuer-ki-agenten-01/100275684.html",
+   "published": "2026-12-17T15:23:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Deep Read: Beging Anthropic „einen der größten und dreistesten Diebstähle der Geschichte“?",
+   "summary": "US-Buchautoren bekommen nun Geld von Anthropic – das KI-Modell Claude wurde mit Raubkopien gefüttert. Ähnliche Klagen der Musikindustrie bedrohen nun das Geschäftsmodell der ganzen Branche.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-warum-musikverlage-zum-milliardenrisiko-fuer-anthropic-werden-koennten-01/100273930.html",
+   "published": "2026-12-17T15:17:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI-Jobmarkt: Forscher, Entwickler und geschulte Anwender – in diesen Branchen können Sie mit KI-Kenntnissen punkten",
+   "summary": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-in-diesen-branchen-punkten-bewerber-mit-ki-kenntnissen-01/100251207.html",
+   "published": "2026-12-17T15:09:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
+   "summary": "Die EU-Kommission hat eine Strafe in Milliardenhöhe gegen die Plattform TikTok verhängt. TikTok soll wegen süchtig machender Funktionen 1,91 Milliarden Euro zahlen. Zudem verlangte die Kommission grundlegende Änderungen der App. Konkret…",
+   "link": "https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-100.html",
+   "published": "2026-12-17T15:07:16+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI-Briefing: 100 Dollar im Monat für fünf Stunden KI-Assistent pro Woche",
+   "summary": "OpenAIs Skydive soll den Computer auf Zuruf bedienen. Doch die Nutzung ist eng begrenzt. Was das über die Kosten der KI-Agenten verrät. Die wichtigsten KI-News der Woche.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-briefing/ki-briefing-100-dollar-im-monat-fuer-fuenf-stunden-ki-assistent-pro-woche/100278285.html",
+   "published": "2026-12-17T15:00:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI und Bewusstsein: „Ein Charakter bildet sich wie bei einem Kind“",
+   "summary": "Der Pfarrer Brendan McGuire half dabei, der KI Claude eine „Verfassung“ zu geben. Ist sie für ihn also mehr als eine Maschine? Er sagt: Anthropic baut etwas auf, das dort niemand ganz versteht.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-sie-bauen-etwas-das-sie-nicht-ganz-verstehen-01/100275800.html",
+   "published": "2026-12-17T14:49:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldanlage: KI-Agent oder Vermögensverwaltung: Wo Ihr Geld besser aufgehoben ist",
+   "summary": "Das Handelsblatt hat einen Agenten programmiert, der investiert. Seit einem Monat konkurriert er mit einer Vermögensverwaltung. Wer legt das Geld besser an?",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-kann-ein-ki-agent-besser-investieren-als-anlageprofis-01/100272647.html",
+   "published": "2026-12-17T14:39:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Wie KI den Konsum verändert: Mit dem Chatbot auf Weihnachtseinkauftour",
+   "summary": "Für die Onlinesuche nach Schnäppchen drängen sich KI-Chatbots auf. Für weniger Aufwand sorgen die aber keineswegs – und haben weitere Nebenwirkungen. mehr...",
+   "link": "https://taz.de/Schnaeppchen-Suche-mit-KI-Chatbots-Wird-der-Aufwand-dadurch-kleiner/!6239316/",
+   "published": "2026-12-17T14:32:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: So verschaffen sich Führungskräfte im mittleren Management einen Wettbewerbsvorteil",
+   "summary": "Je höher der Posten, desto größer die Erwartung an KI-Kompetenz. Ein Top-Headhunter verrät exklusiv, mit welchen Fragen er sie prüft – und wann er Bewerber sofort aussortiert.",
+   "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-mit-diesen-fragen-testen-headhunter-ihre-ki-kompetenz/100240522.html",
+   "published": "2026-12-17T14:32:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Australien: Leere Regale vor Weihnachten",
+   "summary": "Hacker legen die größte Supermarktkette des Landes lahm. Lebensmittel vergammeln in Lagern, Regale bleiben leer – und das kurz vor Weihnachten. Doch wer steckt hinter der Welle von Hackerangriffen?",
+   "link": "https://www.sueddeutsche.de/wirtschaft/cyberattacke-woolworths-australien-li.3597623",
+   "published": "2026-12-17T13:07:09+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Teenager auf Social Media: Meta führt App-Beschränkungen für Teenager in den USA ein",
+   "summary": "Keine Benachrichtigungen im Unterricht und nachts gesperrt: Meta schränkt Instagram und Facebook für US-Teenager ein. Der Konzern will, dass andere gleichziehen. mehr...",
+   "link": "https://taz.de/Teenager-auf-Social-Media/!6239344/",
+   "published": "2026-12-17T10:49:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Argentinien rutscht in die Rezession",
+   "summary": "Argentiniens Präsident Milei will Patagonien zum KI-Hotspot machen. Trotz Kettensägenpolitik ist die Wirtschaft des südamerikanischen Landes zuletzt aber geschrumpft.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/argentinien-rutscht-in-die-rezession-a-0ef2b70b-6fcb-4b08-b4dd-bdad27cc08ce#ref=rss",
+   "published": "2026-12-17T08:12:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Künstliche Intelligenz - Google stellt Suchmaschine ohne KI für US-Schulen bereit",
@@ -45,6 +153,15 @@
    "link": "https://www.spiegel.de/wirtschaft/unternehmen/miami-beach-teslas-robotaxi-verirrt-sich-an-fussgaenger-promenade-a-a265db2c-168b-41bb-bf2c-b21e4984954b#ref=rss",
    "published": "2026-12-17T07:25:00+00:00",
    "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Tesla: Robotaxi verirrt sich in Fußgängerpromenade in Miami Beach",
+   "summary": "Autonomes Fahren verspricht riesiges Einsparpotenzial und Freiheit. Ein fahrerloses Cybercab von Tesla setzte in Miami Beach nun aber seinen eigenen Willen durch.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/tesla-robotaxi-verirrt-sich-in-fussgaengerpromenade-in-miami-beach-a-a265db2c-168b-41bb-bf2c-b21e4984954b#ref=rss",
+   "published": "2026-12-17T07:25:00+00:00",
+   "first_seen": "2026-12-17T15:29:47.084718+00:00",
    "paywall": false
   },
   {
@@ -684,141 +801,6 @@
    "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-ki-agent-gegen-vermoegensverwaltung-wer-macht-sie-reicher/100272647.html",
    "published": "2026-12-13T06:30:00+00:00",
    "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Insight Innovation: Sie agieren im Schwarm: Die geheime Kommunikation der Agenten",
-   "summary": "Versteckte Botschaften, koordinierte Aktionen: KI‑Agenten führen ein Eigenleben. Gleichzeitig setzen immer mehr Unternehmen sie ein. Wie kann man sie einhegen?",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-wie-gefaehrlich-sind-ki-agenten-fuer-unternehmen/100264951.html",
-   "published": "2026-12-12T13:00:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Blackout-Angst: Selbst Amateure legen mit KI jetzt Konzerne lahm",
-   "summary": "Cyberattacken durch KI-Agenten ­erschüttern die Wirtschaft. Es gibt Gegenmaßnahmen. Ob sie auf ­Dauer helfen gegen technologisch hochgerüstete Netzkriminelle?",
-   "link": "https://www.wiwo.de/unternehmen/it/ki-cyberangriffe-bsi-warnt-vor-neuer-welle-durch-ki-agenten/100276495.html",
-   "published": "2026-12-12T12:29:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyberkriminalität: Ryanair und Wizz Air: Cybervorfälle bei Fluggesellschaften",
-   "summary": "Wizz Air rät Kunden nach einem Cybervorfall, ihre Passwörter zu ändern. Auch Ryanair und Jet2 sind von einem Datenleck bei einem Zahlungsdienstleister betroffen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/cyberkriminalitaet-ryanair-und-wizz-air-cybervorfaelle-bei-fluggesellschaften/100277285.html",
-   "published": "2026-12-12T11:43:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Cyberkriminalität - Hacker erbeuten Daten von 575.000 \"Billigflieger\"-Kunden",
-   "summary": "Bei Cyberangriffen haben Hacker einem Medienbericht zufolge persönliche Daten von rund 575.000 Passagieren von sogenannten Billigfluglinien gestohlen.",
-   "link": "https://www.deutschlandfunk.de/hacker-erbeuten-daten-von-575-000-billigflieger-kunden-100.html",
-   "published": "2026-12-12T11:16:31+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Cyberangriffe: Hacker erbeuten Daten von mehr als 575 000 Fluggästen",
-   "summary": "Es geht um persönliche Daten von Passagieren der Fluggesellschaften Ryanair, Wizz Air und Jet2. Wer für die Cyberangriffe verantwortlich ist, ist unklar.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/cyberangriff-ryanair-wizz-air-jet2-daten-li.3595129",
-   "published": "2026-12-12T11:02:59+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Start-up der Woche: Wie Kläranlagen durch Software Energie sparen",
-   "summary": "Mit Algorithmen will das Kölner Start-up Nerou Kläranlagen steuern und Energie sparen. Was hält Investorin Hanna Sasse von der Idee?",
-   "link": "https://www.wiwo.de/erfolg/gruender/start-up-nerou-wie-klaeranlagen-durch-software-energie-sparen/100276694.html",
-   "published": "2026-12-12T11:01:00+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Anthropic Claude: Microsoft holt jetzt auch Anthropic in die eigene Software",
-   "summary": "Microsoft schaltet nach ChatGPT nun auch Claude in Copilot für EU-Unternehmen frei. Was sich für Nutzer ändert und was Firmen zu Datenschutz und Kosten wissen müssen.",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/anthropic-claude-in-microsoft-copilot-start-fuer-eu-firmen/100276366.html",
-   "published": "2026-12-12T10:58:00+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Cyberangriffe: KI-Angriffe auf US-Versicherungsportal – Notstand in Maryland",
-   "summary": "Arbeitslose in den USA können über ein Portal Leistungen beantragen. Doch in Maryland wurde die Seite vom Netz genommen. Der Gouverneur erklärt die Maßnahme.",
-   "link": "https://www.wiwo.de/politik/ausland/cyberangriffe-ki-angriffe-auf-us-versicherungsportal-notstand-in-maryland/100277271.html",
-   "published": "2026-12-12T10:10:25+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Wie Bots uns Tickets und Termine wegschnappen",
-   "summary": "Platz 84.312 in der Warteschlange für Taylor-Swift-Tickets? Gegen Bots haben Fans kaum eine Chance. Nun bekommt jeder seinen eigenen KI-Agenten - was das fürs Netz bedeutet.",
-   "link": "https://www.zdfheute.de/wissen/ki-agenten-bots-buchung-aufgaben-alltag-100.html",
-   "published": "2026-12-12T06:44:00+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Today Plus: Mit KI reich werden – geht das?",
-   "summary": "Investiert ein KI-Agent besser als ein Portfoliomanager? Das Handelsblatt hat den Versuch gestartet und beide gegeneinander antreten lassen.",
-   "link": "https://www.handelsblatt.com/audio/today/today-plus-mit-ki-reich-werden-geht-das/100277008.html",
-   "published": "2026-12-12T04:10:00+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Today Plus: Mit KI reich werden – geht das?",
-   "summary": "Investiert ein KI-Agent besser als ein Portfoliomanager? Das Handelsblatt hat den Versuch gestartet und beide gegeneinander antreten lassen.",
-   "link": "https://www.handelsblatt.com/audio/today/today-plus-mit-ki-reich-werden-geht-das/100277155.html",
-   "published": "2026-12-12T04:05:00+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Cyberangriff auf Fluggesellschaften Ryanair, Wizz Air und Jet2",
-   "summary": "Bei mehreren Fluggesellschaften kam es offenbar zu Cyberangriffen. Hunderttausende Kunden sind betroffen. Wizz Air fordert seine Kunden dazu auf, Passwörter zu ändern. Bei Ryanair und Jet2 ist ein Zahlungsdienstleister betroffen.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/ryanair-wizzair-cyberangriff-100.html",
-   "published": "2026-12-12T04:00:25+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: OpenAI: Neues KI-Modell besser bei Video und Programmieren",
-   "summary": "Der ChatGPT-Entwickler OpenAI hat sein neues KI-Modell herausgebracht. Laut OpenAI kann es besonders gut Video erzeugen - ohne dass man es speziell darauf ausgerichtet habe.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-neues-ki-modell-besser-bei-video-und-programmieren/100277234.html",
-   "published": "2026-12-12T03:02:07+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyberangriffe: Hacker erbeuten Daten von mehr als 575.000 Billigflieger-Kunden",
-   "summary": "Die Airlines Ryanair, Wizz Air und Jet2 sind von einem Datenleck beim Zahlungsdienstleister Apexx betroffen. Dabei wurden unter anderem Namen und Kontaktdaten von Flugreisenden gestohlen.",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriffe-hacker-erbeuten-daten-von-mehr-als-575.000-billigflieger-kunden/100277225.html",
-   "published": "2026-12-12T02:21:38+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Handelsblatt-Adventskalender: Wie stark wird Künstliche Intelligenz 2027 die Produktivität deutscher Unternehmen steigern?",
-   "summary": "Geben Sie Ihre Prognose ab und vergleichen Sie sich mit anderen Leserinnen und Lesern. Heute haben Sie die Chance, einen von drei Amazon-Gutscheinen im Wert von je 100 Euro zu gewinnen.",
-   "link": "https://www.handelsblatt.com/wie-stark-wird-kuenstliche-intelligenz-2027-die-produktivitaet-deutscher-unternehmen-steigern/100090976.html",
-   "published": "2026-12-11T23:15:00+00:00",
-   "first_seen": "2026-12-12T11:37:30.600948+00:00",
    "paywall": true
   }
  ]
