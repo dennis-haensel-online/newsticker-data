@@ -1,7 +1,52 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-17T15:29:47.084718+00:00",
+ "updated": "2026-12-17T20:09:11.865446+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Ein Erfolg jagt den nächsten: Fachmagazin: KI in der Mathematik ist Durchbruch des Jahres",
+   "summary": "KI-Systeme liefern Beweise für bislang ungelöste mathematische Rätsel – doch viele davon sind für Menschen kaum zu verstehen. Warum „Science“ darin trotzdem den Durchbruch des Jahres sieht.",
+   "link": "https://www.handelsblatt.com/technik/forschung-innovation/ein-erfolg-jagt-den-naechsten-fachmagazin-ki-in-der-mathematik-ist-durchbruch-des-jahres/100278767.html",
+   "published": "2026-12-17T19:00:04+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Börse USA: US-Aktien erholen sich – Stimmung für Techwerte hellt sich massiv auf",
+   "summary": "Die Erholung der KI-Werte setzt sich an der Tech-Börse in den USA fort. Auch in der Pharmabranche gibt es einen großen Gewinner.",
+   "link": "https://www.wiwo.de/finanzen/boerse/boerse-usa-us-aktien-erholen-sich-stimmung-fuer-techwerte-hellt-sich-massiv-auf/100278748.html",
+   "published": "2026-12-17T18:50:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Urheberrecht und KI: KI-Training und die Frage nach dem Forschungsprivileg",
+   "summary": "Ein Fotograf will verhindern, dass mit seinen Fotos ohne Bezahlung KI trainiert wird. Der Bundesgerichtshof (BGH) hat dazu Fragen an den EuGH. mehr...",
+   "link": "https://taz.de/Urheberrecht-und-KI/!6239318/",
+   "published": "2026-12-17T17:06:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Mit KI-Musik gegen hohe Gema-Gebühren",
+   "summary": "Auf dem Leverkusener Christkindchenmarkt wird mit künstlicher Intelligenz generierte Weihnachtsmusik für Stimmung gesorgt. Der Grund sind zu hohe Gema-Gebühren.",
+   "link": "https://www.zdfheute.de/video/panorama-leverkusen-weihnachtsmarkt-ki-musik-video-100.html",
+   "published": "2026-12-17T17:02:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: „Wer nur auf mehr Effizienz setzt, wird austauschbar“",
+   "summary": "Sie spart täglich drei Stunden Arbeitszeit mit KI, sagt die Multi-Aufsichtsrätin und Professorin Yasmin Weiß. Für den Arbeitsmarkt der Zukunft hat sie eine Erfolgsformel erfunden.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-ein-mindset-aendert-man-nicht-ueber-nacht/100250168.html",
+   "published": "2026-12-17T15:31:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Dots, Muse, Eigen: Das trauen die Konzerne ihren neuen KI-Agenten schon zu",
@@ -775,33 +820,6 @@
    "published": "2026-12-13T11:55:00+00:00",
    "first_seen": "2026-12-13T18:40:05.100134+00:00",
    "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI: Neues OpenAI-Modell: „Wendepunkt für die Erstellung von 3D-Inhalten“",
-   "summary": "Der ChatGPT-Entwickler OpenAI hat sein neues KI-Modell herausgebracht. Dem Unternehmen zufolge kann es besonders gut Video erzeugen – ohne dass man es speziell darauf ausgerichtet hat.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-neues-openai-modell-wendepunkt-fuer-die-erstellung-von-3d-inhalten/100277367.html",
-   "published": "2026-12-13T09:47:35+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Cyberangriffe: Kommt jetzt die Cyberkalypse?",
-   "summary": "KI-gestützte Hackerangriffe legen Behörden und Firmen lahm, erste Bankkonten wurden geleert. Die Welle führt zu einer Strategie, die man nur von Naturkatastrophen kannte.",
-   "link": "https://www.zeit.de/2026/54/cyberangriffe-ki-bka-bsi-unternehmen",
-   "published": "2026-12-13T07:28:47+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: KI-Agent oder Vermögensverwaltung: Wo Ihr Geld besser aufgehoben ist",
-   "summary": "Das Handelsblatt hat einen Agenten programmiert, der investiert. Seit einem Monat konkurriert er mit einer Vermögensverwaltung. Wer legt das Geld besser an?",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-ki-agent-gegen-vermoegensverwaltung-wer-macht-sie-reicher/100272647.html",
-   "published": "2026-12-13T06:30:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
   }
  ]
 }

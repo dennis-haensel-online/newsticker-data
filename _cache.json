@@ -1,6 +1,951 @@
 {
- "updated": "2026-12-17T15:29:47.084718+00:00",
+ "updated": "2026-12-17T20:09:11.865446+00:00",
  "items": [
+  {
+   "label": "ZDF",
+   "title": "Entdecken Sie das ZDF-Nachrichtenstudio",
+   "summary": "Nach 12 Jahren erscheinen die ZDF-Nachrichten im neuen Look. Werfen Sie einen Blick hinter die Kulissen – und entdecken das neue Studio in unserer 3D-Story.",
+   "link": "https://3d.zdf.de/nachrichten-studio-design/",
+   "published": "2026-12-17T20:08:30+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Aktuelle Pressemitteilungen des ZDF",
+   "summary": "Aktuelle Pressemitteilungen des ZDF",
+   "link": "https://presseportal.zdf.de/pressemitteilungen/",
+   "published": "2026-12-17T20:08:30+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Hündin Freya rührt Selenskyj zu Tränen",
+   "summary": "Ein Welpe als Zeichen der Solidarität: Selenskyj erinnert sich an seinen schönsten Moment 2026. Als er von Hündin Freya erzählt, kommen ihm die Tränen.",
+   "link": "https://www.zdfheute.de/video/panorama-selenskyj-erinnerung-huendin-video-100.html",
+   "published": "2026-12-17T20:02:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "USA: Beide Kongresskammern überstimmen Trumps Epstein-Veto – Gesetz tritt in Kraft",
+   "summary": "Ein neues Gesetz sollte die Aufarbeitung des Epstein-Skandals vorantreiben – dann widersprach Präsident Trump. Nun sprechen Repräsentantenhaus und Senat ein Machtwort. Das Gesetz tritt in Kraft.",
+   "link": "https://www.handelsblatt.com/politik/international/usa-beide-kongresskammern-ueberstimmen-trumps-epstein-veto/100278493.html",
+   "published": "2026-12-17T20:01:09+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "\"Advent-Express\" begeistert Fahrgäste",
+   "summary": "In der ungarischen Stadt Miskolc wird eine Straßenbahn zum Weihnachts-Orient-Express. Mit nostalgischer Ausstattung und festlichem Glanz begeistert sie ihre Fahrgäste.",
+   "link": "https://www.zdfheute.de/video/panorama-advent-express-ungarn-video-100.html",
+   "published": "2026-12-17T19:40:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Epstein-Skandal: US-Kongress überstimmt Trumps Veto gegen Epstein-Gesetz",
+   "summary": "Ein neues Gesetz soll die Aufarbeitung des Epstein-Skandals vorantreiben – in letzter Minute schob Trump dem einen Riegel vor. Doch der Kongress beschert ihm eine Klatsche.",
+   "link": "https://www.handelsblatt.com/politik/international/epstein-skandal-us-kongress-ueberstimmt-trumps-veto-gegen-epstein-gesetz/100278742.html",
+   "published": "2026-12-17T19:33:20+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Rechtsextremismus - Dobrindt legt in AfD-Verbotsdebatte Alternativvorschlag vor",
+   "summary": "Kurz vor der morgigen Entscheidung des Bundesrats zur Prüfung eines AfD-Verbotsverfahrens hat Innenminister Dobrindt einen Alternativ-Vorschlag vorgelegt.",
+   "link": "https://www.deutschlandfunk.de/dobrindt-legt-in-afd-verbotsdebatte-alternativvorschlag-vor-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Washington - Nach Repräsentantenhaus überstimmt auch US-Senat Trumps Veto zu Epstein-Gesetz",
+   "summary": "In den USA haben sowohl der Senat als auch das Repräsentantenhaus das Veto von US-Präsident Trump zu den Epstein-Akten überstimmt. In beiden Kammern kam die nötige Zwei-Drittel-Mehrheit zustande.",
+   "link": "https://www.deutschlandfunk.de/nach-repraesentantenhaus-ueberstimmt-auch-us-senat-trumps-veto-zu-epstein-gesetz-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Strafverschärfung - Sexualverbrechen an Kindern kann in Frankreich nicht mehr verjähren",
+   "summary": "In Frankreich wird die Verjährungsfrist für schwere Sexualverbrechen an Kindern abgeschafft.",
+   "link": "https://www.deutschlandfunk.de/sexualverbrechen-an-kindern-kann-in-frankreich-nicht-mehr-verjaehren-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Bundestag - Investitionspflicht für Streamingportale beschlossen",
+   "summary": "Große Streaminganbieter wie Netflix, Disney+ und Amazon Prime müssen künftig einen Teil ihrer Einnahmen in den Filmstandort Deutschland investieren.",
+   "link": "https://www.deutschlandfunk.de/investitionspflicht-fuer-streamingportale-beschlossen-102.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "USA - Nach Senat stimmt auch Repräsentantenhaus für Importverbot chinesischer Autos bis 2042",
+   "summary": "Der US-Kongress hat einem Importverbot für chinesische Autos zugestimmt.",
+   "link": "https://www.deutschlandfunk.de/nach-senat-stimmt-auch-repraesentantenhaus-fuer-importverbot-chinesischer-autos-bis-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Nach AfD- und BSW-Beschluss - Himmler: Sollte in Sachsen-Anhalt die Demokratie infrage gestellt werden, berichtet das ZDF noch mehr",
+   "summary": "Nach dem Landtagsbeschluss von AfD und BSW in Sachsen-Anhalt zur Kündigung der Rundfunk- und Medienstaatsverträge hat ZDF-Intendant Norbert Himmler einen Rückzug des Senders aus dem Bundesland ausgeschlossen.",
+   "link": "https://www.deutschlandfunk.de/himmler-sollte-in-sachsen-anhalt-die-demokratie-infrage-gestellt-werden-berichtet-das-zdf-noch-mehr-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Tote und Verletzte - EU will 60 Millionen Euro als Nothilfe nach Explosion in serbischer Fabrik bereitstellen",
+   "summary": "Nach den Explosionen in einer serbischen Sprengstofffabrik mit 14 Toten will die EU 60 Millionen Euro Nothilfe bereitstellen.",
+   "link": "https://www.deutschlandfunk.de/eu-will-60-millionen-euro-als-nothilfe-nach-explosion-in-serbischer-fabrik-bereitstellen-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Vorfall in Pufferzone - UNO-Generalsekretär verurteilt Tötung von vier Blauhelmen durch israelischen Beschuss in Syrien",
+   "summary": "UNO-Generalsekretär Guterres hat den Tod von vier Blauhelmsoldaten bei israelischem Artilleriefeuer in Syrien auf das Schärfste verurteilt.",
+   "link": "https://www.deutschlandfunk.de/uno-generalsekretaer-verurteilt-toetung-von-vier-blauhelmen-durch-israelischen-beschuss-in-syrien-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Knesset - Israels Parlament kippt Mediengesetz von Netanjahus teils rechtsextremer Ex-Regierung",
+   "summary": "Israels Parlament hat ein umstrittenes Gesetz zur staatlichen Regulierung von Medien wieder aufgehoben.",
+   "link": "https://www.deutschlandfunk.de/israels-parlament-kippt-mediengesetz-von-netanjahus-teils-rechtsextremer-ex-regierung-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Israel - Ehemaliger Ministerpräsident Netanjahu ruft Anhänger zu Protesten auf, mahnt aber zu Mäßigung",
+   "summary": "Der ehemalige israelische Ministerpräsident Netanjahu hat für Samstag zu weiteren Protesten gegen die neue Regierung aufgerufen.",
+   "link": "https://www.deutschlandfunk.de/ehemaliger-ministerpraesident-netanjahu-ruft-anhaenger-zu-protesten-auf-mahnt-aber-zu-maessigung-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Raketenlieferung - Israel und Deutschland vereinbaren Rüstungsvertrag",
+   "summary": "Deutschland und Israel haben einen Rüstungsvertrag in Milliardenhöhe geschlossen.",
+   "link": "https://www.deutschlandfunk.de/israel-und-deutschland-vereinbaren-ruestungsvertrag-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Befragung im Bankenausschuss - US-Handelsminister Lutnick verteidigt sich gegen Vorwürfe im Fall von Nvidia-Chef Huang",
+   "summary": "In der Anhörung zur Affäre um Nvidia-Chef Huang hat US-Handelsminister Lutnick Vorwürfe von Versäumnissen zurückgewiesen.",
+   "link": "https://www.deutschlandfunk.de/us-handelsminister-lutnick-verteidigt-sich-gegen-vorwuerfe-im-fall-von-nvidia-chef-huang-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Gedenkfeier im Invalidendom - Frankreich nimmt Abschied von Holocaust-Überlebender Ginette Kolinka - Streit um Teilnahme von Rechtspopulisten",
+   "summary": "Frankreich hat mit einer Gedenkfeier Abschied von der Holocaust-Überlebenden Ginette Kolinka genommen, die im Alter von 101 Jahren gestorben war.",
+   "link": "https://www.deutschlandfunk.de/frankreich-nimmt-abschied-von-holocaust-ueberlebender-ginette-kolinka-streit-um-teilnahme-von-rechts-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Hass im Netz - Jugendschützer fordern aktiven Widerspruch gegen digitale Anfeindungen",
+   "summary": "Angesichts der verbreiteten digitalen Anfeindungen haben die Bundeszentrale für Kinder- und Jugendmedienschutz (BzKJ) und die Initiative klicksafe zu aktivem Widerspruch aufgerufen.",
+   "link": "https://www.deutschlandfunk.de/jugendschuetzer-fordern-aktiven-widerspruch-gegen-digitale-anfeindungen-100.html",
+   "published": "2026-12-17T19:32:51+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Dietmar Hopp beendet sein Engagement bei TSG Hoffenheim",
+   "summary": "Dietmar Hopp gibt seine verbliebenen Anteile an der TSG Hoffenheim an den Verein zurück und ist künftig nicht mehr Mehrheitsgesellschafter. Er kündigte aber eine letzte Einlage an.",
+   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-dietmar-hopp-beendet-engagement-bei-tsg-hoffenheim-100.html",
+   "published": "2026-12-17T19:14:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Sanktionen gegen Russland: Bundestag nimmt Schattenflotte ins Visier",
+   "summary": "Mit maroden Schiffen unter fremder Flagge unterläuft Moskau die westlichen Sanktionen. Das alarmiert jetzt auch den Bundestag. Kritikern ist der Parlamentsbeschluss aber zu zahnlos.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/sanktionen-gegen-russland-bundestag-nimmt-schattenflotte-ins-visier/100278769.html",
+   "published": "2026-12-17T19:07:09+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "US-Kongress kippt Trumps Veto gegen Epstein-Gesetz",
+   "summary": "Schlappe für den US-Präsidenten: Nach dem Repräsentantenhaus hat auch der Senat das Veto von Trump gegen ein Gesetz zur weiteren Aufarbeitung des Epstein-Skandals überstimmt.",
+   "link": "https://www.zdfheute.de/politik/ausland/epstein-akten-trump-veto-100.html",
+   "published": "2026-12-17T19:05:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Nvidia-Kontroverse: Minister: Anklage gegen chinesische Geliebte von Nvidia-Chef",
+   "summary": "US-Handelsminister Howard Lutnick wird im US-Senat zum Schmuggel von Nvidia-Chips nach China befragt. Zum Auftakt hat er eine überraschende Ankündigung parat.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/nvidia-kontroverse-minister-anklage-gegen-chinesische-geliebte-von-nvidia-chef/100278731.html",
+   "published": "2026-12-17T19:03:52+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Ein Erfolg jagt den nächsten: Fachmagazin: KI in der Mathematik ist Durchbruch des Jahres",
+   "summary": "KI-Systeme liefern Beweise für bislang ungelöste mathematische Rätsel – doch viele davon sind für Menschen kaum zu verstehen. Warum „Science“ darin trotzdem den Durchbruch des Jahres sieht.",
+   "link": "https://www.handelsblatt.com/technik/forschung-innovation/ein-erfolg-jagt-den-naechsten-fachmagazin-ki-in-der-mathematik-ist-durchbruch-des-jahres/100278767.html",
+   "published": "2026-12-17T19:00:04+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "LNG-Importe aus den USA: Von Russland befreit – jetzt abhängig von den USA",
+   "summary": "Europa ist wieder abhängig von einer einzigen LNG-Exportnation: den USA. Exklusive Satellitenbilder zeigen den massiven Ausbau der Industrie in Texas.",
+   "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/wirtschaft-von-oben-von-russland-befreit-jetzt-abhaengig-von-den-usa/100278063.html",
+   "published": "2026-12-17T19:00:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Klimaklage: Druckwelle gegen RWE",
+   "summary": "Ein peruanischer Bergführer klagte bereits gegen den Konzern. Jetzt wollen neue Klä­ge­r:in­nen RWE für seinen Anteil am Klimawandel zur Verantwortung ziehen. mehr...",
+   "link": "https://taz.de/Neue-Klaeger-wollen-RWE-fuer-seinen-Anteil-am-Klimawandel-zur-Verantwortung-ziehen/!6239393/",
+   "published": "2026-12-17T18:57:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "AfD-Regierung in Sachsen-Anhalt: „Diese Politik tut dem Bundesland nicht gut“",
+   "summary": "Was erwartet die Zivilgesellschaft von der AfD-Regierung in Sachsen-Anhalt? Wir haben mit einer Lehrerin, einer Ärztin, einer Schülerin mit Migrationshintergrund und anderen gesprochen. mehr...",
+   "link": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238585/",
+   "published": "2026-12-17T18:57:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Erster Bundesrat mit AfD-Landesregierung: Eine weitere Arena zur Polarisierung",
+   "summary": "AfD-Ministerpräsident Siegmund tritt erstmals im Bundesrat auf, ausgerechnet an dem Tag, an dem die Länder eine Arbeitsgruppe zum AfD-Verbot beschließen wollen. mehr...",
+   "link": "https://taz.de/Erster-Bundesrat-mit-AfD-Landesregierung/!6239038/",
+   "published": "2026-12-17T18:56:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "US-Börsen: US-Börsen im Plus – Nvidia-Aktie legt deutlich zu",
+   "summary": "Die wichtigen Indizes an der Wall Street legen am Freitag weiter zu. Unterdessen läuft die erste öffentliche Anhörung von US-Handelsminister Lutnick zum Nvidia-Fall.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-im-plus-nvidia-aktie-legt-deutlich-zu/100278631.html",
+   "published": "2026-12-17T18:56:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Korruptionsskandal um Kongos Präsident: Geldkoffer, Gold und Diamanten in der Brüsseler Prachtvilla",
+   "summary": "In einer Residenz von Kongos Präsident Tshisekedi in Belgien findet die Staatsanwaltschaft gigantische Mengen Bargeld. Die Enthüllung ist explosiv. mehr...",
+   "link": "https://taz.de/Korruptionsskandal-um-Kongos-Praesident/!6239403/",
+   "published": "2026-12-17T18:55:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Schwarz-Rot schützt Mietende: Hoppla, da geht was",
+   "summary": "Der Bundestag verabschiedet ein Gesetz zum Mietrecht: Es schließt mehrere Lücken der Mietpreisbremse und schützt besser vor Kündigung. mehr...",
+   "link": "https://taz.de/Schwarz-Rot-schuetzt-Mietende/!6239359/",
+   "published": "2026-12-17T18:54:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Gericht verurteilt Maut-Minister Scheuer: „Vermeintlich kleine Lüge“",
+   "summary": "Ex-Verkehrsminister Andreas Scheuer (CSU) wird vom Landgericht Berlin zu sechs Monaten Haft auf Bewährung verurteilt. Seine Verteidigung will Revision. mehr...",
+   "link": "https://taz.de/Gericht-verurteilt-Maut-Minister-Scheuer/!6239387/",
+   "published": "2026-12-17T18:53:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Massenprozess in Senegal: Immer härtere Kriminalisierung von queeren Menschen",
+   "summary": "Mit Strafrechtsverschärfungen werden queere Menschen in Senegal eingeschüchtert. Immer öfter werden dazu Gerichte eingesetzt. mehr...",
+   "link": "https://taz.de/Massenprozess-in-Senegal/!6239542/",
+   "published": "2026-12-17T18:53:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Rückblick auf das Popjahr 2026: Hintertürchen zum Paradies",
+   "summary": "Was von 2026 im Pop bleibt: Gier der Streamingkonzerne, Ekstase durch Kirchenorgeln, Neo-Shoegaze und blanker Opportunismus. Vier persönliche Rückblicke. mehr...",
+   "link": "https://taz.de/Vier-persoenliche-Rueckblicke-auf-das-Popjahr-2026-Kirchenorgeln-Neo-Shoegaze-Opportunismus-und-Streaming/!6238662/",
+   "published": "2026-12-17T18:51:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Börse USA: US-Aktien erholen sich – Stimmung für Techwerte hellt sich massiv auf",
+   "summary": "Die Erholung der KI-Werte setzt sich an der Tech-Börse in den USA fort. Auch in der Pharmabranche gibt es einen großen Gewinner.",
+   "link": "https://www.wiwo.de/finanzen/boerse/boerse-usa-us-aktien-erholen-sich-stimmung-fuer-techwerte-hellt-sich-massiv-auf/100278748.html",
+   "published": "2026-12-17T18:50:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Wirtschaft vor acht vom 15.12.2026",
+   "summary": "Wirtschaft vor acht vom 15.12.2026",
+   "link": "https://www.tagesschau.de/video/video-1703242.html",
+   "published": "2026-12-17T18:49:56+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Verkehr: Autobahn GmbH darf Kredite aufnehmen",
+   "summary": "Die bundeseigene Autobahngesellschaft gilt als unterfinanziert. Das soll sich ab 2027 ändern. Der Bundestag hat eine entsprechende Gesetzesänderung verabschiedet.",
+   "link": "https://www.wiwo.de/politik/deutschland/autobahn-gmbh-bundeseigene-autobahngesellschaft-darf-kredite-aufnehmen/100278763.html",
+   "published": "2026-12-17T18:40:28+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "US-Autobauer: US-Repräsentantenhaus beschließt Aus für chinesische Autos",
+   "summary": "Die USA wollen ihre Autoindustrie besser vor der Konkurrenz aus China schützen. Die geplanten Maßnahmen könnten auch ausländische Autobauer mit chinesischer Beteiligung treffen.",
+   "link": "https://www.wiwo.de/politik/ausland/us-autobauer-us-repraesentantenhaus-beschliesst-aus-fuer-chinesische-autos/100278540.html",
+   "published": "2026-12-17T18:30:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Trump schwatzt Amtskollegen G20-Souvenir auf",
+   "summary": "Der türkische Präsident Erdogan schnappt sich beim G20-Gipfel das Schild mit der Aufschrift \"Türkei\". US-Präsident Trump hat ihn explizit dazu aufgefordert.",
+   "link": "https://www.zdfheute.de/video/erdogan-trump-schild-video-100.html",
+   "published": "2026-12-17T18:28:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Südosteuropäisches Panel am LCB Berlin: Langweilig wird sie nie, die Basisdemokratie",
+   "summary": "Am Berliner LCB sprachen der slowakische Autor Michal Hvoreckorecký und die serbische Regisseurin Tanja Šljivar bei einer Debatte über die Macht der Zivilgesellschaft. mehr...",
+   "link": "https://taz.de/Suedosteuropaeisches-Panel-am-LCB-Berlin/!6239391/",
+   "published": "2026-12-17T18:25:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Deep Read: Die Bilanz des „Mr. Bertelsmann“ – Rekordumsatz und ein großer Fehler",
+   "summary": "Thomas Rabe verlässt den Medienkonzern nach 15 Jahren. Im letzten Amtsjahr hat er Deals in Höhe von drei Milliarden Euro eingefädelt. Was für ein Unternehmen hinterlässt er seinem Nachfolger?",
+   "link": "https://www.handelsblatt.com/unternehmen/it-medien/medien-die-bilanz-des-mr.-bertelsmann-rekordumsatz-und-ein-grosser-fehler/100272989.html",
+   "published": "2026-12-17T18:10:47+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Verkehr: Autobahn GmbH darf Kredite aufnehmen",
+   "summary": "Die bundeseigene Autobahngesellschaft gilt als unterfinanziert. Das soll sich ab 2027 ändern. Der Bundestag hat eine entsprechende Gesetzesänderung verabschiedet, wenn auch mit Verzögerung.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/verkehr-autobahn-gmbh-darf-kredite-aufnehmen/100278762.html",
+   "published": "2026-12-17T18:09:03+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "BGH-Urteil: Auch Cookie-Drittanbieter können haften",
+   "summary": "Cookies sind nur erlaubt, wenn Nutzer zustimmen. Oft werden sie aber nicht vom Webseitenbetreiber gesetzt, sondern von einem Drittanbieter - und ohne Einwilligung gespeichert. Diese können dafür haftbar gemacht werden, so der BGH. Von N.…",
+   "link": "https://www.tagesschau.de/wirtschaft/technologie/cookie-drittanbieter-bgh-100.html",
+   "published": "2026-12-17T17:52:20+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Bundespolitik +++: Innenminister prüft Akten zur AfD Sachsen-Anhalt",
+   "summary": "Sven Schulze zeigt sich offen für Prüfung von AfD-Verbot +++ Bundestags-Ausschüsse stimmen Vereinbarung mit Bahn zu +++ Rundfunkverträge sollen in Sachsen-Anhalt gekündigt werden +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-innenminister-prueft-akten-zur-afd-sachsen-anhalt/100137034.html",
+   "published": "2026-12-17T17:52:01+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Ülle Madise: \"Russland möchte ganz Europa\"",
+   "summary": "Dass Russland Europa angreifen werde, hält Estlands Präsidentin für unwahrscheinlich, wenn Nato und Europa stark bleiben. Ülle Madise über die Bedrohungslage durch Moskau.",
+   "link": "https://www.zdfheute.de/politik/ausland/estland-praesidentin-russland-bedrohung-nato-europa-100.html",
+   "published": "2026-12-17T17:36:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Philippinische Ex-Vizepräsidentin: Senat stellt Sara Duterte still",
+   "summary": "Im „Drogenkrieg“ ihres Vaters starben rund 30.000 Menschen, sie selbst konnte finanzielle Unklarheiten nicht erklären. Wer nun zur Präsidentin kandidieren könnte. mehr...",
+   "link": "https://taz.de/Philippinische-Ex-Vizepraesidentin/!6239389/",
+   "published": "2026-12-17T17:28:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Ralf Ludwig: »Wir sind kein Regierungsfunk und werden es auch nie werden«",
+   "summary": "Dass die AfD den öffentlich-rechtlichen Rundfunk nur reformieren möchte: Daran hat MDR-Intendant Ralf Ludwig erhebliche Zweifel. Wie er seinen Sender verteidigen will.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/ralf-ludwig-mdr-rundfunkstaatsvertrag-kuendigung-sachsen-anhalt-afd",
+   "published": "2026-12-17T17:15:09+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Geheimes Cyber-Netzwerk: Sabotage im Namen von „Legoland“",
+   "summary": "Ein geheimes Cyber-Netzwerk europäischer Staaten unterstützt die Ukraine offenbar mehr als bisher bekannt. Mittendrin: der niederländische Geheimdienst. mehr...",
+   "link": "https://taz.de/Geheimes-Cyber-Netzwerk/!6239623/",
+   "published": "2026-12-17T17:14:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Newsblog USA +++: Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
+   "summary": "US-Kongress treibt Importverbot von China-Autos voran +++ Trump feuert stellvertretende UN-Botschafterin Tammy Bruce +++ Meta führt App-Beschränkungen für Teenager in den USA ein +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/usa-repraesentantenhaus-ueberstimmt-trumps-veto-bei-epstein-gesetz/29669594.html",
+   "published": "2026-12-17T17:14:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Labour-Partei in London: Labours Weihnachtslektüre für zehn Jahre",
+   "summary": "In Großbritannien stellt die sozialdemokratische Regierung von Premier Andy Burnham ihren Zehn-Jahres-Plan vor. Kernpunkte liegen in der Sozialpolitik. mehr...",
+   "link": "https://taz.de/Labour-Partei-in-London/!6239558/",
+   "published": "2026-12-17T17:13:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Die AfD an der Macht: Wie es in Sachsen-Anhalt weitergeht",
+   "summary": "Ulrich Siegmunds Regierung steht - und die AfD steht unter Druck. Sie muss jetzt liefern, was sie ihren Wählern versprochen hat. Kann sie das?",
+   "link": "https://www.zdfheute.de/video/afd-sachsen-anhalt-siegmund-regierung-drotschmann-xplained-100.html",
+   "published": "2026-12-17T17:11:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Ukraine-Krieg +++: Kreml fragt russische Bevölkerung nach Einstellung zu Atomwaffen",
+   "summary": "Rumänien verhindert mutmaßlich russische Sabotageakte +++Nato-Staaten kommen 70-Milliarden-Ziel für Ukraine nahe +++ Moskau plant 2027 mehr als 560 Militärübungen +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-kreml-fragt-russische-bevoelkerung-nach-einstellung-zu-atomwaffen/27982126.html",
+   "published": "2026-12-17T17:11:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Wirecard-Prozess: Verteidigerin sieht Markus Braun als Opfer kriminellen Netzwerks",
+   "summary": "Zwei Milliaren Euro Schaden, der wohl größte Betrugsfall in Deutschland seit 1945: Im Prozess gegen den früheren Wirecard-Chef Markus Braun fordert die Staatsanwaltschaft 13 Jahre Gefängnis. Seine Verteidigerin zückt die Opfer-Karte.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/wirecard-prozess-verteidigerin-sieht-markus-braun-als-opfer-kriminellen-netzwerks-a-62e8c2fd-689f-45fe-950c-001ca5f405cc#ref=rss",
+   "published": "2026-12-17T17:09:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Urheberrecht und KI: KI-Training und die Frage nach dem Forschungsprivileg",
+   "summary": "Ein Fotograf will verhindern, dass mit seinen Fotos ohne Bezahlung KI trainiert wird. Der Bundesgerichtshof (BGH) hat dazu Fragen an den EuGH. mehr...",
+   "link": "https://taz.de/Urheberrecht-und-KI/!6239318/",
+   "published": "2026-12-17T17:06:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Explosion: EU will nach Explosion in Serbien 60 Millionen Euro geben",
+   "summary": "Die Bilanz ist verheerend: 14 Tote, mehr als 1700 Verletzte und ein weitgehend zerstörter Ortsteil. Die EU-Kommissionspräsidentin sah sich vor Ort um. Wie die Union nun Serbien beistehen will.",
+   "link": "https://www.handelsblatt.com/politik/international/explosion-eu-will-nach-explosion-in-serbien-60-millionen-euro-geben/100278753.html",
+   "published": "2026-12-17T17:05:52+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "PDF: Handelsblatt vom 18. Dezember 2026",
+   "summary": "",
+   "link": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-18.-dezember-2026/100278756.html",
+   "published": "2026-12-17T17:05:34+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Diplomatische Lösung im Ukraine-Krieg",
+   "summary": "Debatte im Deutschen Bundestag zum Thema \"Diplomatische Lösung im Ukraine-Krieg\"",
+   "link": "https://www.phoenix.de/sendungen/ereignisse/phoenix-vor-ort/ua-live---118-sitzung-des-a-5254428.html",
+   "published": "2026-12-17T17:04:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Gelder für Rüstung: 20 Milliarden Euro in einer halben Stunde",
+   "summary": "In seiner letzten Sitzung vor Weihnachten gibt der Haushaltsausschuss neue Mittel für die Bundeswehr frei. Doch die Parlamentarier sind zunehmend verärgert. mehr...",
+   "link": "https://taz.de/Gelder-fuer-Ruestung/!6239228/",
+   "published": "2026-12-17T17:03:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Mit KI-Musik gegen hohe Gema-Gebühren",
+   "summary": "Auf dem Leverkusener Christkindchenmarkt wird mit künstlicher Intelligenz generierte Weihnachtsmusik für Stimmung gesorgt. Der Grund sind zu hohe Gema-Gebühren.",
+   "link": "https://www.zdfheute.de/video/panorama-leverkusen-weihnachtsmarkt-ki-musik-video-100.html",
+   "published": "2026-12-17T17:02:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Dax aktuell: Dax schließt über 25.000 Punkte – Tech-Aktien im Plus",
+   "summary": "Der Dax erobert am Donnerstag die 25.000-Punkte-Marke zurück. Auch die erwartungsgemäße Zinserhöhung der EZB steht dem nicht im Weg. Die Hoffnung auf eine Jahresendrallye bleibt.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html",
+   "published": "2026-12-17T16:59:23+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Feuert Burnham jetzt die Lords?",
+   "summary": "Der britische Premier will dicke Bretter bohren: Ein Zehnjahresplan für eine Grundsanierung des Vereinigten Königreichs - denn das Land braucht Reformen. Kann er sie durchsetzen?",
+   "link": "https://www.zdfheute.de/politik/ausland/burnham-grossbritannien-oberhaus-abschaffung-reform-100.html",
+   "published": "2026-12-17T16:57:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Deutsch-israelische Waffengeschäfte: Historischer Milliarden-Rüstungsdeal mit Israel",
+   "summary": "Die Bundeswehr will Präzisionsraketen von Elbit Systems, eine gemeinsame Produktion in Deutschland ist geplant. Es geht um rund 4,3 Milliarden Euro mehr...",
+   "link": "https://taz.de/Deutsch-israelische-Waffengeschaefte/!6239619/",
+   "published": "2026-12-17T16:55:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldpolitik: Legt die EZB im März nach? Auf diese acht Faktoren kommt es an",
+   "summary": "Bleibt die EZB ihrer gewohnten Herangehensweise treu, müsste der Leitzins im Frühjahr auf drei Prozent steigen. Spricht nach der jetzigen Zinserhöhung mehr dafür oder dagegen?",
+   "link": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-legt-die-ezb-im-maerz-nach-auf-diese-acht-faktoren-kommt-es-an/100277855.html",
+   "published": "2026-12-17T16:54:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Exklusive Umfrage: So unzufrieden sind die Deutschen mit der Wohnungspolitik",
+   "summary": "Der Bundestag hat sich für mehr Mieterschutz ausgesprochen. Eine Umfrage zeigt, dass das sogar bei Vermietern auf Zustimmung stoßen könnte.",
+   "link": "https://www.wiwo.de/finanzen/immobilien/exklusive-umfrage-so-unzufrieden-sind-die-deutschen-mit-der-wohnungspolitik/100278331.html",
+   "published": "2026-12-17T16:52:28+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "US-Parlament zu Epstein Files: Dicke Schlappe für Trump",
+   "summary": "Das Repräsentantenhaus will die Freigabe bisher geschwärzter Infos in den Epstein Files. Ganze 405 Abgeordnete haben das Veto des Präsidenten überstimmt. mehr...",
+   "link": "https://taz.de/US-Parlament-zu-Epstein-Files/!6239400/",
+   "published": "2026-12-17T16:50:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Technik: Fünf Gadgets für ein besseres Leben",
+   "summary": "Auf Geschenkesuche? Die SZ-Redaktion empfiehlt schöne Dinge zum Kochen, Schminken und Händewärmen.",
+   "link": "https://www.sueddeutsche.de/projekte/artikel/wirtschaft/gadgets-produkttest-schminkspiegel-dampfgarer-handwaermer-e955586/",
+   "published": "2026-12-17T16:41:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Landtag debattiert über VW: Sachsen fordert klare Zusage für VW-Werk in Zwickau",
+   "summary": "Sachsens Wirtschaftsminister Panter pocht darauf, dass Verträge eingehalten werden. Im Landtag ist man sich einig – der Standort Zwickau muss erhalten bleiben.",
+   "link": "https://www.wiwo.de/unternehmen/auto/landtag-debattiert-ueber-vw-sachsen-fordert-klare-zusage-fuer-vw-werk-in-zwickau/100278710.html",
+   "published": "2026-12-17T16:39:31+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Märkte Insight: Sendet die US-Zinskurve ein Alarmsignal?",
+   "summary": "Kurz und lang laufende US-Staatsanleihen liefern Anlegern aktuell fast die gleiche Rendite. Das muss kein Grund zur Sorge sein, meint Martin Müller.",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-sendet-die-us-zinskurve-ein-alarmsignal/100277498.html",
+   "published": "2026-12-17T16:37:20+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Scout Motors von Audi: Audi investiert weitere 800 Millionen Dollar in den USA",
+   "summary": "In South Carolina soll ein Geländewagen speziell für Kunden in Nordamerika produziert werden. Audi will dort in das Werk einer anderen VW-Tochter investieren.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/audi-scout-motors-south-carolina-usa-werk",
+   "published": "2026-12-17T16:33:19+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Krieg auch gegens Klima: Nie wurde mehr Kohle verfeuert als 2026",
+   "summary": "Mit 8,9 Milliarden Tonnen Kohle hat der Verbrauch ein neues Rekrodhoch erreicht. Interessant sind die Gründe und trotz allem gibt es einen Lichtblick. mehr...",
+   "link": "https://taz.de/Krieg-auch-gegens-Klima/!6239392/",
+   "published": "2026-12-17T16:32:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Jensen Huang: Ex-Geliebte soll offenbar angeklagt werden",
+   "summary": "Der Affären-Skandal von Nvidia-Chef Jensen Huang soll strafrechtliche Konsequenzen haben – für seine chinesische Geliebte. Das kündigt zumindest der US-Handelsminister an.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/jensen-huang-ex-geliebte-soll-offenbar-angeklagt-werden-a-1fe8bdc1-e3c6-412f-814f-78b69be240ce#ref=rss",
+   "published": "2026-12-17T16:30:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelsblatt Live: US-Börsenexperte Koch erwartet hohe Volatilität bei Micron nach Quartalsbericht",
+   "summary": "Am Donnerstag rücken die anstehenden Quartalszahlen des US-Chipkonzerns Micron in den Fokus der Anleger. „Die Optionsmärkte signalisieren einen möglichen Kursausschlag von sieben Prozent in die eine oder andere Richtung“, sagt Markus Koch.",
+   "link": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-us-boersenexperte-koch-erwartet-hohe-volatilitaet-bei-micron-nach-quartalsbericht/100278747.html",
+   "published": "2026-12-17T16:28:42+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Today: Ifo-Chef Fuest: Wenn wichtige Reformen scheitern, ist die Koalition gefährdet",
+   "summary": "Der Ifo-Präsident sieht eine Erholung ohne echten Aufschwung. Im Interview erklärt er, warum die verschobene Rentenreform doppelt schwer wiegt.",
+   "link": "https://www.handelsblatt.com/audio/today/today-fuest-sieht-im-reformstau-eine-gefahr-fuer-die-koalition/100278736.html",
+   "published": "2026-12-17T16:27:12+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Mord an Jacky Liang: Ein Mord, Rassismus und große Verunsicherung",
+   "summary": "In New York City wurde der Mordprozess um den getöteten chinesischen Koch Jacky Liang eröffnet. Donald Trump wettert gegen „rechtlose“ liberale Städte. mehr...",
+   "link": "https://taz.de/Mord-an-Jacky-Liang/!6239405/",
+   "published": "2026-12-17T16:27:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Ausblick 2027: In der Grauzone",
+   "summary": "Der Kanzler steckt in der Reformkrise fest. Und mit ihm das Land. Die Inflation will nicht weichen. Und Kiew könnte Europa als Unterstützerin verlieren: 2027 wird ein heikles und schwieriges Jahr.",
+   "link": "https://www.wiwo.de/politik/konjunktur/ausblick-2027-in-der-grauzone/100275655.html",
+   "published": "2026-12-17T16:25:29+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Strafe für Tiktok: Änderungen nur scheibchenweise",
+   "summary": "Tiktok bekommt in der EU eine Milliardenstrafe und wehrt sich. Meta kündigt Zeitlimits für US-Nutzer:innen an. Die beiden Fälle sind symptomatisch. mehr...",
+   "link": "https://taz.de/Strafe-fuer-Tiktok/!6239360/",
+   "published": "2026-12-17T16:24:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Deep Read: „Mein Tod ist zumindest einkalkuliert“: Wie ein Drohnenbauer im Visier Moskaus um Millionen wirbt",
+   "summary": "Stefan Thumann lebt nach mutmaßlichen Anschlagsplänen im Versteck. Für seine Firma Donaustahl will er nun erneut Millionen von Kleinanlegern einsammeln. Wie sicher ist dieses Investment?",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-wie-ein-drohnenbauer-im-visier-moskaus-um-millionen-wirbt/100278209.html",
+   "published": "2026-12-17T16:21:20+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Bundeswehr: Heer kooperiert enger mit der Ukraine – Kampfhandlungen aber ausgeschlossen",
+   "summary": "Die Landstreitkräfte Deutschlands und der Ukraine vertiefen ihre Zusammenarbeit, zum Beispiel durch „Patenschaftsverbände“. Ausbildungsmissionen in der Ukraine sind ebenfalls möglich.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundeswehr-heer-kooperiert-enger-mit-der-ukraine-keine-kampfhandlungen/100278707.html",
+   "published": "2026-12-17T16:19:03+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Großbritannien: Senat statt Oberhaus: Burnham will Parlament reformieren",
+   "summary": "Der Sozialdemokrat will das große Rad drehen, um sein Land wieder auf Kurs zu bringen. Dafür legt er die Axt an das Erbe der „Eisernen Lady“. Auch eine jahrhundertealte Institution soll dran glauben.",
+   "link": "https://www.handelsblatt.com/politik/international/grossbritannien-senat-statt-oberhaus-burnham-will-parlament-reformieren/100278664.html",
+   "published": "2026-12-17T16:17:17+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Manuela Schwesig: Die Frau gegen blau – nicht gegen Merz",
+   "summary": "Die kommende SPD-Chefin sollte Reformen den Weg ebnen, statt den Kanzler anzugreifen. Sonst stärkt sie jene Kräfte, die sie doch eigentlich bekämpfen will. Ein Kommentar.",
+   "link": "https://www.wiwo.de/politik/deutschland/manuela-schwesig-die-frau-gegen-blau-nicht-gegen-merz/100278346.html",
+   "published": "2026-12-17T16:16:27+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "BörsenTag: Die Angst vor Inflation und Zinsdruck geht um",
+   "summary": "Wie erwartet hat die EZB den Leitzins angehoben. Über die weitere Entwicklung an den Finanzmärkten entscheidet nun vor allem der Ausblick.",
+   "link": "https://www.wiwo.de/finanzen/boerse/ezb-zinserhoehung-was-der-zinsschritt-fuer-die-maerkte-bedeutet/100278565.html",
+   "published": "2026-12-17T16:07:32+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Autokrise: Warum dem VW-Konzern schon jetzt die Puste ausgeht",
+   "summary": "Volkswagen muss seine Kosten schneller senken als bislang bekannt. Nach Informationen der WirtschaftsWoche sind wichtige Ziele aus dem Frühjahr schon nicht mehr erreichbar.",
+   "link": "https://www.wiwo.de/unternehmen/auto/vw-muss-sparziele-vorziehen-warum-der-sanierungsplan-wackelt/100272447.html",
+   "published": "2026-12-17T15:57:05+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Reform des Mietrechts: Ein ranziges Sofa reicht nicht mehr aus",
+   "summary": "Der Bundestag hat ein schärferes Mietrecht auf den Weg gebracht. Möbliertes Wohnen, Kurzzeitmieten und Indexmieten sollen strenger reguliert werden. mehr...",
+   "link": "https://taz.de/Ein-ranziges-Sofa-reicht-nicht-aus-Bundestag-staerkt-Mieterrechte/!6239297/",
+   "published": "2026-12-17T15:56:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Discounter: Schwarz-Gruppe investiert dreistelligen Millionenbetrag in heimische Produktion",
+   "summary": "Die Lidl-Mutter bekennt sich zum Standort Deutschland: Für 250 Millionen Euro baut sie ihr Werk für Speiseeis aus und schafft 300 neue Jobs. Und das ist nicht die einzige Investition.",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/discounter-so-will-die-schwarz-gruppe-die-heimische-produktion-erweitern-01/100278233.html",
+   "published": "2026-12-17T15:50:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Haftstrafe gegen Ex-Verkehrsminister: Andreas Scheuers Schmierenkomödie hat Konsequenzen",
+   "summary": "Eine Haftstrafe gegen einen Ex-Bundesminister wegen eines Vergehens in seiner Amtszeit ist einmalig – wie es auch die Unfähigkeit von Andreas Scheuer als Ressortchef war. mehr...",
+   "link": "https://taz.de/Haftstrafe-gegen-Ex-Verkehrsminister/!6239356/",
+   "published": "2026-12-17T15:48:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Häusermarkt: Die Immobilienpreis-Illusion",
+   "summary": "Viele Indizes zeigen zumindest noch stabile Preise an. Doch in der Branche gibt es Zweifel. Möglicherweise sind die tatsächlichen Immobilienpreise niedriger als die aktuell ausgewiesenen.",
+   "link": "https://www.handelsblatt.com/finanzen/immobilien/immobilien-wie-hoch-sind-die-wahren-preise-wirklich-01/100274349.html",
+   "published": "2026-12-17T15:46:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Angeschlagener Autobauer: 800-Millionen-Investition: Audi plant neuen US-Geländewagen",
+   "summary": "Erst ein neues Audi-Werk in Georgia, nun die nächste US-Investition: Für ein geländegängiges SUV soll die neue Fabrik einer anderen VW-Tochter ausgebaut werden. So sehen die Pläne aus.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/angeschlagener-autobauer-800-millionen-investition-audi-plant-neuen-us-gelaendewagen/100278717.html",
+   "published": "2026-12-17T15:45:29+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Angeschlagener Autobauer: 800-Millionen-Investition – Audi plant neuen US-Geländewagen",
+   "summary": "Erst ein neues Audi-Werk in Georgia, nun die nächste US-Investition – für ein geländegängiges SUV soll die neue Fabrik einer anderen VW-Tochter ausgebaut werden.",
+   "link": "https://www.wiwo.de/unternehmen/auto/angeschlagener-autobauer-800-millionen-investition-audi-plant-neuen-us-gelaendewagen/100278718.html",
+   "published": "2026-12-17T15:45:29+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Passives Einkommen: Diese fünf ETFs steigern seit 2021 jedes Jahr ihre Ausschüttungen",
+   "summary": "Dividenden bescheren Aktionären ein Zusatzeinkommen. Das Handelsblatt hat deshalb nach ETFs gesucht, die ihre Ausschüttungen seit der Coronakrise Jahr für Jahr gesteigert haben.",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/fonds-etf/geldanlage-welche-etfs-jedes-jahr-ihre-ausschuettungen-steigern-01/100266886.html",
+   "published": "2026-12-17T15:44:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Viel Liebe für einen Traktor: Kein Trecker wie gemalt",
+   "summary": "Vor 35 Jahren wurde der letzte MB-trac gefertigt. Für die Ackerbautechnik war er nur eine Fußnote. In der Kindheit unseres Autors war er ein Fixstern. mehr...",
+   "link": "https://taz.de/Viel-Liebe-fuer-einen-Traktor/!6234424/",
+   "published": "2026-12-17T15:41:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Vermögen: So optimieren Eltern beim Altersvorsorgedepot ihre Auszahlungen",
+   "summary": "Beim Altersvorsorgedepot erhalten Eltern eine Kinderzulage – die ist nicht teilbar. Exklusive Berechnungen zeigen, welcher Elternteil sie nutzen sollte und welche Rolle das Einkommen spielt.",
+   "link": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/altersvorsorgedepot-wie-koennen-eltern-ihre-auszahlungen-maximieren-01/100270438.html",
+   "published": "2026-12-17T15:41:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Teilkrankschreibung: Richtlinien für Arbeitsunfähigkeit beschlossen",
+   "summary": "Wer sich krankmeldet, fiel bisher bei der Arbeit komplett aus. Mit einer Teilkrankschreibung soll sich das ändern: Wer noch arbeitsfähig ist, darf nach einer neuen Richtlinie weiter ackern.",
+   "link": "https://www.spiegel.de/wirtschaft/service/teilkrankschreibung-richtlinien-fuer-arbeitsunfaehigkeit-beschlossen-a-ff18ebf8-3d38-436b-b266-a3f80efea7e8#ref=rss",
+   "published": "2026-12-17T15:36:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Spannung im Titelkampf – wer hat das Zeug zum Meister?",
+   "summary": "Der Rekordmeister steckt in der Krise, die Konkurrenz wittert Morgenluft. Sind Dortmund, Leverkusen oder Freiburg reif für den Titel? Oder schlägt das Imperium aus München zurück?",
+   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-bolzplatz-bayern-krise-spannung-titelrennen-100.html",
+   "published": "2026-12-17T15:36:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Kommentar: Burnhams Rezept gegen rechts hat einen entscheidenden Haken",
+   "summary": "Der britische Premier hält mit seinem Zehnjahresplan die Populisten in Schach. Doch einen Teil seiner Wirtschaftspolitik sollten andere Regierungen besser nicht kopieren.",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-burnhams-rezept-gegen-rechts-hat-einen-entscheidenden-haken/100278560.html",
+   "published": "2026-12-17T15:34:34+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Regionalliga-Reform: Ende eines jahrelangen Hickhacks",
+   "summary": "Die Delegierten des DFB-Bundestags könnten am Freitag aus fünf Regionalligen vier machen. Dann dürften endlich alle Meister aufsteigen. mehr...",
+   "link": "https://taz.de/Regionalliga-Reform-Duerfen-bald-alle-Meister-aufsteigen/!6239325/",
+   "published": "2026-12-17T15:33:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Länderranking: Hamburg bei Investitionen top – wie heißt der große Verlierer?",
+   "summary": "Bayern ist mit 1265 Euro je Einwohner das investitionsstärkste Flächenland; nur Hamburg liegt mit 1428 Euro noch vor dem Freistaat. Ein Bundesland kommt lediglich auf 583 Euro.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/deutschland-in-welchen-bundeslaendern-sind-die-investitionen-am-staerksten-01/100275733.html",
+   "published": "2026-12-17T15:33:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: „Wer nur auf mehr Effizienz setzt, wird austauschbar“",
+   "summary": "Sie spart täglich drei Stunden Arbeitszeit mit KI, sagt die Multi-Aufsichtsrätin und Professorin Yasmin Weiß. Für den Arbeitsmarkt der Zukunft hat sie eine Erfolgsformel erfunden.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-ein-mindset-aendert-man-nicht-ueber-nacht/100250168.html",
+   "published": "2026-12-17T15:31:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Schweden gilt als rauchfrei: Nie mehr vor die Tür",
+   "summary": "Nur noch 4,8 Prozent der 16- bis 84-jährigen Schwe­d:innen rauchen. Also so richtig, mit Qualm und Husten. Unsere Autorin ist noch nicht ganz so weit. mehr...",
+   "link": "https://taz.de/Schweden-gilt-als-rauchfrei/!6239343/",
+   "published": "2026-12-17T15:30:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "PDF: Handelsblatt vom 18. Dezember 2026 - Beilage",
+   "summary": "",
+   "link": "https://www.handelsblatt.com/epaper-pdf/pdf-handelsblatt-vom-18.-dezember-2026-beilage/100278081.html",
+   "published": "2026-12-17T15:30:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Karriere: Plötzlich arbeitslos – wie Manager auf ihre Kündigung reagieren sollten",
+   "summary": "Firmen trennen sich von Top-Leuten, diskret, aber radikal. Ein Führungskräfte-Experte nennt vier Tipps für betroffene Manager – und wie sie ihre Chancen wahren.",
+   "link": "https://www.handelsblatt.com/karriere/karriere-wie-fuehrungskraefte-professionell-auf-eine-kuendigung-reagieren-sollten/100184083.html",
+   "published": "2026-12-17T15:30:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Energieversorger: Ökostromanbieter Grüüün meldet Insolvenz an",
+   "summary": "Der Energieversorger hatte mit Preisgarantien geworben, kappte vor Kurzem aber die Verträge. Jetzt folgt die Insolvenz in Eigenverwaltung.",
+   "link": "https://www.handelsblatt.com/unternehmen/energie/energieversorger-stromanbieter-grueueuen-ist-insolvent-folgen-fuer-kunden/100278708.html",
+   "published": "2026-12-17T15:28:29+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Abgespeckter EU-Gipfel: EU beschenkt Selenskyj vor Weihnachten",
+   "summary": "Bei ihrem Kurzgipfel widmen sich die EU-Mitgliedsländer vor allem der Ukraine. Noch 2026 sollen die letzten Kapitel für den Beitritt geöffnet werden. mehr...",
+   "link": "https://taz.de/Abgespeckter-EU-Gipfel/!6239407/",
+   "published": "2026-12-17T15:28:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Führungskräfte: Das hilft gegen auffällig häufige Krankmeldungen im Team",
+   "summary": "Niemand darf Beschäftigten unterstellen, dass sie blaumachen. Was aber tun, wenn Teammitglieder auffällig oft fehlen? Ein Experiment zeigt, welche überraschend simple Methode hilft.",
+   "link": "https://www.handelsblatt.com/karriere/fuehrungskraefte-so-koennen-arbeitgeber-den-krankenstand-ohne-druck-senken-01/100197584.html",
+   "published": "2026-12-17T15:27:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Meister, aber kein Aufstieg? Das soll sich ändern",
+   "summary": "Meister werden und trotzdem nicht aufsteigen: Damit soll Schluss sein. Der DFB steht vor einer historischen Reform der Regionalliga. Doch nicht alle Vereine jubeln.",
+   "link": "https://www.zdfheute.de/sport/fussball-regional-liga-nord-ost-reform-kompassmodell-dfb-vierte-liga-faq-100.html",
+   "published": "2026-12-17T15:26:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Vermögen: Bin ich schon reich oder nicht? Dieser Rechner liefert die Antwort",
@@ -66,6 +1011,15 @@
   },
   {
    "label": "Handelsblatt",
+   "title": "SPD-Vorsitz: SPD-Spitzenduo vor dem Start - Schwesig isst mit Merz",
+   "summary": "Schwesig und Heil in den Startlöchern: Die SPD hat ihren Machtkampf vorerst ausgekämpft. Was sind die ersten Schritte des designierten Spitzenduos? Was sind die Folgen für Schwarz-Rot und den Kanzler?",
+   "link": "https://www.handelsblatt.com/politik/deutschland/spd-vorsitz-spd-spitzenduo-vor-dem-start-schwesig-isst-mit-merz/100278478.html",
+   "published": "2026-12-17T15:17:23+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
    "title": "Immobilien: Neuer Energieausweis kommt: Was Hauseigentümer wissen sollten",
    "summary": "Ab dem 1. Januar gelten neue Regeln für Energieausweise: Es sind mehr Pflichtangaben nötig. Zudem müssen sie häufiger vorgelegt werden. Was sich im Detail ändert – und wann ein Bußgeld droht.",
    "link": "https://www.handelsblatt.com/finanzen/immobilien/energieausweis-2027-welche-neuen-pflichten-auf-eigentuemer-zukommen/100274393.html",
@@ -83,6 +1037,15 @@
    "paywall": true
   },
   {
+   "label": "ZDF",
+   "title": "Kraftwerk-Beat von zwei Sekunden: Streit geht in neue Runde",
+   "summary": "Seit fast 30 Jahren streiten Kraftwerk und Produzent Pelham wegen des Samplings eines Zwei-Sekunden-Beats. Pelham zieht nun vor den Europäischen Gerichtshof für Menschenrechte.",
+   "link": "https://www.zdfheute.de/panorama/prominente/sampling-streit-kraftwerk-moses-pelham-strassburg-100.html",
+   "published": "2026-12-17T15:15:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
    "label": "Handelsblatt",
    "title": "Haushalt: Belgien erwägt nach Scheitern der Regierung Neuwahlen",
    "summary": "Zehn Milliarden Euro wollte Belgien bis 2029 einsparen, doch die Regierungsparteien fanden zu keiner Einigung. Jetzt könnten Neuwahlen stattfinden.",
@@ -98,6 +1061,15 @@
    "link": "https://www.handelsblatt.com/audio/wall-street/wall-street-tech-rallye-setzt-sich-fort-haeusermarkt-kuehlt-merklich-ab/100278729.html",
    "published": "2026-12-17T15:14:00+00:00",
    "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Wall Street: Die Tech-Rallye setzt sich fort, der Häusermarkt kühlt ab",
+   "summary": "An der Wall Street profitieren zur Eröffnung am Donnerstag die üblichen Verdächtigen. Tech-Werte profitieren von starken Zahlen – und Fantasien um den IPO von OpenAI.",
+   "link": "https://www.handelsblatt.com/audio/wall-street/wall-street-die-tech-rallye-setzt-sich-fort-der-haeusermarkt-kuehlt-ab/100278729.html",
+   "published": "2026-12-17T15:14:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
    "paywall": true
   },
   {
@@ -152,6 +1124,15 @@
    "link": "https://www.handelsblatt.com/politik/international/ruestungskooperation-israel-milliarden-ruestungsdeal-mit-deutschland/100278712.html",
    "published": "2026-12-17T15:09:30+00:00",
    "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Rüstungskooperation: Milliarden-Rüstungsdeal zwischen Israel und Deutschland bestätigt",
+   "summary": "Israel und Deutschland schließen einen neuen Rüstungsdeal über rund 4,3 Milliarden Euro. Die Bundeswehr soll Präzisionsraketen erhalten – und eine Produktionslinie hierzulande.",
+   "link": "https://www.wiwo.de/politik/ausland/ruestungskooperation-israel-milliarden-ruestungsdeal-mit-deutschland/100278713.html",
+   "published": "2026-12-17T15:09:30+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
    "paywall": true
   },
   {
@@ -803,6 +1784,15 @@
    "paywall": false
   },
   {
+   "label": "SPIEGEL",
+   "title": "Berlin: BASF-Beschäftigte demonstrieren gegen Verlagerung ihrer Jobs nach Indien",
+   "summary": "Die EU plant mit Indien eine riesige Freihandelszone. Dass der deutsche Chemiekonzern BASF jedoch auch Jobs auf den Subkontinent verlagern könnte, stinkt Gewerkschaft und Belegschaft in Berlin gewaltig.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/berlin-basf-beschaeftigte-demonstrieren-gegen-verlagerung-ihrer-jobs-nach-indien-a-01e882d1-0c66-4158-b6af-3e50a57b2697#ref=rss",
+   "published": "2026-12-17T14:14:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
    "label": "ZDF",
    "title": "Aktuelle Stunde zum EU-Indien-Freihandeslabkommen",
    "summary": "Aktuelle Stunde auf Verlangen der Regierungsfraktionen zum EU-Indien-Freihandelsabkommen",
@@ -956,6 +1946,15 @@
    "paywall": false
   },
   {
+   "label": "SPIEGEL",
+   "title": "Inflation in Europa: EZB hebt Leitzins auf 2,75 Prozent an",
+   "summary": "Die Inflation in Europa flacht zwar ab, ist aber weiterhin auf hohem Niveau. Die Zentralbank steuert nun mit der dritten Erhöhung der Zinssätze in diesem Jahr gegen.",
+   "link": "https://www.spiegel.de/wirtschaft/inflation-in-europa-ezb-hebt-leitzins-auf-2-75-prozent-an-a-843da66f-00d7-4ce1-9a1f-b0b0cd910b83#ref=rss",
+   "published": "2026-12-17T13:21:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
+   "paywall": false
+  },
+  {
    "label": "ZDF",
    "title": "EZB erhöht Leitzinsen zum dritten Mal in diesem Jahr",
    "summary": "Die EZB stemmt sich mit der dritten Zinserhöhung in diesem Jahr gegen die Inflation. Die Notenbank hebt den für Banken und Sparer wichtigen Einlagenzins auf 2,75 Prozent.",
@@ -989,6 +1988,15 @@
    "link": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-niedersachsens-cdu-chef-sebastian-lechner-fordert-vw-aktionaere-zu-dividendenverzicht-auf-a-e3440c21-4a79-48d5-b560-60c4bf3c2266#ref=rss",
    "published": "2026-12-17T13:13:00+00:00",
    "first_seen": "2026-12-17T15:29:47.084718+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Volkswagen: Sebastian Lechner (CDU) fordert VW-Aktionäre zu Dividendenverzicht auf",
+   "summary": "Volkswagen steckt in der Krise, die Beschäftigten müssen mit großen Einschnitten rechnen. Beim Sparen sollten Aktionäre mit gutem Beispiel vorangehen, verlangt CDU-Landeschef Lechner. Dazu gehört auch das Land Niedersachsen.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/volkswagen-sebastian-lechner-cdu-fordert-vw-aktionaere-zu-dividendenverzicht-auf-a-e3440c21-4a79-48d5-b560-60c4bf3c2266#ref=rss",
+   "published": "2026-12-17T13:13:00+00:00",
+   "first_seen": "2026-12-17T20:09:11.865446+00:00",
    "paywall": false
   },
   {
@@ -12491,1014 +13499,6 @@
    "link": "https://taz.de/NGOs-in-Sachsen-Anhalt/!6234382/",
    "published": "2026-12-13T10:42:00+00:00",
    "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Sicherheit: Cybervorfall bei britischer Atombehörde UKAEA „unter Kontrolle“",
-   "summary": "Ein Cybervorfall zwang die britische Atomenergiebehörde, einige Microsoft-Dienste vorsorglich abzuschalten. Mittlerweile läuft die Rückkehr zum Normalbetrieb.",
-   "link": "https://www.handelsblatt.com/unternehmen/energie/sicherheit-cybervorfall-bei-britischer-atombehoerde-unter-kontrolle/100277378.html",
-   "published": "2026-12-13T10:36:42+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Heizen für viele Haushalte deutlich teurer als 2025",
-   "summary": "Heizen ist in diesem Herbst deutlich teurer als vor einem Jahr: Besonders Haushalte mit Ölheizung müssen laut einer Verbraucheranalyse mehr bezahlen. Wärmepumpenbesitzer zahlen dagegen weniger.",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/heizen-haushalte-teurer-100.html",
-   "published": "2026-12-13T10:36:14+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Vermögen: So maximieren Eltern beim Altersvorsorgedepot ihre Auszahlungen",
-   "summary": "Beim Altersvorsorgedepot erhalten Eltern eine Kinderzulage – die ist nicht teilbar. Exklusive Berechnungen zeigen, welcher Elternteil sie nutzen sollte und welche Rolle das Einkommen spielt.",
-   "link": "https://www.handelsblatt.com/finanzen/vorsorge/altersvorsorge-sparen/vermoegen-so-maximieren-eltern-beim-altersvorsorgedepot-ihre-auszahlungen/100270438.html",
-   "published": "2026-12-13T10:21:54+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Interview mit DHL-Chef Tobias Meyer: „Pakete dürfen nicht zu schwer sein“",
-   "summary": "Tobias Meyer führt den weltweit größten Logistiker DHL. Der Manager erklärt die Schlangen vor den Paketshops während der Weihnachtszeit und wieso der Welthandel Trumps Zöllen trotzt. Die deutsche Politik bereitet Meyer Kummer.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/meyer-dhl-pakete-gewicht-welthandel-li.3583134",
-   "published": "2026-12-13T10:16:56+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "G20: Kanada und Indien schließen Freihandelsabkommen",
-   "summary": "Beide Länder stehen unter Druck aus Washington, die USA verhandeln parallel selbst mit Indien. Beim G20-Gipfel in Miami könnte ein „weitgehender Abschluss“ folgen.",
-   "link": "https://www.handelsblatt.com/politik/international/g20-kanada-und-indien-schliessen-freihandelsabkommen/100277373.html",
-   "published": "2026-12-13T10:15:05+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Spektakel in der Nacht: Sternschnuppenstrom der Geminiden - Was ist zu sehen?",
-   "summary": "Spektakel am Nachthimmel: Die Geminiden bringen bei klarer Sicht lange, helle Spuren am Nachthimmel. Allerdings dürften bundesweit dichte Wolken den Blick gen Himmel verdecken.",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/spektakel-in-der-nacht-sternschnuppenstrom-der-geminiden-was-ist-zu-sehen/100277375.html",
-   "published": "2026-12-13T10:08:38+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Precht über junge AfD-Wähler",
-   "summary": "In der aktuellen Podcast-Folge sprechen Markus Lanz und Richard David Precht darüber, welche Rolle historische Erfahrungen nach dem Tod der letzten Zeitzeugen noch spielen.",
-   "link": "https://www.zdfheute.de/video/lup-ueber-junge-afd-waehler-video-100.html",
-   "published": "2026-12-13T09:55:19+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Klimapolitik der EU: Keine Einigung bei Reform des Emissionshandels",
-   "summary": "Im Streit um die Rechte für den Ausstoß von Treibhausgasen macht die Industrie zunehmend Druck. Die EU-Staaten vertagen eine Entscheidung auf 2027. mehr...",
-   "link": "https://taz.de/Klimapolitik-der-EU/!6238086/",
-   "published": "2026-12-13T09:55:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Regierung in Magdeburg: DGB kündigt konkreten Widerstand gegen AfD-Politik an",
-   "summary": "Die AfD-Regierung in Magdeburg macht Tempo bei ihren Vorhaben. DGB-Chefin Yasmin Fahimi will bei problematischen Anweisungen konkrete Hilfe leisten. mehr...",
-   "link": "https://taz.de/Regierung-in-Magdeburg/!6238113/",
-   "published": "2026-12-13T09:53:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Serben stehen Schlange zum Blutspenden",
-   "summary": "Am Samstag standen Serben Schlange, um Blut für die Verletzten der verheerenden Sprengstofffabrik-Explosion zu spenden. Über 1.700 Menschen wurden verletzt, mindestens elf starben.",
-   "link": "https://www.zdfheute.de/video/explosion-serben-stehen-schlange-blutspende-video-100.html",
-   "published": "2026-12-13T09:48:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI: Neues OpenAI-Modell: „Wendepunkt für die Erstellung von 3D-Inhalten“",
-   "summary": "Der ChatGPT-Entwickler OpenAI hat sein neues KI-Modell herausgebracht. Dem Unternehmen zufolge kann es besonders gut Video erzeugen – ohne dass man es speziell darauf ausgerichtet hat.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-neues-openai-modell-wendepunkt-fuer-die-erstellung-von-3d-inhalten/100277367.html",
-   "published": "2026-12-13T09:47:35+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "+++ Bundespolitik +++: Wachsender Zuspruch für Burkhard Jung als neuen SPD‑Parteichef",
-   "summary": "Tausende demonstrieren deutschlandweit gegen die AfD +++ Baerbock spricht von finanzieller Unterstützung der AfD durch Russland +++ Der Newsblog.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-wachsender-zuspruch-fuer-burkhard-jung-als-neuen-spdparteichef/100137034.html",
-   "published": "2026-12-13T09:45:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Eintracht ohne Laura Freigang: Auf die Leerstelle gerückt",
-   "summary": "16 Monate ist Kapitänin Freigang wegen versäumter Dopingtests gesperrt. Larissa Mühlhaus schließt die Lücke vielleicht schneller als gedacht. mehr...",
-   "link": "https://taz.de/Eintracht-ohne-Laura-Freigang/!6238083/",
-   "published": "2026-12-13T09:38:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Inselkauf: Der Preis der Abgeschiedenheit: Warum Käufer von Privatinseln nicht nur auf den Preis achten sollten",
-   "summary": "Eine eigene Insel ist wohl die höchste Stufe des Luxus. Weltweit gibt es einen Nischenmarkt für Menschen, die Ruhe und Privatsphäre suchen. Worauf es beim Kauf ankommt.",
-   "link": "https://www.handelsblatt.com/finanzen/immobilien/privatinseln-warum-kaeufer-nicht-nur-auf-den-preis-achten-sollten/100276660.html",
-   "published": "2026-12-13T09:35:23+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Performance über Protest: Der Klang von Pfannen und Gittern",
-   "summary": "Um friedliche Formen des Protestes und die Beschränkung des öffentlichen Raum geht es in der Performance „Bang“ von Gizem Aksu, uraufgeführt in Berlin. mehr...",
-   "link": "https://taz.de/Performance-ueber-Protest/!6238070/",
-   "published": "2026-12-13T09:19:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "+++ Bundesregierung +++: Kandidat für neue Doppelspitze: Wachsender Zuspruch für Burkhard Jung als neuen SPD‑Parteichef",
-   "summary": "Hubertus Heil will für SPD-Vorsitz kandidieren +++ Union stimmt für Rentenpaket – aber einige Gegenstimmen +++ Umstrittenes Wehrdienstgesetz passiert Kabinett +++ Der Newsblog.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/hubertus-heil-will-fuer-spd-vorsitz-kandidieren/30074918.html",
-   "published": "2026-12-13T09:10:40+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Energiepolitischer Rückblick auf 2026: Die Sonne ist jetzt auch nachts da",
-   "summary": "2026 – was war das eigentlich für ein Jahr? Eines, das nicht nur Anlass zur Sorge gibt, sondern auch zur Hoffnung, meint unser Kolumnist. mehr...",
-   "link": "https://taz.de/Energiepolitischer-Rueckblick-auf-2026/!6237540/",
-   "published": "2026-12-13T08:55:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Explosion in Serbien: Dreitägige Staatstrauer begonnen",
-   "summary": "Nach Explosionen in einer Sprengstofffabrik hat in Serbien eine dreitägige Staatstrauer begonnen. Sabotage wird von Sicherheitsbehörden nicht ausgeschlossen. mehr...",
-   "link": "https://taz.de/Explosion-in-Serbien/!6238085/",
-   "published": "2026-12-13T08:53:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Neuer Dortmund-„Tatort“: Männergehabe mit Spaß",
-   "summary": "Irgendwie hängen in diesem Krimi zwei Morde zusammen – und die wetteifernden „Tatort“-Ermittler durchaus auch. Aber ob sie davon was wissen wollen? mehr...",
-   "link": "https://taz.de/Neuer-Dortmund-Tatort/!6234316/",
-   "published": "2026-12-13T08:51:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "+++ Nachrichten im Ukraine-Krieg +++: Videoschalte mit Putin bei G20",
-   "summary": "Eigentlich wollte der US-Präsident Kremlchef Putin sogar vor Ort in Miami dabeihaben. Dieser sagte ab. Nun soll sich Putin wohl zumindest zuschalten. mehr...",
-   "link": "https://taz.de/-Nachrichten-im-Ukraine-Krieg-/!6238073/",
-   "published": "2026-12-13T08:37:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Pharma: AstraZeneca bereitet Milliarden-Übernahme von Rhythm Pharmaceuticals vor",
-   "summary": "Der britische Pharmakonzern steht einem Bericht zufolge vor der Übernahme des Herstellers von Adipositas-Medikamenten. Der Preis soll über zehn Milliarden Dollar liegen.",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/pharma-astrazeneca-bereitet-milliarden-uebernahme-von-rhythm-vor/100277361.html",
-   "published": "2026-12-13T08:22:57+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "NRW-Finanzämter rufen »Weihnachtsfrieden« aus",
-   "summary": "Ein bisschen Friede, auch vom Fiskus: Zum Jahresende lässt die Finanzverwaltung die Steuerzahler in Nordrhein-Westfalen weitgehend unbehelligt – und nicht nur dort.",
-   "link": "https://www.spiegel.de/wirtschaft/service/nrw-finanzaemter-rufen-weihnachtsfrieden-aus-a-72a537f2-28bb-460b-8c83-590a7338d6e0#ref=rss",
-   "published": "2026-12-13T08:09:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Weniger Formulare, mehr Vertrauen in den Staat?",
-   "summary": "Formulare, Logins, Postfächer: Beim Amt sind wir oft Projektmanager. Das kostet Vertrauen. Wie der Bürokratieabbau gelingt - und was die 2027 kommende App d-you damit zu tun hat.",
-   "link": "https://www.zdfheute.de/wissen/buerokratie-digitalisierung-terrax-nano-lena-sophie-mueller-kolumne-100.html",
-   "published": "2026-12-13T08:00:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "\"Ein Herz für Kinder\" sammelt Rekordsumme an Spenden",
-   "summary": "Mit über 30 Millionen Euro gesammelten Spenden erreichte die ZDF-Gala \"Ein Herz für Kinder\" 2026 einen neuen Rekord. Am Telefon saßen unter anderem Boris Becker und Verona Pooth.",
-   "link": "https://www.zdfheute.de/panorama/spendengala-kinder-hilfe-promis-rekord-100.html",
-   "published": "2026-12-13T07:43:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Cyberangriffe: Kommt jetzt die Cyberkalypse?",
-   "summary": "KI-gestützte Hackerangriffe legen Behörden und Firmen lahm, erste Bankkonten wurden geleert. Die Welle führt zu einer Strategie, die man nur von Naturkatastrophen kannte.",
-   "link": "https://www.zeit.de/2026/54/cyberangriffe-ki-bka-bsi-unternehmen",
-   "published": "2026-12-13T07:28:47+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Immobilien: Käufer können auf Preisnachlässe hoffen – Zinsen steigen",
-   "summary": "Fast 10.000 Euro weniger bei Wohnungen, rund 25.000 Euro bei Häusern: Angesichts steigender Immobilienzinsen lohnt sich für Käufer laut einer neuen Auswertung das Verhandeln. Dabei gilt jedoch eine Einschränkung.",
-   "link": "https://www.spiegel.de/wirtschaft/service/immobilien-kaeufer-koennen-auf-preisnachlaesse-hoffen-zinsen-steigen-a-4d907800-f8ac-4606-b70a-3081e7e4a324#ref=rss",
-   "published": "2026-12-13T07:13:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Sachsen-Anhalt: In Sachsen-Anhalts Ministerien beginnt eine neue Zeit: Die Folgen der AfD-Übernahme im Regierungsapparat",
-   "summary": "Seit der Regierungsübernahme der AfD herrscht in den Ministerien Sachsen-Anhalts große Unsicherheit. Insider berichten, wie manche Kollegen auf die großen Umbaupläne der Partei reagieren.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/sachsen-anhalt-die-afd-uebernimmt-und-die-ministerien-muessen-sich-neu-sortieren/100276525.html",
-   "published": "2026-12-13T06:53:35+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: KI-Agent oder Vermögensverwaltung: Wo Ihr Geld besser aufgehoben ist",
-   "summary": "Das Handelsblatt hat einen Agenten programmiert, der investiert. Seit einem Monat konkurriert er mit einer Vermögensverwaltung. Wer legt das Geld besser an?",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-ki-agent-gegen-vermoegensverwaltung-wer-macht-sie-reicher/100272647.html",
-   "published": "2026-12-13T06:30:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Klimaneutralität: Energiewende: Wirtschaftsministerium sagt fünf Milliarden Euro für Projekte der Industrie zu",
-   "summary": "13 Vorhaben zur klimafreundlichen Transformation profitieren, mehr als ein Drittel befindet sich in Ostdeutschland. Mit fünf Projekten ist die Chemieindustrie am stärksten vertreten.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/klimaneutralitaet-wirtschaftsministerium-sagt-fuenf-milliarden-euro-fuer-industrie-zu/100277310.html",
-   "published": "2026-12-13T06:24:05+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Crime: Aufstieg und Fall des deutschen Orangenbarons – Die Pleite der Agri Terra",
-   "summary": "Vom Auswanderer zum Großinvestor: Carsten Pfau lockte Anleger mit 25 Prozent Orangen-Rendite. Seine Firma Agri Terra AG ist in Deutschland insolvent. Was steckt dahinter?",
-   "link": "https://www.handelsblatt.com/audio/crime/crime-aufstieg-und-fall-des-deutschen-orangenbarons/100277337.html",
-   "published": "2026-12-13T06:20:57+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "\"Sehr unangenehme Zeiten\", die auf CDU zukommen",
-   "summary": "Politikwissenschaftler Oliver Lembcke sieht nach der Ministerpräsidentenwahl in Sachsen-Anhalt eine Zäsur der demokratischen Kultur. Vor allem die CDU gerate in die Defensive.",
-   "link": "https://www.zdfheute.de/politik/deutschland/koalition-sachsen-anhalt-merz-schwesig-100.html",
-   "published": "2026-12-13T06:09:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Immobilienflaute im Erzgebirge: Woran das liegt",
-   "summary": "Ein Mehrfamilienhaus für 169.000 Euro: Das klingt nach einem Schnäppchen. Trotzdem findet sich im Erzgebirge offenbar kein Käufer. Was schreckt Interessenten ab?",
-   "link": "https://www.zdfheute.de/video/sachsen-erzgebirge-immobilien-video-100.html",
-   "published": "2026-12-13T06:02:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Regierungsbildung: Berliner SPD vor Zerreißprobe: Was wird aus Rot-Grün-Rot?",
-   "summary": "Nach dem historisch schlechten Wahlergebnis ringt die Berliner SPD um ihren Kurs: Soll sie mit Linken und Grünen regieren? Bald entscheiden die Mitglieder – doch die Partei ist tief gespalten.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-berliner-spd-vor-zerreissprobe-was-wird-aus-rot-gruen-rot/100277354.html",
-   "published": "2026-12-13T06:00:06+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Beyond the obvious: Antifaschistische Wirtschaftspolitik – aber richtig!",
-   "summary": "Eine Wirtschaftsprofessorin fordert in einem neuen Buch staatliche Eingriffe, um dem Aufstieg von Extremisten entgegenzuwirken – doch helfen ihre Instrumente gegen die AfD?",
-   "link": "https://www.handelsblatt.com/audio/bto/beyond-the-obvious-antifaschistische-wirtschaftspolitik-aber-richtig/100277353.html",
-   "published": "2026-12-13T05:30:46+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "5 Location-Tipps weltweit: Special Dining: Wo der Restaurantbesuch unterirdisch ist",
-   "summary": "Essen gehen in Höhlen, Minen und Bunkern: Die Erlebnisgastronomie steigt in den Untergrund ab. In schummrigem Licht bei frischen Temperaturen warten spektakuläre Dinner-Momente. Fünf Beispiele.",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/5-location-tipps-weltweit-special-dining-wo-der-restaurantbesuch-unterirdisch-ist/100277351.html",
-   "published": "2026-12-13T05:17:05+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Was sich mit dem Fahrplanwechsel für Bahnreisende ändert",
-   "summary": "Weniger umsteigen und mehr Verbindungen ins Ausland: Mit dem heutigen Fahrplanwechsel verspricht die Bahn einige Verbesserungen. Doch es stehen auch zahlreiche Bauarbeiten an - mit Sperrungen und Umleitungen.",
-   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/bahn-db-fahrplanwechsel-reisen-100.html",
-   "published": "2026-12-13T05:06:43+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Warum Weihnachtssterne nicht in den Müll gehören",
-   "summary": "Im Advent schmückt der Weihnachtsstern viele Wohnzimmer und wird danach oft in den Müll geworfen. Doch mit der richtigen Pflege erblüht die mehrjährige Pflanze wieder neu.",
-   "link": "https://www.zdfheute.de/ratgeber/weihnachtsstern-giessen-und-pflegen-100.html",
-   "published": "2026-12-13T05:03:00+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldquellen von Extremisten: Wie Islamisten mit Bartöl und Zahnputzhölzern Geld verdienen",
-   "summary": "Premiumkurse, Pilgerreisen und sogar Zahnputzhölzer bringen Islamisten Geld ein. Baden-Württembergs Verfassungsschutz hat untersucht, wie die Szene daran verdient - und wie sie neue Anhänger gewinnt.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/geldquellen-von-extremisten-wie-islamisten-mit-bartoel-und-zahnputzhoelzern-geld-verdienen/100277346.html",
-   "published": "2026-12-13T04:30:08+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Nur wenige dürfen kommen: Vier Afghanen mit Aufnahmezusage können auf Einreise hoffen",
-   "summary": "Nach Einzelfallprüfungen hält die Bundesregierung in den meisten Fällen an der Absage fest. Nur für wenige Afghanen laufen Verfahren, um ihnen eine etwaige Einreise nach Deutschland zu ermöglichen.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/nur-wenige-duerfen-kommen-vier-afghanen-mit-aufnahmezusage-koennen-auf-einreise-hoffen/100277341.html",
-   "published": "2026-12-13T04:00:24+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Haus- und Wohnungsmarkt: Interhyp: Preisnachlässe bei Haus und Wohnung",
-   "summary": "Der Zinsanstieg über vier Prozent macht die Eigenheimfinanzierung noch einmal teurer. Viele Käufer können oder wollen das nicht mittragen. Eine Seite des Markts muss nachgeben: die Verkäufer.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/haus-und-wohnungsmarkt-interhyp-preisnachlaesse-bei-haus-und-wohnung/100277339.html",
-   "published": "2026-12-13T04:00:06+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Trump: Putin wird virtuell an G20-Gipfel teilnehmen",
-   "summary": "Dass Putin nicht persönlich zum G20-Treffen in die USA reisen wird, war schon länger klar. Nun kündigt Trump an, der Kremlchef werde \"per Zoom\" zugeschaltet.",
-   "link": "https://www.zdfheute.de/politik/ausland/g20-gipfel-miami-putin-videokonferenz-100.html",
-   "published": "2026-12-13T03:23:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Israel - Tausende Gegner und Unterstützer der neuen Regierung demonstrieren in Tel Aviv, Festnahmen nach Ausschreitungen",
-   "summary": "In Tel Aviv haben Tausende Menschen für und gegen Israels neuen Ministerpräsidenten Eisenkot demonstriert. Unterstützer feierten das Ende der rechtsgerichteten Regierung von Vorgänger Netanjahu. Zugleich protestierten Anhänger des früheren…",
-   "link": "https://www.deutschlandfunk.de/tausende-gegner-und-unterstuetzer-der-neuen-regierung-demonstrieren-in-tel-aviv-festnahmen-nach-auss-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Genf - Biowaffenkonvention: Vertragsstaaten machen Weg für Kontrollmechanismus frei",
-   "summary": "Das internationale Übereinkommen über ein Verbot biologischer Waffen soll durch einen verbindlichen Kontrollmechanismus ergänzt werden.",
-   "link": "https://www.deutschlandfunk.de/biowaffenkonvention-vertragsstaaten-machen-weg-fuer-kontrollmechanismus-frei-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Diplomatie - Wadephul fordert von China \"klare Botschaft an Putin\"",
-   "summary": "Bundesaußenminister Wadephul hat China mit Blick auf den Ukraine-Krieg aufgerufen, den Druck auf den russischen Staatschef Putin zu erhöhen.",
-   "link": "https://www.deutschlandfunk.de/wadephul-fordert-von-china-klare-botschaft-an-putin-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Neue Führung - Leipzigs OB Jung als neuer SPD-Ko-Vorsitzender vorgeschlagen",
-   "summary": "In der Debatte um die künftige SPD-Bundesspitze werben mehrere Kommunalpolitiker für Leipzigs Oberbürgermeister Jung als Ko-Vorsitzenden. Die Gelsenkirchener OB Henze sagte dem Nachrichtenportal \"Politico\", die SPD brauche einen Aufbruch…",
-   "link": "https://www.deutschlandfunk.de/leipzigs-ob-jung-als-neuer-spd-ko-vorsitzender-vorgeschlagen-100.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Politische Debatte - MP Rhein (CDU) warnt vor \"jahrelangem Blindflug\" bei AfD-Verbotsverfahren wegen V-Leute-Abzug",
-   "summary": "Hessens Ministerpräsident Rhein befürchtet im Falle eines AfD-Verbotsverfahrens einen - Zitat - \"jahrelangen \"Blindflug\" der Sicherheitsbehörden.",
-   "link": "https://www.deutschlandfunk.de/mp-rhein-cdu-warnt-vor-jahrelangem-blindflug-bei-afd-verbotsverfahren-wegen-v-leute-abzug-100.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Serbien - Staatstrauer nach Explosions-Katastrophe",
-   "summary": "In Serbien gilt ab heute eine dreitägige Staatstrauer.",
-   "link": "https://www.deutschlandfunk.de/staatstrauer-nach-explosions-katastrophe-100.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "USA - \"Shutdown\" abgewendet: Trump unterschreibt Übergangshaushalt",
-   "summary": "In den USA ist eine Haushaltssperre vorerst abgewendet.",
-   "link": "https://www.deutschlandfunk.de/shutdown-abgewendet-trump-unterschreibt-uebergangshaushalt-106.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Konkurrenz für Le Pen? - Präsidentschaftswahl in Frankreich: Ultraliberaler Kandidat David Lisnard holt in Umfragen auf",
-   "summary": "Der Bürgermeister von Cannes, David Lisnard, galt bei der Präsidentschaftswahl in Frankreich als Außenseiter. Doch in Umfragen hat der wirtschaftslibertäre Kandidat inzwischen alle Bewerber aus dem bürgerlich-rechten Lager überflügelt.…",
-   "link": "https://www.deutschlandfunk.de/praesidentschaftswahl-in-frankreich-ultraliberaler-kandidat-david-lisnard-holt-in-umfragen-auf-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Diplomatie - Israels Botschafter Prosor wechselt von Berlin nach Washington",
-   "summary": "Israels Botschafter in Deutschland, Prosor, wechselt seinen Posten.",
-   "link": "https://www.deutschlandfunk.de/israels-botschafter-prosor-wechselt-von-berlin-nach-washington-104.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Vor G20-Gipfel - US-Vizepräsident Vance ruft \"Ende des Globalismus\" aus",
-   "summary": "Kurz vor Beginn des G20-Gipfels hat US-Vizepräsident Vance erneut die Position seiner Regierung für eine Rückholung industrieller Produktion in die Vereinigten Staaten bekräftigt.",
-   "link": "https://www.deutschlandfunk.de/us-vizepraesident-vance-ruft-ende-des-globalismus-aus-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "In mehr als 40 Städten - Bundesweit Proteste gegen AfD-Regierung in Sachsen-Anhalt",
-   "summary": "Nach der Wahl des ersten Ministerpräsidenten der AfD in Sachsen-Anhalt haben bundesweit zehntausende Menschen gegen die Partei demonstriert. Ein breites Bündnis aus Politik, Initiativen und Religionsgemeinschaften hatte zu den Protesten in…",
-   "link": "https://www.deutschlandfunk.de/bundesweit-proteste-gegen-afd-regierung-in-sachsen-anhalt-106.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "\"Haltelinie\" - Linke-Vorstand beschließt Positionspapier zu Umgang mit AfD",
-   "summary": "Die Führung der Partei Die Linke fordert ein Umdenken im Umgang mit der AfD.",
-   "link": "https://www.deutschlandfunk.de/linke-vorstand-beschliesst-positionspapier-zu-umgang-mit-afd-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Schienenverkehr - Fahrplanwechsel bei DB und Flixtrain",
-   "summary": "Bei der Deutschen Bahn gelten von heute an neue Fahrpläne.",
-   "link": "https://www.deutschlandfunk.de/fahrplanwechsel-bei-db-und-flixtrain-100.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Haushaltsstreit - Belgischer König nimmt Rücktrittsgesuch von Ministerpräsident De Wever an",
-   "summary": "In Belgien hat König Philippe ein Rücktrittsgesuch von Ministerpräsident De Wever angenommen. Das teilte der Palast in Brüssel mit. Zuvor war es De Wever nicht gelungen, sich in den Haushaltsverhandlungen mit den fünf Regierungsparteien…",
-   "link": "https://www.deutschlandfunk.de/belgischer-koenig-nimmt-ruecktrittsgesuch-von-ministerpraesident-de-wever-an-112.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Klimaschutz - EU-Mitgliedsländer können sich nicht auf Reform des Emissionshandels einigen",
-   "summary": "Die EU-Kommission will die CO2-Vorgaben für die Industrie lockern, um Arbeitsplätze sichern. Die Mitgliedstaaten der Europäischen Union konnten sich aber vorerst nicht auf eine Reform des europäischen Emissionshandels einigen.",
-   "link": "https://www.deutschlandfunk.de/eu-mitgliedslaender-koennen-sich-nicht-auf-reform-des-emissionshandels-einigen-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Jemen - Mindestens 51 Tote bei Angriff auf Gefängnis - Huthi-Miliz macht Saudi-Arabien verantwortlich",
-   "summary": "Nach einem Luftangriff auf ein Gefängnis im Jemen ist die Zahl der Todesopfer nach Angaben der Huthi-Miliz auf mindestens 51 gestiegen.",
-   "link": "https://www.deutschlandfunk.de/mindestens-51-tote-bei-angriff-auf-gefaengnis-huthi-miliz-macht-saudi-arabien-verantwortlich-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Ukraine-Krieg - EU-Ratspräsident Costa begrüßt mögliche Feuerpausen über die Feiertage",
-   "summary": "EU-Ratspräsident Costa hat die geplanten Feuerpausen im Ukraine-Krieg über die Feiertage begrüßt.",
-   "link": "https://www.deutschlandfunk.de/eu-ratspraesident-costa-begruesst-moegliche-feuerpausen-ueber-die-feiertage-106.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Rückkehr aus dem Exil - Separatistenführer Puigdemont von Tausenden Anhängern in Katalonien empfangen",
-   "summary": "Rund neun Jahre nach seiner Flucht ist der katalanische Separatistenführer Puigdemont nach Spanien zurückgekehrt.",
-   "link": "https://www.deutschlandfunk.de/separatistenfuehrer-puigdemont-von-tausenden-anhaengern-in-katalonien-empfangen-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nach Angriff in den USA - Dachverband der Muslime in Deutschland fordert mehr Schutz",
-   "summary": "Nach dem tödlichen Angriff auf eine muslimische Gemeinde in den USA fordert der Koordinationsrat der Muslime mehr Schutz in der Bundesrepublik.",
-   "link": "https://www.deutschlandfunk.de/dachverband-der-muslime-in-deutschland-fordert-mehr-schutz-104.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Sachsen-Anhalt - \"AfD könnte mitteldeutsche Medienlandschaft in juristisches Chaos stürzen\": Kritiker befürchten gravierende Folgen der Regierungspläne",
-   "summary": "Politik, Sender, Kirchen und Gewerkschaften befürchten gravierende Auswirkungen durch die Medienpläne der neuen AfD-Regierung in Sachsen-Anhalt. Ministerpräsident Siegmund machte bereits deutlich, dass er den Ausstieg aus den…",
-   "link": "https://www.deutschlandfunk.de/afd-koennte-mitteldeutsche-medienlandschaft-in-juristisches-chaos-stuerzen-kritiker-befuerchten-grav-102.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Fußball-Bundesliga - Dortmund festigt Tabellenführung - Köln besiegt Leipzig deutlich",
-   "summary": "Borussia Dortmund bleibt auch nach dem 13. Spieltag Tabellenführer. Die Mannschaft besiegte Augsburg mit 4:2.",
-   "link": "https://www.deutschlandfunk.de/dortmund-festigt-tabellenfuehrung-koeln-besiegt-leipzig-deutlich-106.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Eiskunstlaufen - Minerva Hase und Nikita Volodin gewinnen das Grand-Prix-Finale im Paarlauf",
-   "summary": "Die deutschen Eiskunstläufer Minerva Hase und Nikita Volodin haben das Grand-Prix-Finale im chinesischen Chongqing gewonnen.",
-   "link": "https://www.deutschlandfunk.de/minerva-hase-und-nikita-volodin-gewinnen-das-grand-prix-finale-im-paarlauf-112.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Sporthochschule Köln - Männer- und Frauenfußball laut Studie kaum zu unterscheiden",
-   "summary": "Kritiker meinen: Frauenfußball sei langweiliger, weil er angeblich langsamer und weniger taktisch ausgefeilt sei. Die Frage ist allerdings, ob das Publikum überhaupt unterscheiden kann, ob es gerade Frauen- oder Männerfußball sieht, wenn…",
-   "link": "https://www.deutschlandfunk.de/maenner-und-frauenfussball-laut-studie-kaum-zu-unterscheiden-108.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wetter - Verbreitet trüb mit Regen und Schnee, 0 bis 10 Grad",
-   "summary": "Das Wetter: Verbreitet trüb. Im Nordosten Schneefall, im Osten und Süden Regen. Im Verlauf von Westen her nachlassende Niederschläge, aber kaum Auflockerungen. Höchstwerte von Nordost nach Südwest 0 bis 10 Grad. Morgen viele Wolken und…",
-   "link": "https://www.deutschlandfunk.de/verbreitet-trueb-mit-regen-und-schnee-0-bis-10-grad-100.html",
-   "published": "2026-12-13T03:18:10+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Netanjahu mit Kampfansage: Nach Machtwechsel in Israel: Zusammenstöße bei Protesten",
-   "summary": "In Tel Aviv gehen Menschen für und gegen die neue Regierung auf die Straße. Die Polizei mahnt vergeblich zur Gewaltfreiheit. Der abgewählte Netanjahu macht eine Kampfansage.",
-   "link": "https://www.handelsblatt.com/politik/international/netanjahu-mit-kampfansage-nach-machtwechsel-in-israel-zusammenstoesse-bei-protesten/100277335.html",
-   "published": "2026-12-13T03:15:04+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Israel: Ausschreitungen bei Protesten gegen neue Regierung",
-   "summary": "Der Regierungswechsel in Israel polarisiert. Anhänger von Ex-Ministerpräsident Netanjahu blockierten eine zentrale Straße. Die Polizei setzte Wasserwerfer ein.",
-   "link": "https://www.zdfheute.de/politik/ausland/israel-tel-aviv-wahlen-eisenkot-netanjahu-proteste-100.html",
-   "published": "2026-12-13T02:37:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Wie ein Frankfurter Neuseelands Rugby-Herz erobert",
-   "summary": "Als kleiner Junge übt Anton Segner den Haka vor dem Fernseher. Heute gehört der Frankfurter zu den All Blacks. Im aktuellen sportstudio erzählt er von seinem Weg nach Neuseeland.",
-   "link": "https://www.zdfheute.de/sport/rugby-anton-segner-all-blacks-sportstudio-100.html",
-   "published": "2026-12-13T02:15:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Clemens zittert sich in Runde zwei der Darts-WM",
-   "summary": "Gabriel Clemens steht bei der Darts-WM in London in Runde zwei. Dort wartet eine Gegnerin, der zum Auftakt etwas Außergewöhnliches gelang.",
-   "link": "https://www.zdfheute.de/sport/darts-wm-gabriel-clemens-mal-cuming-100.html",
-   "published": "2026-12-12T23:37:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Vor G20-Gipfel: Kanada und Indien schließen Freihandelsabkommen",
-   "summary": "Noch vor zwei Jahren hatten Kanada und Indien gegenseitig mehrere Diplomaten ausgewiesen. Nach dem Amtsantritt von US-Präsident Donald Trump müssen sich beide Nationen neu orientieren.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/vor-g20-gipfel-kanada-und-indien-schliessen-freihandelsabkommen/100277325.html",
-   "published": "2026-12-12T23:12:02+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Ein Pianist schenkt Kiew Hoffnung",
-   "summary": "Angriffe, Stromausfälle, Kälte: Trotzdem spielt der deutsch-usbekische Pianist Nuron Mukumi in Kiew Beethoven. Er will den Menschen etwas Freude und Stärke schenken.",
-   "link": "https://www.zdfheute.de/video/heute-journal/thurau-pianist-kiew-100.html",
-   "published": "2026-12-12T22:15:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Machtwechsel in Israel: Demonstrationen für und gegen neue Regierung in Israel",
-   "summary": "Zwei Tage nach dem Regierungswechsel in Israel gehen in Tel Aviv sowohl Gegner als auch Unterstützer des neuen Ministerpräsidenten Gadi Eisenkot auf die Straße. Die Polizei mahnt zur Gewaltfreiheit.",
-   "link": "https://www.handelsblatt.com/politik/international/machtwechsel-in-israel-demonstrationen-fuer-und-gegen-neue-regierung-in-israel/100277316.html",
-   "published": "2026-12-12T21:31:52+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Onyeka gelingt Traumtor bei Elversberg-Sieg in Paderborn",
-   "summary": "37,38 Meter: Aus dieser Entfernung schießt Francis Onyeka von der SV Elversberg ein Bundesliga-Tor. Auch das zeigt: Beim klaren Sieg in Paderborn gelingt der SVE fast alles.",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-francis-onyeka-sv-elversberg-traumtor-sc-paderborn-100.html",
-   "published": "2026-12-12T21:30:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Explosion in Serbien: Tote und Verletzte",
-   "summary": "Eine Explosion in einer Rüstungs- und Sprengstofffabrik hat Barič erschüttert. Laut Behörden starben mindestens elf Menschen, über 1.600 wurden verletzt. Die Ursache ist unklar.",
-   "link": "https://www.zdfheute.de/video/politik-explosion-serbien-video-100.html",
-   "published": "2026-12-12T20:25:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Was Smart Stores in der Stadt und auf dem Land bieten",
-   "summary": "Einkaufen jederzeit und ohne Verkaufspersonal vor Ort: Automatisierte Märkte gewinnen an Bedeutung. Welche Rolle sie bei der Versorgung in der Stadt und auf dem Land spielen.",
-   "link": "https://www.zdfheute.de/wirtschaft/einkaufen-supermarkt-alternative-smart-store-automatenladen-nahversorgung-100.html",
-   "published": "2026-12-12T19:48:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Gladbach verpasst Heimsieg gegen Frankfurt",
-   "summary": "Gladbach kommt im Abendspiel gegen Frankfurt zumindest zu einem Teilerfolg. Beim 2:2 liegt die Borussia zweimal vorne. Zum zweiten Saisonsieg reicht die doppelte Führung nicht.",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-borussia-moenchengladbach-eintracht-frankfurt-tore-ergebnis-100.html",
-   "published": "2026-12-12T19:39:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Sorgen auf beiden Seiten: Deutsch-polnische Buslinie vor Aus",
-   "summary": "Seit 2012 sind Frankfurt (Oder) und das polnische Słubice durch eine regelmäßige Buslinie verbunden. Jetzt ist die Finanzierung nicht mehr gesichert. Ein Blick auf beide Seiten.",
-   "link": "https://www.zdfheute.de/politik/deutschland/deutschland-polen-verkehr-bus-frankfurt-oder-100.html",
-   "published": "2026-12-12T19:32:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Kein Shutdown in den USA: Shutdown abgewendet: Trump unterschreibt Übergangshaushalt",
-   "summary": "Kurz vor knapp stimmt das US-Parlament einem Übergangshaushalt zu. Mit Trumps Unterschrift ist die Finanzierung nun gesichert – erst einmal.",
-   "link": "https://www.handelsblatt.com/politik/international/kein-shutdown-in-den-usa-shutdown-abgewendet-trump-unterschreibt-uebergangshaushalt/100277227.html",
-   "published": "2026-12-12T19:19:45+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Haftalltag in Deutschland: Arbeit ist im Knast ein Privileg",
-   "summary": "\"Lebenslang\" heißt nicht automatisch Haft bis zum Tod. Doch mindestens 15 Jahre bleiben Verurteilte im Gefängnis. Wie Gefangene in der JVA Tegel den Alltag hinter Gittern erleben.",
-   "link": "https://www.zdfheute.de/panorama/gefaengnis-deutschland-haftalltag-lebenslang-100.html",
-   "published": "2026-12-12T19:17:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Regierungskrise: Haushalt gescheitert - Belgiens Regierung tritt zurück",
-   "summary": "Schon die Regierungsbildung war kompliziert, nun konnten sich die fünf Parteien seit Monaten nicht auf den kommenden belgischen Haushalt einigen. Regierungschef und König ziehen Konsequenzen.",
-   "link": "https://www.handelsblatt.com/politik/international/regierungskrise-haushalt-gescheitert-belgiens-regierung-tritt-zurueck/100277300.html",
-   "published": "2026-12-12T19:07:55+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Vertriebene, Tote und Luftangriffe auf dem Lehrplan",
-   "summary": "2025 überrennt die RSF-Miliz die Stadt al-Faschir und tötet tausende Zivilisten. Während im Sudan Millionen auf der Flucht sind, befeuern ausländische Akteure den Konflikt.",
-   "link": "https://www.zdfheute.de/politik/ausland/sudan-krieg-rsf-al-faschir-100.html",
-   "published": "2026-12-12T19:00:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Sabotage in Serbien? Was bekannt ist - und was nicht",
-   "summary": "Die Ursache für die Explosionen in der Sprengstofffabrik in Serbien ist weiterhin unklar. Dennoch gibt es erste Spekulationen zu Sabotage. Was steckt dahinter?",
-   "link": "https://www.zdfheute.de/politik/ausland/explosion-serbien-sabotage-100.html",
-   "published": "2026-12-12T18:54:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Nach der Wahl von Ulrich Siegmund: Alles im Playbook eingespeist",
-   "summary": "Was zu hören war, was schiefgelaufen ist und was folgen wird: Drei Anmerkungen zum Schauerspiel des 8. Dezember aus dem Magdeburger Landtag. mehr...",
-   "link": "https://taz.de/Nach-der-Wahl-von-Ulrich-Siegmund/!6234409/",
-   "published": "2026-12-12T18:47:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Nach Siegmund-Wahl in Sachsen-Anhalt: Singen und stören, bis die Saalordner kommen",
-   "summary": "Nach den Szenen im Magdeburger Landtag bei der Ministerpräsidentenwahl stellt sich die Frage: Wer protestiert demnächst in Berlin, und wie? mehr...",
-   "link": "https://taz.de/Nach-Siegmund-Wahl-in-Sachsen-Anhalt/!6234371/",
-   "published": "2026-12-12T18:46:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Völkerrechtlerin über Verschleppungen: „Es gilt, die Würde dieser Kinder wiederherzustellen“",
-   "summary": "Kateryna Rashevska beschäftigt sich seit Jahren mit Fällen entführter ukrainischer Kinder. Um sie wieder einzugliedern, müsse man individuell auf ihre Bedürfnisse eingehen. mehr...",
-   "link": "https://taz.de/Voelkerrechtlerin-ueber-Verschleppungen/!6234432/",
-   "published": "2026-12-12T18:45:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Pressefreiheit in Syrien: Radio an der einstigen Front",
-   "summary": "Vor zwei Jahren endete die Assad-Diktatur in Syrien. Das war auch für die Pressefreiheit eine große Chance. Wie geht es unabhängigen Sendern heute? mehr...",
-   "link": "https://taz.de/Pressefreiheit-in-Syrien/!6234443/",
-   "published": "2026-12-12T18:42:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Trend zum Multi-Klub-Imperium: Frauen kaufen Frauenfußball",
-   "summary": "Immer mehr Investorinnen stecken ihr Geld in reine Frauenklubs in Europa. Der Anstieg ist rasant. Dem Wettbewerb tut das nicht immer gut. mehr...",
-   "link": "https://taz.de/Trend-zum-Multi-Klub-Imperium/!6234397/",
-   "published": "2026-12-12T18:40:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Trauerspiel Hamburg Hauptbahnhof: Eingequetscht am Fernbahnsteig",
-   "summary": "In Hamburgs Hauptbahnhof ist zu wenig Platz, die Fahrgäste stehen sich auf den Füßen. Eine echte Lösung ist nicht in Sicht. mehr...",
-   "link": "https://taz.de/Trauerspiel-Hamburg-Hauptbahnhof/!6234334/",
-   "published": "2026-12-12T18:39:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Wüsten-Musikfestival Zamane: Utopien in Sand und Sound",
-   "summary": "Im marokkanischen M’Hamid versammelt das Festival Zamane MusikerInnen, die Traditionelles mit Blues, Jazz und Rock verbinden. In der Oasenstadt ist die Klima­krise bereits angekommen. mehr...",
-   "link": "https://taz.de/Wuesten-Musikfestival-Zamane/!6234330/",
-   "published": "2026-12-12T18:39:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Haus hebt ab – wie im Pixar Film \"Oben\"",
-   "summary": "Mithilfe von rund 600 Ballons hebt ein Haus in den Himmel über Kalifornien ab. Ziel war es, den Weltrekord von über 13 Stunden zu brechen.",
-   "link": "https://www.zdfheute.de/video/panorama-ballon-haus-video-100.html",
-   "published": "2026-12-12T18:24:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Suche nach Doppelspitze: Die SPD im Winterblues",
-   "summary": "Mit wem soll Manuela Schwesig künftig die SPD führen? Die Partei wollte eine schnelle Lösung, doch die Suche zieht sich. An diesem Wochenende war noch kein Lichtblick zu erkennen.",
-   "link": "https://www.zdfheute.de/politik/deutschland/spd-parteivorsitz-schwesig-suche-100.html",
-   "published": "2026-12-12T18:15:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Streit über Haushalt: Belgiens Premier tritt zurück",
-   "summary": "Nach gescheiterten Verhandlungen über einen Sparhaushalt hat Belgiens Premier seinen Rücktritt eingereicht - und König Philippe nahm ihn an. Ob es zu Neuwahlen kommt, ist unklar.",
-   "link": "https://www.zdfheute.de/politik/ausland/belgien-ministerpraesident-de-wever-ruecktritt-100.html",
-   "published": "2026-12-12T18:14:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Machtwechsel in Israel: Von Berlin nach Washington: Ron Prosor wird US-Botschafter",
-   "summary": "Nach rund vier Jahren in Berlin übernimmt Israels Botschafter Ron Prosor den wichtigsten diplomatischen Posten seines Landes. Der 68-jährige Karrierediplomat wechselt nach Washington.",
-   "link": "https://www.handelsblatt.com/politik/international/machtwechsel-in-israel-von-berlin-nach-washington-ron-prosor-wird-us-botschafter/100277311.html",
-   "published": "2026-12-12T17:48:07+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Lars Klingbeil: Es wurde höchste Zeit",
-   "summary": "Der bisherige Parteivorsitzende macht den Weg frei, damit sich die SPD neu aufstellen kann. Nun muss auch die Union die richtigen Schlüsse daraus ziehen. mehr...",
-   "link": "https://taz.de/Lars-Klingbeil/!6238067/",
-   "published": "2026-12-12T17:42:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Immobilien zum Spottpreis - und trotzdem keine Käufer",
-   "summary": "Während Immobilien auf dem Land trotz niedriger Preise keine Käufer finden, scheitern Kaufwillige in Großstädten an horrenden Preisen. Was ein Blick nach Sachsen zeigt.",
-   "link": "https://www.zdfheute.de/politik/deutschland/immobilien-sachsen-wohnung-haus-immobilienmarkt-ostdeutschland-100.html",
-   "published": "2026-12-12T17:31:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Wenn Gewalt zum Dienstleistungsgeschäft wird",
-   "summary": "Sprengsätze, Schüsse, Auftragsmorde: Kriminelle Netzwerke werben junge Täter online an. Ermittler sprechen von \"Violence as a Service\", einer neuen Form organisierter Kriminalität.",
-   "link": "https://www.zdfheute.de/panorama/kriminalitaet/gewalt-organisierte-kriminalitaet-violence-as-a-service-100.html",
-   "published": "2026-12-12T17:21:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Entbürokratisierung: Warum sich Trump und die Demokraten bei diesem Gesetz einig sind",
-   "summary": "Jahrzehnte gab es Streit, nun soll ein neues US-Gesetz Genehmigungen erleichtern. Die Gasindustrie versucht schon, es zu nutzen – solange Trump noch da ist.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/entbuerokratisierung-usa-washington-umweltverschmutzung-erneuerbare-energien",
-   "published": "2026-12-12T17:18:59+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "BVB knackt Augsburg mit Standard-Festival",
-   "summary": "Vier Tore nach Ecken und Freistößen: Borussia Dortmund hat Augsburg beim 4:2-Sieg mit Standards früh überrumpelt. Danach schaltete der BVB zurück und ließ noch zwei Gegentore zu.",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-13-spieltag-borussia-dortmund-augsburg-100.html",
-   "published": "2026-12-12T16:59:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "G20-Gipfel in Miami: Wie lange hält der Handelsfrieden zwischen den USA und China noch?",
-   "summary": "Beim G20-Gipfel dürften die Präsidenten Trump und Xi einträchtige Bilder liefern. Doch die Zeichen mehren sich, dass 2027 für beide ungemütlich werden könnte.",
-   "link": "https://www.wiwo.de/politik/ausland/g20-gipfel-miami-2026-warum-der-handelsfrieden-von-trump-und-xi-truegt/100276699.html",
-   "published": "2026-12-12T16:50:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Magdeburger Weg: Remigration jetzt!",
-   "summary": "Die deutsche Gesellschaft ist aktuell schwer in Bewegung. Nicht nur in Sachsen-Anhalt wird gewandert, was das Zeug hält – auch Linke machen mit. mehr...",
-   "link": "https://taz.de/Magdeburger-Weg/!6234378/",
-   "published": "2026-12-12T16:37:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Adventskreuzfahrt",
-   "summary": "Lichter, gebrannte Mandeln und Glühwein: Weihnachtsmärkte sind für viele Menschen ein Highlight im Advent. Ihr Zauber zieht jedes Jahr Millionen Gäste nicht nur aus Deutschland an.",
-   "link": "https://www.zdf.de/video/reportagen/zdf-reportage-104/adventskreuzfahrt-100",
-   "published": "2026-12-12T16:35:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Performance Secret Sun: Gottesdienst ohne Gott",
-   "summary": "Das Performance-Kollektiv Sounding Situations versucht, ein Gemeinschaftserlebnis zu generieren. Dazu lädt es in die Hamburger Kirche St. Gertrud. mehr...",
-   "link": "https://taz.de/Performance-Secret-Sun/!6234440/",
-   "published": "2026-12-12T16:33:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Survival-Thriller „Above the Below“: Ohnmacht, ganz tief unten",
-   "summary": "Idris Elba schickt sich als Hauptdarsteller und Ko-Regisseur aus dem All in die Tiefsee. In „Above the Below“ geht es vor allem ums Überleben. mehr...",
-   "link": "https://taz.de/Survival-Thriller-Above-the-Below/!6237765/",
-   "published": "2026-12-12T16:33:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Film über Regime in Tschechoslowakei: Eingriff von unerwarteter Seite",
-   "summary": "In Hanáks raffiniert montiertem Film „Papierköpfe“ über das tschechoslowakische Gewaltregime prallt die Sehnsucht nach einem Leben in Würde auf Menschenfeindlichkeit. mehr...",
-   "link": "https://taz.de/Film-ueber-Regime-in-Tschechoslowakei/!6234329/",
-   "published": "2026-12-12T16:32:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Nach Wahl in Sachsen-Anhalt: Zehntausende protestieren gegen AfD-Regierung",
-   "summary": "Erstmals wird ein Bundesland von der AfD regiert: Wenige Tage nach der Ministerpräsidentenwahl in Sachsen-Anhalt gehen bundesweit Menschen auf die Straße. Luisa Neubauer attackiert auch den Kanzler.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/nach-wahl-in-sachsen-anhalt-zehntausende-protestieren-gegen-afd-regierung/100277304.html",
-   "published": "2026-12-12T16:24:56+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Gasspeicher nur halb voll - wann das zum Problem wird",
-   "summary": "Die Gasspeicher sind zum Winterbeginn so wenig gefüllt wie seit mindestens 15 Jahren nicht mehr. Warum die Versorgung derzeit trotzdem als stabil gilt. Die Lage in Grafiken.",
-   "link": "https://www.zdfheute.de/wirtschaft/gasversorgung-energiesicherheit-deutschland-pipelines-russland-100.html",
-   "published": "2026-12-12T16:17:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "CDU-Mann Mike Mohring: Ein Parteiausschluss könnte Jahre dauern",
-   "summary": "Der Thüringer CDU-Politiker Mike Mohring ist jetzt Staatssekretär in der AfD-Landesregierung von Sachsen-Anhalt. Seine Partei will er dennoch nicht verlassen. mehr...",
-   "link": "https://taz.de/CDU-Mann-Mike-Mohring/!6238068/",
-   "published": "2026-12-12T15:49:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Aldi in der Schweiz: Hauptsache billig funktioniert eben nicht überall",
-   "summary": "Aldi wollte die Schweiz erobern. Doch nun schließt der deutsche Discounter erstmals Filialen. Das liegt vor allem an einer Fehlentscheidung.",
-   "link": "https://www.zeit.de/2026/54/aldi-schweiz-filialen-discounter-schliessungen",
-   "published": "2026-12-12T15:28:24+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Prozess um PKW-Maut: Ist Scheuer schuldig?",
-   "summary": "Am 17. Dezember urteilt das Gericht über Andreas Scheuer: Hat der Ex-Verkehrsminister im Bundestag gelogen? ZDF-Hauptstadtkorrespondentin Christiane Hübscher mit einer Analyse.",
-   "link": "https://www.zdfheute.de/video/politix/andreas-scheuer-urteil-pkw-maut-100.html",
-   "published": "2026-12-12T15:19:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "5 Jahre Freiheitsfonds: Siegfried und Joy zaubern Menschen aus dem Knast",
-   "summary": "Die Initiative Freiheitsfonds hat an ihrem 5. Jahrestag bundesweit 99 Menschen freigekauft. Vor der JVA Plötzensee in Berlin wurden sie dabei von dem Magierduo unterstützt. mehr...",
-   "link": "https://taz.de/5-Jahre-Freiheitsfonds/!6238015/",
-   "published": "2026-12-12T15:13:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Wirkung der Stromsteuersenkung könnte verpuffen",
-   "summary": "Die Stromsteuersenkung soll Verbraucher entlasten. Experten bezweifeln, dass das dauerhaft wirkt. Denn Versorgungssicherheit hat ihren Preis. Was ist mit kostengünstigen Alternativen? Von Jörg Hommer.",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/stromsteuersenkung-teuer-100.html",
-   "published": "2026-12-12T15:02:19+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Nach der Bootskatastrophe vor Senegal: Irrfahrt ins Nichts",
-   "summary": "Aus dem Fischerort Bargny legten im November zwei Boote Richtung Kanarische Inseln ab. Über 200 Menschen starben auf See. Jetzt trauert der Ort. mehr...",
-   "link": "https://taz.de/Nach-der-Bootskatastrophe-vor-Senegal/!6234366/",
-   "published": "2026-12-12T15:00:00+00:00",
-   "first_seen": "2026-12-13T03:33:52.407475+00:00",
    "paywall": false
   }
  ]
