@@ -1,7 +1,79 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-17T01:58:45.449371+00:00",
+ "updated": "2026-12-17T08:07:02.331361+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Künstliche Intelligenz - Google stellt Suchmaschine ohne KI für US-Schulen bereit",
+   "summary": "Google hat sich im Streit über den Einsatz Künstlicher Intelligenz bei Suchanfragen in Schulen auf einen Vergleich mit der US-Handelsaufsicht geeinigt.",
+   "link": "https://www.deutschlandfunk.de/google-stellt-suchmaschine-ohne-ki-fuer-us-schulen-bereit-102.html",
+   "published": "2026-12-17T07:53:03+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI-Jobmarkt: Forscher, Entwickler und geschulte Anwender – in diesen Branchen können Sie mit KI-Kenntnissen punkten",
+   "summary": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-in-diesen-branchen-punkten-bewerber-mit-ki-kenntnissen/100251207.html",
+   "published": "2026-12-17T07:50:00+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI und Bewusstsein: „Ein Charakter bildet sich wie bei einem Kind“",
+   "summary": "Der Pfarrer Brendan McGuire half dabei, der KI Claude eine „Verfassung“ zu geben. Ist sie für ihn also mehr als eine Maschine? Er sagt: Anthropic baut etwas auf, das dort niemand ganz versteht.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-sie-bauen-etwas-das-sie-nicht-ganz-verstehen/100275800.html",
+   "published": "2026-12-17T07:35:00+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldanlage: KI-Agent oder Vermögensverwaltung: Wo Ihr Geld besser aufgehoben ist",
+   "summary": "Das Handelsblatt hat einen Agenten programmiert, der investiert. Seit einem Monat konkurriert er mit einer Vermögensverwaltung. Wer legt das Geld besser an?",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-kann-ein-ki-agent-besser-investieren-als-anlageprofis/100272647.html",
+   "published": "2026-12-17T07:33:00+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Miami Beach: Teslas Robotaxi verirrt sich an Fußgänger-Promenade",
+   "summary": "Autonomes Fahren verspricht riesiges Einsparpotenzial und Freiheit. Ein fahrerloses Cybercab von Tesla setzte in Miami Beach nun aber seinen eigenen Willen durch.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/miami-beach-teslas-robotaxi-verirrt-sich-an-fussgaenger-promenade-a-a265db2c-168b-41bb-bf2c-b21e4984954b#ref=rss",
+   "published": "2026-12-17T07:25:00+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Künstliche Intelligenz: Google zahlt eine Milliarde Dollar wegen KI in Schulen",
+   "summary": "Google integrierte KI-Funktionen in seine Suchmaschine – und löste damit in den USA heftigen Gegenwind aus. Nach dem Einschreiten der US-Regierung gibt es eine Kehrtwende und eine Milliardenzahlung.",
+   "link": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-google-zahlt-eine-milliarde-dollar-wegen-ki-in-schulen/100278438.html",
+   "published": "2026-12-17T06:25:00+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Wintersport: Handarbeit und digitaler Zwilling: Der Skihersteller Fischer arbeitet sich aus den roten Zahlen",
+   "summary": "Der österreichische Traditionshersteller verkürzt dank Digitalisierung die Entwicklungszeiten drastisch. Die gesamte Skibranche rechnet wieder mit moderatem Wachstum.",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/wintersport-wie-sich-skihersteller-fischer-aus-den-roten-zahlen-arbeitet/100273441.html",
+   "published": "2026-12-17T06:00:00+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Angriff auf Europa - Der unsichtbare Krieg",
+   "summary": "Sabotage, Desinformation, Cyberangriffe: Russlands hybrider Krieg versetzt Europa in Alarmbereitschaft. Frankreichs Militär, Wirtschaft und Industrie rüsten sich für den Ernstfall.",
+   "link": "https://www.zdf.de/video/dokus/zdf-info-100/zdfinfo-angriff-auf-europa--der-unsichtbare-krieg-100",
+   "published": "2026-12-17T04:00:00+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Künstliche Intelligenz - Google stellt Suchmachschine ohne KI für US-Schulen bereit",
@@ -747,51 +819,6 @@
    "link": "https://www.handelsblatt.com/wie-stark-wird-kuenstliche-intelligenz-2027-die-produktivitaet-deutscher-unternehmen-steigern/100090976.html",
    "published": "2026-12-11T23:15:00+00:00",
    "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Bericht - Für Cyberabwehr zuständiges US-Militärkommando von Hackerangriff betroffen",
-   "summary": "Das für die Cyberabwehr zuständige US-Militärkommando ist einem Medienbericht zufolge Ziel eines Hackerangriffs geworden.",
-   "link": "https://www.deutschlandfunk.de/fuer-cyberabwehr-zustaendiges-us-militaerkommando-von-hackerangriff-betroffen-102.html",
-   "published": "2026-12-11T21:16:15+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cybersicherheit: Kunden kritisieren Fintech Kontist für Umgang mit Cyberangriff",
-   "summary": "Auch eine Woche nach dem IT-Sicherheitsvorfall sagen einige Kontist-Kunden, sie hätten keinen Zugriff auf ihr Konto. Sie werfen dem Berliner Fintech eine mangelhafte Kommunikation vor.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-kunden-kritisieren-fintech-kontist-fuer-umgang-mit-cyberangriff/100274433.html",
-   "published": "2026-12-11T19:20:11+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Automatische Angriffe: Die plötzliche Flut KI-gestützter Hackerangriff",
-   "summary": "Cyberattacken durch KI-Agenten ­erschüttern die Wirtschaft. Es gibt Gegenmaßnahmen. Ob sie auf ­Dauer helfen gegen technologisch hochgerüstete Netzkriminelle?",
-   "link": "https://www.wiwo.de/unternehmen/it/cyberangriffe-durch-ki-wie-ki-agenten-die-wirtschaft-bedrohen/100276495.html",
-   "published": "2026-12-11T17:18:00+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Marktbericht: Ist der KI-Boom zu Ende?",
-   "summary": "Zinssorgen sowie Ängste um den Fortgang des KI-Booms in den USA schwappen derzeit geballt über den Atlantik. Dem konnte sich der DAX nicht entziehen. Er beendet die Woche mit Verlusten.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-geldanlage-fed-inflation-100.html",
-   "published": "2026-12-11T17:12:44+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Today: KI- und Zinssorgen lösen globalen Kursrutsch aus | Bundestag beschließt Pflegereform – wer ab 2027 draufzahlen muss",
-   "summary": "Der Stopp eines wichtigen Rechenzentrumsprojekts in den USA und der Kurs der Fed verunsichern die Anleger weltweit. Außerdem: Wer künftig für die steigenden Kosten in der Pflege aufkommt.",
-   "link": "https://www.handelsblatt.com/audio/today/today-ki-und-zinssorgen-loesen-globalen-kursrutsch-aus/100277169.html",
-   "published": "2026-12-11T16:47:30+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
    "paywall": true
   }
  ]

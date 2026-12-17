@@ -1,7 +1,16 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-17T01:58:45.449371+00:00",
+ "updated": "2026-12-17T08:07:02.331361+00:00",
  "items": [
+  {
+   "label": "ZDF",
+   "title": "Angriff auf Europa - Der unsichtbare Krieg",
+   "summary": "Sabotage, Desinformation, Cyberangriffe: Russlands hybrider Krieg versetzt Europa in Alarmbereitschaft. Frankreichs Militär, Wirtschaft und Industrie rüsten sich für den Ernstfall.",
+   "link": "https://www.zdf.de/video/dokus/zdf-info-100/zdfinfo-angriff-auf-europa--der-unsichtbare-krieg-100",
+   "published": "2026-12-17T04:00:00+00:00",
+   "first_seen": "2026-12-17T08:07:02.331361+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Berliner Fintech: Kontist bekommt nach Cyberangriff Probleme nicht in den Griff – Kunden drohen mit Kündigung",
@@ -162,33 +171,6 @@
    "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriffe-hacker-erbeuten-daten-von-mehr-als-575.000-billigflieger-kunden/100277225.html",
    "published": "2026-12-12T02:21:38+00:00",
    "first_seen": "2026-12-12T11:37:30.600948+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Bericht - Für Cyberabwehr zuständiges US-Militärkommando von Hackerangriff betroffen",
-   "summary": "Das für die Cyberabwehr zuständige US-Militärkommando ist einem Medienbericht zufolge Ziel eines Hackerangriffs geworden.",
-   "link": "https://www.deutschlandfunk.de/fuer-cyberabwehr-zustaendiges-us-militaerkommando-von-hackerangriff-betroffen-102.html",
-   "published": "2026-12-11T21:16:15+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cybersicherheit: Kunden kritisieren Fintech Kontist für Umgang mit Cyberangriff",
-   "summary": "Auch eine Woche nach dem IT-Sicherheitsvorfall sagen einige Kontist-Kunden, sie hätten keinen Zugriff auf ihr Konto. Sie werfen dem Berliner Fintech eine mangelhafte Kommunikation vor.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cybersicherheit-kunden-kritisieren-fintech-kontist-fuer-umgang-mit-cyberangriff/100274433.html",
-   "published": "2026-12-11T19:20:11+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Automatische Angriffe: Die plötzliche Flut KI-gestützter Hackerangriff",
-   "summary": "Cyberattacken durch KI-Agenten ­erschüttern die Wirtschaft. Es gibt Gegenmaßnahmen. Ob sie auf ­Dauer helfen gegen technologisch hochgerüstete Netzkriminelle?",
-   "link": "https://www.wiwo.de/unternehmen/it/cyberangriffe-durch-ki-wie-ki-agenten-die-wirtschaft-bedrohen/100276495.html",
-   "published": "2026-12-11T17:18:00+00:00",
-   "first_seen": "2026-12-11T21:35:18.778887+00:00",
    "paywall": true
   }
  ]
