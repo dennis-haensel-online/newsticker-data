@@ -1,7 +1,16 @@
 {
  "id": "wg13iw-bpe22",
- "updated": "2026-12-18T18:31:00.283817+00:00",
+ "updated": "2026-12-18T22:32:34.230181+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Nvidia-Skandal: USA verhängen Sanktionen gegen Dutzende Firmen",
+   "summary": "Die US-Regierung verhängt Exportbeschränkungen gegen 47 weitere Unternehmen. Washington will damit offenbar die illegale Weitergabe von Hochleistungschips nach China unterbinden.",
+   "link": "https://www.handelsblatt.com/politik/international/nvidia-skandal-usa-verhaengen-sanktionen-gegen-dutzende-firmen/100279086.html",
+   "published": "2026-12-18T19:56:18+00:00",
+   "first_seen": "2026-12-18T22:32:34.230181+00:00",
+   "paywall": true
+  },
   {
    "label": "SZ",
    "title": "EZB: Lagarde: Versprechen gehalten, Abgang verpatzt",
@@ -387,15 +396,6 @@
    "link": "https://www.spiegel.de/wirtschaft/usa-trump-schliesst-bei-g20-neue-handelsabkommen-mit-indien-und-vietnam-a-10f28121-e7a4-4660-b969-2fa8b03d33be#ref=rss",
    "published": "2026-12-15T06:25:00+00:00",
    "first_seen": "2026-12-16T01:44:36.614513+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "USA schließen milliardenschwere Handelsabkommen mit Indien und Vietnam",
-   "summary": "Am Wochenende verkündeten Kanada und Indien überraschend ein Freihandelsabkommen. Nun ziehen die USA nach. Am Rande des G20-Gipfels verkündete US-Präsident Trump neue Abkommen - und davon gleich mehrere.",
-   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/handelsabkommen-usa-indien-vietnam-100.html",
-   "published": "2026-12-15T01:58:05+00:00",
-   "first_seen": "2026-12-15T05:54:39.048543+00:00",
    "paywall": false
   }
  ]
