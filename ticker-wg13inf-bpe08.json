@@ -1,7 +1,52 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-18T13:30:15.869598+00:00",
+ "updated": "2026-12-18T18:31:00.283817+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Boehringer: Digitaler Zwilling statt Placebo-Patienten: Der Pharmariese Boehringer will zum KI-Vorreiter werden",
+   "summary": "Der IT-Chef von Boehringer Ingelheim erklärt seine KI‑Strategie. Microsoft sieht er langfristig als potenziellen Konkurrenten in der Wirkstoffforschung – und kooperiert dennoch.",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/boehringer-so-will-deutschlands-groesster-pharmakonzern-ki-vorreiter-werden/100277859.html",
+   "published": "2026-12-18T14:43:44+00:00",
+   "first_seen": "2026-12-18T18:31:00.283817+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Nvidia: „Wenn KI-Unternehmen nicht kontrolliert werden, ist das das Ende des liberalen Kapitalismus“",
+   "summary": "Der Fall Nvidia ist für den ehemaligen Vorstand der Deutschen Börse mehr als ein Unternehmensskandal. Volker Potthoff wirft Investoren und Verwaltungsrat des Tech-Riesen Versagen vor: Sie würden ihre Kontrollfunktion dem Hype unterordnen.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/nvidia-corporate-governance-volker-potthoff-interview-jensen-huang-li.3594936",
+   "published": "2026-12-18T14:14:03+00:00",
+   "first_seen": "2026-12-18T18:31:00.283817+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Sleep-Tech: Sie wärmt, sie misst, sie weckt: Muss das eine Matratze können?",
+   "summary": "Wenn die Tech-Industrie versucht, mit Schlaf Geld zu verdienen, kommt eine Matratzenauflage mit Wärmepumpe und KI für 3000 Euro heraus. Ist das Luxus oder Wahnsinn? Beides.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/sleep-tech-eight-sleep-pod-6-schlafoptimierung-matratzenauflage-li.3592043",
+   "published": "2026-12-18T14:13:42+00:00",
+   "first_seen": "2026-12-18T18:31:00.283817+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Arbeitsmarkt: Was sollten junge Menschen im KI-Zeitalter studieren?",
+   "summary": "Weniger Stellen, viel Frust: Junge Akademiker in den USA und Deutschland müssen sich auf einem unsicheren Jobmarkt behaupten. Mit welchen Fächern sich ihnen die größten Chancen bieten.",
+   "link": "https://www.handelsblatt.com/karriere/karriere-was-junge-menschen-angesichts-des-ki-booms-studieren-sollten/100235558.html",
+   "published": "2026-12-18T13:58:00+00:00",
+   "first_seen": "2026-12-18T18:31:00.283817+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
+   "summary": "Nie floss mehr Kapital ins Silicon Valley. Mittendrin: junge Deutsche, die Doktortitel oder Konzernkarriere aufgeben, um im KI-Boom reich zu werden. Dabei würden sie es sich anders wünschen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/technologie-warum-immer-mehr-deutsche-ki-experten-nach-kalifornien-auswandern/100260233.html",
+   "published": "2026-12-18T13:47:00+00:00",
+   "first_seen": "2026-12-18T18:31:00.283817+00:00",
+   "paywall": true
+  },
   {
    "label": "SZ",
    "title": "Studie: Autonome Autos können zu riskanterem Fahren führen",
@@ -730,42 +775,6 @@
    "published": "2026-12-14T21:14:47+00:00",
    "first_seen": "2026-12-15T05:54:39.048543+00:00",
    "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Neocloud-Anbieter: Warum der Fall von CoreWeave ein Menetekel für die KI-Branche ist",
-   "summary": "Der Neocloud-Anbieter galt als Shootingstar, nun fliegt er aus dem Nasdaq 100. Dahinter stecken drei Probleme – die jetzt nicht nur CoreWeave hat.",
-   "link": "https://www.wiwo.de/finanzen/boerse/coreweave-warum-dieser-fall-ein-menetekel-fuer-die-ki-branche-ist/100277551.html",
-   "published": "2026-12-14T15:39:20+00:00",
-   "first_seen": "2026-12-15T05:54:39.048543+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-News aktuell: Anthropic stuft KI-Risiko hoch – Burnham und Microsoft drängen auf Regulierung",
-   "summary": "Laut dem Friedensforschungsinstitut Sipri und der Geheimdienstchefin spielt Künstliche Intelligenz in der Kriegsführung eine immer größere Rolle.",
-   "link": "https://www.wiwo.de/unternehmen/it/ki-news-aktuell-anthropic-stuft-ki-risiko-hoch-burnham-draengt-auf-regulierung/100245205.html",
-   "published": "2026-12-14T14:49:00+00:00",
-   "first_seen": "2026-12-15T05:54:39.048543+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Martin Moszkowicz: »Das Kino ist der Gegenentwurf zu allem, was die KI macht«",
-   "summary": "Martin Moszkowicz hat Kassenschlager wie »Fack ju Göhte« produziert. Hier verrät er, warum die Leinwand eine Zukunft hat und wie er guten Stoff für neue Streifen findet.",
-   "link": "https://www.zeit.de/zeit-fuer-unternehmer/2026/04/martin-moszkowicz-filme-kino-kuenstliche-inteligenz",
-   "published": "2026-12-14T13:55:15+00:00",
-   "first_seen": "2026-12-15T05:54:39.048543+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Theaterstück „Das Ende des Westens“: Das Internet war einst für alle Neuland",
-   "summary": "Mit Lars Werners „Das Ende des Westens“ fragt das Staatstheater Wiesbaden, wie Fake News im Netz wirken. Es verheddert sich jedoch in dessen alten Maschen. mehr...",
-   "link": "https://taz.de/Mit-Das-Ende-des-Westens-fragt-das-Staatstheater-Wiesbaden-wie-Fake-News-im-Netz-wirken--Es-verheddert-sich-jedoch/!6238325/",
-   "published": "2026-12-14T10:26:00+00:00",
-   "first_seen": "2026-12-15T05:54:39.048543+00:00",
-   "paywall": false
   }
  ]
 }
