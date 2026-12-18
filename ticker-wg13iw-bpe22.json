@@ -1,7 +1,43 @@
 {
  "id": "wg13iw-bpe22",
- "updated": "2026-12-18T06:01:46.058620+00:00",
+ "updated": "2026-12-18T13:30:15.869598+00:00",
  "items": [
+  {
+   "label": "WiWo",
+   "title": "Konjunktur: Bundesbank erwartet anhaltenden Aufschwung in Deutschland",
+   "summary": "Die Bundesbank hebt ihre Prognosen für Deutschland. Infrastruktur, Verteidigung und Exporte stützen den Aufschwung – die Inflation bleibt hoch.",
+   "link": "https://www.wiwo.de/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung-in-deutschland/100278936.html",
+   "published": "2026-12-18T13:13:06+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
+   "summary": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
+   "published": "2026-12-18T11:30:51+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Konjunktur: Bundesbank sieht anhaltenden Aufschwung",
+   "summary": "Hohe Staatsausgaben, die Exporte und der Konsum der Verbraucher stützen die deutsche Wirtschaft aus Sicht der Bundesbank über Jahre. Bei der Inflation hat sie aber schlechte Nachrichten.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/bundesbank-aufschwung-wirtschaft-inflation-li.3598399",
+   "published": "2026-12-18T11:30:15+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Konjunkturprognose: Bundesbank sieht anhaltenden Aufschwung - und hohe Inflation",
+   "summary": "Hohe Staatsausgaben, die Exporte und der Konsum der Verbraucher stützen die deutsche Wirtschaft aus Sicht der Bundesbank über Jahre. Bei der Inflation hat sie aber schlechte Nachrichten.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/konjunkturprognose-bundesbank-sieht-anhaltenden-aufschwung-und-hohe-inflation/100278953.html",
+   "published": "2026-12-18T10:40:03+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "USA - Nach Senat stimmt auch Repräsentantenhaus für Importverbot chinesischer Autos bis 2042",
@@ -361,60 +397,6 @@
    "published": "2026-12-14T13:44:42+00:00",
    "first_seen": "2026-12-15T05:54:39.048543+00:00",
    "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Verfahren über Importabgaben: Indisches Gericht weist VW-Klage im Milliarden-Zollstreit ab",
-   "summary": "VW wollte eine hohe Nachzahlung von Einfuhrzöllen in Indien nicht begleichen und ging vor Gericht. Dort scheiterte der Autokonzern nun und muss wohl die hohe Abgabe leisten.",
-   "link": "https://www.wiwo.de/unternehmen/auto/einfuhrzoelle-indisches-gericht-weist-vw-klage-im-milliarden-zollstreit-ab/100277525.html",
-   "published": "2026-12-14T08:05:34+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Sanktionen: China streicht Allgäuer Firma von Exportkontrollliste",
-   "summary": "Sindlhauser Materials aus Kempten nutzt seltene Erden. Welche Zusagen die Firma machte, sagt Peking nicht – die Entscheidung fiel fast zeitgleich mit einem Treffen von Merz und Xi.",
-   "link": "https://www.handelsblatt.com/politik/international/china-sanktionen-peking-streicht-allgaeuer-firma-von-exportkontrollliste/100277510.html",
-   "published": "2026-12-14T07:03:24+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Windkraftkonzern: Indien ist wichtig für Enercon – obwohl der Konzern dort keine Turbinen verkauft",
-   "summary": "Nach dem Debakel um das Joint Venture fertigt Enercon wieder in Indien: Warum der Windkonzern nun auf Auftragsfertigung und weltweiten Export setzt.",
-   "link": "https://www.wiwo.de/unternehmen/energie/enercon-in-indien-wie-der-windriese-nun-ohne-partner-neu-startet/100274697.html",
-   "published": "2026-12-14T07:00:00+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Außenhandel: China streicht deutsche Firma von Exportkontrollliste",
-   "summary": "Im Juli landen 14 Firmen aus der EU auf einer Exportkontrollliste Chinas. Das Vorgehen galt als Reaktion auf ein Sanktionspaket. Eine schwäbische Firma wurde nun von der Liste gestrichen - warum?",
-   "link": "https://www.handelsblatt.com/politik/deutschland/aussenhandel-china-streicht-deutsche-firma-von-exportkontrollliste/100277508.html",
-   "published": "2026-12-14T06:54:04+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Volkswagen: Indisches Gericht weist VW-Klage im Milliarden-Zollstreit ab",
-   "summary": "VW soll komplette Bausätze als Einzelteile deklariert haben, um in Indien Zölle zu sparen. In einem Streit um eine milliardenschwere Nachzahlung unterliegt der Autobauer nun vor Gericht.",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/vw-indisches-gericht-weist-klage-im-milliarden-zollstreit-ab/100277504.html",
-   "published": "2026-12-14T06:38:29+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Zölle - Kanada und Indien schließen Freihandelsabkommen",
-   "summary": "Kanada und Indien haben ein Freihandelsabkommen geschlossen.",
-   "link": "https://www.deutschlandfunk.de/kanada-und-indien-schliessen-freihandelsabkommen-100.html",
-   "published": "2026-12-13T18:31:11+00:00",
-   "first_seen": "2026-12-13T18:40:05.100134+00:00",
-   "paywall": false
   }
  ]
 }

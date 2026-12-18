@@ -1,7 +1,61 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-18T06:01:46.058620+00:00",
+ "updated": "2026-12-18T13:30:15.869598+00:00",
  "items": [
+  {
+   "label": "SZ",
+   "title": "Studie: Autonome Autos können zu riskanterem Fahren führen",
+   "summary": "Autonomes Fahren wird nur dann Vertrauen gewinnen, wenn die betreffenden Autos keine Unfälle verursachen. Genau das kann zum Problem in der Begegnung mit menschlichen Lenkern werden.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/autonomes-fahren-unfaelle-studie-li.3598508",
+   "published": "2026-12-18T12:44:30+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Cybersecurity: Drei ETFs für den Megatrend Cybersicherheit",
+   "summary": "Cyberangriffe nehmen zu, Unternehmen müssen aufrüsten. Mit diesen drei Cybersecurity-ETFs können Anleger von dieser Entwicklung profitieren.",
+   "link": "https://www.wiwo.de/finanzen/geldanlage/cybersecurity-etfs-im-vergleich-drei-indexfonds-fuer-anleger/100277668.html",
+   "published": "2026-12-18T12:38:30+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Management: Warum sollte Science-Fiction ins Strategiepapier von Unternehmen gehören?",
+   "summary": "KI, Raketenautos, Hirn-Chips: Technologie entwickelt sich schneller, als Unternehmen planen können. Manager können fiktive Szenarien nutzen, um sich und ihre Firma dafür zu rüsten.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-und-co.-warum-sollte-science-fiction-in-unternehmen-eine-rolle-spielen/100271549.html",
+   "published": "2026-12-18T12:29:00+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Bundestag beschließt Speicherpflicht für IP-Adressen",
+   "summary": "Ermittlerinteressen oder Datenschutz: Lange wurde politisch darum gerungen, was überwiegt. Ein neues Gesetzesvorhaben zur Speicherpflicht von IP-Adressen soll Antworten liefern.",
+   "link": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html",
+   "published": "2026-12-18T12:17:00+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Personalberatung: Diese sechs Headhunter vermitteln Deutschlands Topmanager",
+   "summary": "Krise und KI treffen die Branche der Headhunter hart. Doch diese sechs Personalberater platzieren weiter Vorstände und Aufsichtsräte. Wer sind sie, wie ticken sie, für wen arbeiten sie?",
+   "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-wie-sechs-headhunter-trotz-branchenkrise-vorstaende-vermitteln/100256456.html",
+   "published": "2026-12-18T11:54:00+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Eingriff in den Datenschutz: Bundestag beschließt Gesetz zur Speicherung von IP-Adressen",
+   "summary": "IP-Adressen sind wie digitale Autokennzeichen von internetfähigen Geräten. Schwarz-Rot beschließt, dass sie jetzt anlasslos gespeichert werden dürfen. mehr...",
+   "link": "https://taz.de/Eingriff-in-den-Datenschutz/!6239693/",
+   "published": "2026-12-18T11:25:00+00:00",
+   "first_seen": "2026-12-18T13:30:15.869598+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Konsum: Verbraucher verzichten und vergleichen mehr",
@@ -712,123 +766,6 @@
    "published": "2026-12-14T10:26:00+00:00",
    "first_seen": "2026-12-15T05:54:39.048543+00:00",
    "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI-Jobmarkt: Forscher, Entwickler und geschulte Anwender – in diesen Branchen können Sie mit KI-Kenntnissen punkten",
-   "summary": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-wo-ki-wissen-bei-der-jobsuche-fuer-fachkraefte-den-unterschied-macht/100251207.html",
-   "published": "2026-12-14T07:55:00+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: KI-Agent oder Vermögensverwaltung: Wo Ihr Geld besser aufgehoben ist",
-   "summary": "Das Handelsblatt hat einen Agenten programmiert, der investiert. Seit einem Monat konkurriert er mit einer Vermögensverwaltung. Wer legt das Geld besser an?",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-macht-ein-ki-agent-sie-reicher-als-ein-vermoegensverwalter/100272647.html",
-   "published": "2026-12-14T07:25:00+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI und Bewusstsein: „Ein Charakter bildet sich wie bei einem Kind“",
-   "summary": "Der Pfarrer Brendan McGuire half dabei, der KI Claude eine „Verfassung“ zu geben. Ist sie für ihn also mehr als eine Maschine? Er sagt: Anthropic baut etwas auf, das dort niemand ganz versteht.",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-wie-ein-katholischer-pfarrer-der-ki-claude-moral-beibringt/100275800.html",
-   "published": "2026-12-14T07:24:00+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-Infrastruktur: Deutschland soll laut Ifo-Chef Fuest mehr Strom erzeugen für mehr Rechenzentren",
-   "summary": "KI-Anwendungen brauchen große Rechenzentren und diese verbrauchen viel Strom. Aus Sicht des Ökonomen Fuest muss Europa seine Energiepolitik deshalb neu denken.",
-   "link": "https://www.wiwo.de/politik/deutschland/ki-infrastruktur-deutschland-soll-laut-ifo-chef-clemens-fuest-mehr-strom-erzeugen/100277501.html",
-   "published": "2026-12-14T07:01:33+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Social Media: Zahlreiche Störungen bei Instagram und Whatsapp gemeldet",
-   "summary": "Nutzer von Instagram, Facebook und Whatsapp melden seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was ist da los?",
-   "link": "https://www.handelsblatt.com/technik/it-internet/social-media-zahlreiche-stoerungen-bei-instagram-und-whatsapp-gemeldet/100277486.html",
-   "published": "2026-12-14T06:35:02+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Social Media: Zahlreiche Störungen bei Instagram und Whatsapp gemeldet",
-   "summary": "Nutzer von Instagram, Facebook und Whatsapp melden seit dem frühen Morgen zahlreiche Störungen bei den Messenger-Diensten. Was ist da los?",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/social-media-zahlreiche-stoerungen-bei-instagram-und-whatsapp-gemeldet/100277483.html",
-   "published": "2026-12-14T06:35:02+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Ifo-Chef Fuest fordert Ausbau des Stromangebots",
-   "summary": "KI-Anwendungen benötigen große Rechenzentren, die wiederum viel Strom verbrauchen. Ifo-Chef Fuest fordert einen massiven Ausbau der Kraftwerke, wenn Europa auf diesem Feld nicht den Anschluss verlieren soll.",
-   "link": "https://www.spiegel.de/wirtschaft/ifo-chef-fuest-fordert-ausbau-des-stromangebots-a-a99b51ab-6edb-4c6a-aebf-953574061c09#ref=rss",
-   "published": "2026-12-14T06:34:00+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Marktbericht: Anleger lassen zum Wochenstart Vorsicht walten",
-   "summary": "Zum Start in die neue Börsenwoche dürften die Anleger vorsichtig bleiben. Der EZB-Zinsentscheid steht an und die Sorgen um den KI-Boom reißen nicht ab. Von einer Jahresendrally spricht derzeit kaum jemand.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-dow-fed-ezb-102.html",
-   "published": "2026-12-14T06:27:18+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Cyberversicherungsgeschäft: Zurich-Chef sieht „riesige“ Nachfrage nach Versicherung gegen Cyberrisiken",
-   "summary": "Cyberangriffe gegen Unternehmen, Konzerne und ganze Gesellschaften spielen eine immer wichtigere Rolle – auch für die Versicherer. Der Chef eines Schweizer Konzerns warnt nun.",
-   "link": "https://www.wiwo.de/unternehmen/versicherer/zurich-chef-mario-greco-sieht-riesige-nachfrage-nach-versicherung-gegen-cyberrisiken/100277481.html",
-   "published": "2026-12-14T06:17:23+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI: Anthropic-Chef hält kein Modell für zu gefährlich für den Markt",
-   "summary": "Amodei zufolge hat Anthropic bislang kein KI-System entwickelt, das zu riskant wäre. Intern warnt der Konzern aber: Das eigene Spitzenmodell sei schwerer einzuschätzen als alle Vorgänger.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-chef-haelt-kein-modell-fuer-zu-gefaehrlich-fuer-den-markt/100277478.html",
-   "published": "2026-12-14T05:18:23+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI: Telekom startet KI-Assistenten für Handytelefonate",
-   "summary": "Der KI-Assistent soll Telefonate in 17 Sprachen übersetzen können. Auch bei Recherchefragen soll das neue Telekom-Tool ab heute behilflich sein.",
-   "link": "https://www.handelsblatt.com/unternehmen/ki-telekom-startet-ki-assistenten-fuer-handytelefonate/100277471.html",
-   "published": "2026-12-14T04:31:27+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Neue Mobilfunk-Technologie: Telekom schaltet KI-Assistenten in Handytelefonate",
-   "summary": "In Gesprächen kann Künstliche Intelligenz hilfreich sein. Schnell mal das Smartphone zücken, eine App öffnen und Fragen stellen. Die Telekom will das nun einfacher machen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/neue-mobilfunk-technologie-telekom-schaltet-ki-assistenten-in-handytelefonate/100277462.html",
-   "published": "2026-12-14T04:05:05+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Mobilfunk: Telekom startet KI-Assistenten für Handytelefonate",
-   "summary": "In Gesprächen kann Künstliche Intelligenz hilfreich sein. Schnell mal das Smartphone zücken, eine App öffnen und Fragen stellen. Geht das nicht einfacher? Aber ja doch, sagt die Telekom.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/mobilfunk-telekom-startet-ki-assistenten-fuer-handytelefonate/100277459.html",
-   "published": "2026-12-14T04:00:06+00:00",
-   "first_seen": "2026-12-14T08:23:03.942033+00:00",
-   "paywall": true
   }
  ]
 }
