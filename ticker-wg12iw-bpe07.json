@@ -1,7 +1,52 @@
 {
  "id": "wg12iw-bpe07",
- "updated": "2026-12-19T07:13:40.104531+00:00",
+ "updated": "2026-12-19T13:42:56.672233+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Pop-Art-Ikone - Passanten in New York stellen letztes Werk von Roy Lichtenstein fertig",
+   "summary": "Rund 30 Jahre nach dem Tod von Roy Lichtenstein haben Hunderte Menschen in New York ein Wandbild der Pop-Art-Ikone fertiggestellt. An rund 500 Menschen wurden bunte Punkte verteilt, die sie auf die sechs mal vier Meter große Leinwand…",
+   "link": "https://www.deutschlandfunk.de/passanten-in-new-york-stellen-letztes-werk-von-roy-lichtenstein-fertig-102.html",
+   "published": "2026-12-19T13:39:58+00:00",
+   "first_seen": "2026-12-19T13:42:56.672233+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Gewerkschaften: DGB-Chefin sieht Lohnkosten nicht als Standortnachteil für Deutschland",
+   "summary": "Dass die Wirtschaft wegen hoher Arbeitskosten schwächele, hält Gewerkschaftschefin Yasmin Fahimi für »ausgedacht«. Sie fordert Zugeständnisse von den Betrieben.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/yasmin-fahimi-dgb-arbeitskosten-industrie-tarifvertraege-gxe",
+   "published": "2026-12-19T13:36:06+00:00",
+   "first_seen": "2026-12-19T13:42:56.672233+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Rüstungsboom: US-Drohnenbauer Red Cat sichert sich Mehrheit an Steyr Motors aus Österreich",
+   "summary": "Der US-Drohnenkonzern Red Cat hat sich die Mehrheit an Steyr Motors gesichert. Die rund 200 Millionen Euro schwere Übernahme ist aber noch nicht abgeschlossen.",
+   "link": "https://www.handelsblatt.com/unternehmen/industrie/uebernahme-us-drohnenbauer-red-cat-sichert-sich-mehrheit-an-steyr-motors/100279137.html",
+   "published": "2026-12-19T10:16:31+00:00",
+   "first_seen": "2026-12-19T13:42:56.672233+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Wie die VW-Krise Beschäftigten auch eine Chance bieten kann",
+   "summary": "Die Autobranche steckt in der Krise. Niedersachsen ist mit dem angeschlagenen VW-Konzern besonders betroffen. Doch für manche Beschäftigte liegt in der Krise auch eine Chance. Von Helmut Eickhoff.",
+   "link": "https://www.tagesschau.de/wirtschaft/arbeitsmarkt/volkswagen-mitarbeitende-jobsuche-100.html",
+   "published": "2026-12-19T09:53:39+00:00",
+   "first_seen": "2026-12-19T13:42:56.672233+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Künstliche Intelligenz: Anthropic schränkt KI-Forschung mit Sprachmodell Claude ein",
+   "summary": "Der Konzern sperrt sein Modell Claude für die Pretraining-Forschung. Anthropic will die Entwicklung großer Sprachmodelle besser kontrollieren.",
+   "link": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-anthropic-schraenkt-ki-forschung-mit-sprachmodell-claude-ein/100279126.html",
+   "published": "2026-12-19T08:43:51+00:00",
+   "first_seen": "2026-12-19T13:42:56.672233+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Wirtschaft - Nach Hellweg-Insolvenz: Kartellamt erlaubt Toom Übernahme von 21 Baumärkten",
@@ -766,51 +811,6 @@
    "published": "2026-12-15T15:52:38+00:00",
    "first_seen": "2026-12-16T01:44:36.614513+00:00",
    "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Pharmaindustrie: AstraZeneca stärkt Geschäft mit Abnehmmitteln durch Milliarden-Zukauf",
-   "summary": "Der Konzern übernimmt Rhythm Pharmaceuticals für bis zu 11,2 Milliarden Dollar. Der Deal soll das Geschäft mit Adipositas-Medikamenten stärken.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/astrazeneca-britischer-pharmakonzern-will-us-biotechfirma-rhythm-uebernehmen/100277850.html",
-   "published": "2026-12-15T14:13:00+00:00",
-   "first_seen": "2026-12-16T01:44:36.614513+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Cyberangriffe: Im Kreuzfeuer der KI-Agenten",
-   "summary": "Die Webseite der Munich-Re-Tochter Ergo ist weiter nicht erreichbar, elf Tage nachdem der Konzern sie wegen Cyberattacken abgeschaltet hat. Auch andere Finanzdienstleister sehen die wachsende Zahl der Angriffe mit Sorge.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/ergo-dkv-munich-re-hackerangriff-li.3596538",
-   "published": "2026-12-15T14:06:45+00:00",
-   "first_seen": "2026-12-16T01:44:36.614513+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Daniela Cavallo: VW-Betriebsratschefin fordert die Ablösung des Vorstands",
-   "summary": "„Mit diesem Konzernvorstand kannst du nicht mehr arbeiten“: Der Ton im Streit über die Zukunft bei Volkswagen verschärft sich deutlich.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/volkswagen-daniela-cavallo-betriebsrat-ig-metall-tarifkonflikt-li.3596772",
-   "published": "2026-12-15T13:36:06+00:00",
-   "first_seen": "2026-12-16T01:44:36.614513+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Arbeitswelt: „Was schreibe ich jetzt in mein Linkedin-Profil, wenn ich kein Laborleiter mehr bin?“",
-   "summary": "Bayer hat 12 000 Führungsjobs gestrichen. Viele Angestellte finden ihre Arbeit nun sinnstiftender. Doch für die früheren Chefs geht es auch um die eigene Identität. Zu Besuch bei einem Konzern, der die Arbeitswelt umkrempelt.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/bayer-dso-anderson-hierarchie-fuehrung-li.3583133",
-   "published": "2026-12-15T10:50:09+00:00",
-   "first_seen": "2026-12-16T01:44:36.614513+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Saturn verschwindet aus Innenstädten - Marke soll bleiben",
-   "summary": "Bis auf eine Filiale schließen die restlichen Standorte der Elektronikmarktkette Saturn. Nach der Übernahme durch einen chinesischen Händler sind weitere Veränderungen bei dem Unternehmen zu erwarten, zu dem auch MediaMarkt gehört.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/saturn-filialen-verschwinden-aus-innenstaedten-100.html",
-   "published": "2026-12-15T10:19:02+00:00",
-   "first_seen": "2026-12-16T01:44:36.614513+00:00",
-   "paywall": false
   }
  ]
 }
