@@ -1,7 +1,16 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-19T13:42:56.672233+00:00",
+ "updated": "2026-12-19T17:58:39.770430+00:00",
  "items": [
+  {
+   "label": "ZDF",
+   "title": "Chinas Rechenzentren-Boom",
+   "summary": "Mit dem KI-Boom wächst der Bedarf an Datenzentren. Während der Westen über Strompreise und Datenschutz streitet, nutzt China günstige, grüne Energie und duldet keinen Widerstand.",
+   "link": "https://www.zdfheute.de/politik/ausland/ki-china-usa-rechenzentrum-wettlauf-100.html",
+   "published": "2026-12-19T17:09:00+00:00",
+   "first_seen": "2026-12-19T17:58:39.770430+00:00",
+   "paywall": false
+  },
   {
    "label": "SPIEGEL",
    "title": "Cyberattacken auf Aldi – Filialen in Australien betroffen",
@@ -100,15 +109,6 @@
    "published": "2026-12-16T05:09:00+00:00",
    "first_seen": "2026-12-16T12:59:24.000602+00:00",
    "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Versicherung: Nach Hackerangriff: Internetauftritt von Ergo bleibt abgeschaltet",
-   "summary": "Der Munich-Re‑Konzern kommt beim Hochfahren seiner Onlinedienste voran. Beim Versicherer Ergo läuft der operative Geschäftsbetrieb weiter, auch wenn Kunden die App nicht nutzen können.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-nach-hackerangriff-internetauftritt-von-ergo-deutschland-bleibt-abgeschaltet/100278052.html",
-   "published": "2026-12-15T16:34:45+00:00",
-   "first_seen": "2026-12-16T01:44:36.614513+00:00",
-   "paywall": true
   }
  ]
 }
