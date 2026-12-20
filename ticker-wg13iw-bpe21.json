@@ -1,7 +1,16 @@
 {
  "id": "wg13iw-bpe21",
- "updated": "2026-12-20T08:52:47.990567+00:00",
+ "updated": "2026-12-20T14:58:09.346386+00:00",
  "items": [
+  {
+   "label": "SZ",
+   "title": "Technologie: Wie Anthropic die Konkurrenz bremst",
+   "summary": "Der US-Konzern blockiert die KI-Forschung von Wettbewerbern mit seinen Modellen – für die eigene gilt die Sperre nicht.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-ki-forschung-wettbewerber-modelle-regulatory-capture-li.3599129",
+   "published": "2026-12-20T13:59:32+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Autoindustrie: Moody's senkt Ausblick für Volkswagen auf negativ",
@@ -152,24 +161,6 @@
    "summary": "Die Bundesregierung strebt an, bis 2031 in Deutschland international wettbewerbsfähige KI-Modelle für Roboter zu entwickeln.",
    "link": "https://www.deutschlandfunk.de/bundesregierung-strebt-bis-2031-deutsche-ki-modelle-fuer-roboter-an-100.html",
    "published": "2026-12-16T12:47:11+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Banken: Die Volksbanken bessern beim Altersvorsorgedepot nach – die Sparkassen sind schon billiger",
-   "summary": "Union Investment ergänzt die Angebote für das Altersvorsorgedepot. Jetzt soll es doch eine günstige Variante mit börsennotierten Indexfonds geben. Das zeigt, wie hart der Wettbewerb ist.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/altersvorsorgedepot-volksbanken-bessern-nach-sparkassen-sind-schon-billiger/100278070.html",
-   "published": "2026-12-16T12:26:34+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Zweiter Bericht zur GKV-Strukturreform",
-   "summary": "Die Kommission für die Stabilisierung der gesetzlichen Krankenversicherung stellt gemeinsam mit Gesundheitsminister Carsten Linnemann (CDU) den zweiten Bericht zu Strukturreformen für langfristig stabile Beitragssätze in der GKV vor.",
-   "link": "https://www.phoenix.de/php/mediaplayer/vod_embed.php?cmsid=5255326",
-   "published": "2026-12-16T10:34:00+00:00",
    "first_seen": "2026-12-16T12:59:24.000602+00:00",
    "paywall": false
   }

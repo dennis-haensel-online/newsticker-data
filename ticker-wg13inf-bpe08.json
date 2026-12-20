@@ -1,7 +1,61 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-20T08:52:47.990567+00:00",
+ "updated": "2026-12-20T14:58:09.346386+00:00",
  "items": [
+  {
+   "label": "WiWo",
+   "title": "KI in der Geldanlage: „Wenn man nicht mit KI arbeitet, hat man keine Chance mehr“",
+   "summary": "Künstliche Intelligenz verändert die Finanzwelt, aber nicht überall. Source-4-Alpha-Vorstand Christian Funke erklärt, wo die wirklichen Veränderungen liegen.",
+   "link": "https://www.wiwo.de/finanzen/geldanlage/ki-in-der-geldanlage-warum-anlagestrategie-ohne-ki-keine-chance-mehr-hat/100278312.html",
+   "published": "2026-12-20T14:04:08+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Technologie: Wie Anthropic die Konkurrenz bremst",
+   "summary": "Der US-Konzern blockiert die KI-Forschung von Wettbewerbern mit seinen Modellen – für die eigene gilt die Sperre nicht.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-ki-forschung-wettbewerber-modelle-regulatory-capture-li.3599129",
+   "published": "2026-12-20T13:59:32+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Frankreich: Cyberangriff auf Crédit Mutuel Arkéa – 220 Millionen Euro Beute",
+   "summary": "Bei einem Cyberangriff auf das französische Geldhaus Crédit Mutuel Arkéa sind offenbar 220 Millionen Euro gestohlen worden – mehr als doppelt so viel wie zunächst angenommen. Gegen neun Verdächtige wird ermittelt.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss",
+   "published": "2026-12-20T13:14:00+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Neues Gesetz zur Vorratsdatenspeicherung: Es riecht nach Überwachungsstaat",
+   "summary": "Ein neues Gesetz verpflichtet Internet-Provider, IP-Adressen drei Monate lang zu speichern. Es gibt kaum Widerstand. mehr...",
+   "link": "https://taz.de/Neues-Gesetz-zur-Vorratsdatenspeicherung/!6240009/",
+   "published": "2026-12-20T13:09:00+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Zwischen KI und Traditionskunst: Wie das Neue in die Welt kommt",
+   "summary": "Abstraktes auf Fotopapier und chilenisches Design aus besseren Zeiten, während die KI im Überfluss heraushaut: Ausstellungen in Frankfurt im Dezember. mehr...",
+   "link": "https://taz.de/Zwischen-KI-und-Traditionskunst/!6236224/",
+   "published": "2026-12-20T12:49:00+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Kolumne „Inside America“: Warum der CEO von Anthropic mit seinem Pferd Calypso spricht",
+   "summary": "Die Künstliche Intelligenz ist im US-Mainstream angekommen. Die Rollen von Schurke und Held sind dabei meisterlich verteilt. Mit offenem Ende.",
+   "link": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-inside-america-warum-der-ceo-von-anthropic-mit-seinem-pferd-calypso-spricht/100278791.html",
+   "published": "2026-12-20T11:43:42+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Cybersicherheit - Australien meldet Hackerangriff auf Innenministerium",
@@ -685,69 +739,6 @@
    "published": "2026-12-16T12:47:11+00:00",
    "first_seen": "2026-12-16T12:59:24.000602+00:00",
    "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nach G20-Gipfel - Trump und Xi vereinbaren Kooperation bei Halbleitern und KI",
-   "summary": "US-Präsident ​Trump und der chinesische Staatschef Xi Jinping haben sich zum Abschluss des G20-Gipfels auf eine Zusammenarbeit ‌im Halbleitersektor geeinigt. ⁠",
-   "link": "https://www.deutschlandfunk.de/trump-und-xi-vereinbaren-kooperation-bei-halbleitern-und-ki-102.html",
-   "published": "2026-12-16T12:47:11+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nach Angriff auf Kühlsysteme - Frankreich verschärft Vorgaben für Cybersicherheit deutlich",
-   "summary": "Das französische Parlament hat ein Gesetz zum Schutz vor Cyberangriffen verabschiedet.",
-   "link": "https://www.deutschlandfunk.de/frankreich-verschaerft-vorgaben-fuer-cybersicherheit-deutlich-100.html",
-   "published": "2026-12-16T12:47:11+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Landwirtschaft: BASF wirbt vor Mega-Börsengang mit Gentechnik und KI",
-   "summary": "2027 könnte es den größten Börsengang in Frankfurt seit fast zehn Jahren geben. BASF-Vorstand Livio Tedeschi skizziert, wie er das Milliardenprojekt der Agrarsparte zum Erfolg führen will.",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/landwirtschaft-basf-wirbt-vor-mega-boersengang-mit-gentechnik-und-ki/100275929.html",
-   "published": "2026-12-16T11:44:13+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Rechtliche Lücke bei Smart Glasses: „Das ist digitale Gewalt“",
-   "summary": "Statt Smart Glasses zu verbieten oder Opfer zu schützen, legt die Hamburger Datenschutzbehörde eine „Checkliste für Influencer*innen“ vor. Wie bitte? mehr...",
-   "link": "https://taz.de/Rechtliche-Luecke-verhindert-Verbot-von-Smart-Glasses-Das-ist-digitale-Gewalt/!6238541/",
-   "published": "2026-12-16T11:24:00+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geoeconomics: Trump setzt die richtigen Themen, Berlin führt die falschen Debatten",
-   "summary": "Auf dem G20-Gipfel ging es um Wachstum, Energie und KI, in Berlin um Abgrenzungsrituale. Eine Szene mit Merz zeigt, wo Deutschlands eigentliches Problem liegt. Ein Gastbeitrag.",
-   "link": "https://www.handelsblatt.com/meinung/kolumnen/geoeconomics-trump-setzt-die-richtigen-themen-berlin-fuehrt-die-falschen-debatten/100278095.html",
-   "published": "2026-12-16T11:20:14+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Digitale Brieftasche: Quantenrisiko und KI: Wildbergers Wallet gerät vor dem Start unter Druck",
-   "summary": "Am 2. Januar soll die „d-you“-Wallet starten. Doch Grüne, Netzaktivisten und sogar Estland zweifeln an der Sicherheit. Das Digitalministerium zeigt sich offen für eine Neubewertung.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/digitalisierung-wildbergers-wallet-geraet-vor-dem-start-unter-druck/100278072.html",
-   "published": "2026-12-16T11:19:25+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: STMicroelectronics schließt Milliarden-Deal über Laser-Chips mit Amazon",
-   "summary": "Der Chiphersteller STMicroelectronics liefert Amazon Laser-Chips für KI-Rechenzentren. Dafür baut der Konzern seine Fertigung in Frankreich aus.",
-   "link": "https://www.wiwo.de/unternehmen/it/ki-stmicroelectronics-schliesst-milliarden-deal-ueber-laser-chips-mit-amazon/100278205.html",
-   "published": "2026-12-16T11:03:00+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
   }
  ]
 }

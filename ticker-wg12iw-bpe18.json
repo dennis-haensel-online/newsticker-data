@@ -1,7 +1,34 @@
 {
  "id": "wg12iw-bpe18",
- "updated": "2026-12-20T08:52:47.990567+00:00",
+ "updated": "2026-12-20T14:58:09.346386+00:00",
  "items": [
+  {
+   "label": "tagesschau",
+   "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
+   "summary": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
+   "link": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
+   "published": "2026-12-20T14:23:16+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Technologie: Wie Anthropic die Konkurrenz bremst",
+   "summary": "Der US-Konzern blockiert die KI-Forschung von Wettbewerbern mit seinen Modellen – für die eigene gilt die Sperre nicht.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-ki-forschung-wettbewerber-modelle-regulatory-capture-li.3599129",
+   "published": "2026-12-20T13:59:32+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Luftfahrt: MTU will nicht länger nur Triebwerke bauen",
+   "summary": "Mehr als zehn Milliarden Euro für Melrose Industries: MTU prüft die größte Übernahme der Firmengeschichte.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/mtu-aero-engines-melrose-industries-uebernahme-li.3599141",
+   "published": "2026-12-20T11:00:57+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Autoindustrie: Moody's senkt Ausblick für Volkswagen auf negativ",
@@ -397,15 +424,6 @@
    "published": "2026-12-16T12:47:11+00:00",
    "first_seen": "2026-12-16T12:59:24.000602+00:00",
    "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Banken: Die Volksbanken bessern beim Altersvorsorgedepot nach – die Sparkassen sind schon billiger",
-   "summary": "Union Investment ergänzt die Angebote für das Altersvorsorgedepot. Jetzt soll es doch eine günstige Variante mit börsennotierten Indexfonds geben. Das zeigt, wie hart der Wettbewerb ist.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/altersvorsorgedepot-volksbanken-bessern-nach-sparkassen-sind-schon-billiger/100278070.html",
-   "published": "2026-12-16T12:26:34+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
   }
  ]
 }

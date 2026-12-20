@@ -1,7 +1,25 @@
 {
  "id": "wg13iw-bpe14",
- "updated": "2026-12-20T08:52:47.990567+00:00",
+ "updated": "2026-12-20T14:58:09.346386+00:00",
  "items": [
+  {
+   "label": "tagesschau",
+   "title": "Bilanz des Einzelhandels: Weihnachtsgeschäft enttäuscht erneut",
+   "summary": "Für den Einzelhandel ist es die wichtigste Zeit im Jahr - aber auch diesmal sind viele Händler vom Weihnachtsgeschäft enttäuscht. Einige von ihnen hoffen allerdings noch auf Käufe in letzter Minute.",
+   "link": "https://www.tagesschau.de/wirtschaft/verbraucher/einzelhandel-weihnachten-geschaeft-100.html",
+   "published": "2026-12-20T12:21:16+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Bayerns Bilanz mit Botschaften",
+   "summary": "Nach dem ersten Saisonteil ringen sie beim FC Bayern um die Deutungshoheit über das Zwischenfazit. Vor allem Trainer Kompany versucht, die jüngste Krisenstimmung zu vertreiben.",
+   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-fc-bayern-muenchen-fcb-hinrundenbilanz-100.html",
+   "published": "2026-12-20T10:05:00+00:00",
+   "first_seen": "2026-12-20T14:58:09.346386+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Wirtschaft - Nach Hellweg-Insolvenz: Kartellamt erlaubt Toom Übernahme von 21 Baumärkten",
@@ -153,24 +171,6 @@
    "link": "https://www.handelsblatt.com/finanzen/steuern-recht/vertraute-gesichter-ki-betrug-so-schuetzen-sie-sich-vor-finanziellem-reinfall/100278362.html",
    "published": "2026-12-16T14:30:24+00:00",
    "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Logistik-Unicorn: Digitalspedition Forto meldet Insolvenz an",
-   "summary": "Das Berliner Start-up Forto galt als Milliardenhoffnung der Logistik-Branche. Doch die Investorenwette ging nicht auf: Das Unternehmen ist insolvent.",
-   "link": "https://www.wiwo.de/unternehmen/logistik-unicorn-berliner-start-up-forto-meldet-insolvenz-an/100278236.html",
-   "published": "2026-12-16T11:49:28+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Nvidia: „Wesentliche Schwächen in den internen Kontrollen“",
-   "summary": "Exklusive Unterlagen zeigen: Die Wirtschaftsprüfer von PwC haben bei der US-Chipindustrie offenbar jahrelang weggeschaut. Jetzt räumt Nvidia selbst Mängel ein. Und über Firmenchef Jensen Huang kommen immer neue pikante Details ans Licht.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/nvidia-pwc-jensen-huang-wirtschaftspruefer-chipindustrie-li.3594827",
-   "published": "2026-12-16T10:42:44+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
    "paywall": true
   }
  ]
