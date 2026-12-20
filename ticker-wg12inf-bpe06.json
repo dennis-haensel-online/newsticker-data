@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-20T14:58:09.346386+00:00",
+ "updated": "2026-12-20T19:02:53.054797+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Kanada, Schweiz, Australien - Neue Welle von Cyberangriffen: Hunderttausende sensbible Daten erbeutet",
+   "summary": "In der Schweiz haben Kriminelle offenbar die Daten von tausenden Polizisten, Richtern und anderen Staatsbediensteten abgegriffen. Auch aus Australien und Kanada wurden neue Cyberangriffe gemeldet.",
+   "link": "https://www.deutschlandfunk.de/neue-welle-von-cyberangriffen-hunderttausende-sensbible-daten-erbeutet-100.html",
+   "published": "2026-12-20T18:57:04+00:00",
+   "first_seen": "2026-12-20T19:02:53.054797+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Einbruch: Bericht: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
+   "summary": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
+   "published": "2026-12-20T17:53:27+00:00",
+   "first_seen": "2026-12-20T19:02:53.054797+00:00",
+   "paywall": true
+  },
   {
    "label": "SPIEGEL",
    "title": "Frankreich: Cyberangriff auf Crédit Mutuel Arkéa – 220 Millionen Euro Beute",
@@ -100,15 +118,6 @@
    "published": "2026-12-16T15:43:13+00:00",
    "first_seen": "2026-12-16T21:32:43.633375+00:00",
    "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "EU-Arbeitsrecht: Pläne für KI im Job erzürnen Arbeitgeber und Gewerkschaften",
-   "summary": "Brüssel will Kündigungen per KI verbieten und das Recht auf Offline-Zeit stärken. Doch Gewerkschaften fürchten auch zusätzliche KI-Überwachung. mehr...",
-   "link": "https://taz.de/EU-Arbeitsrecht/!6238976/",
-   "published": "2026-12-16T14:44:00+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": false
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "wg13iw-bpe22",
- "updated": "2026-12-20T14:58:09.346386+00:00",
+ "updated": "2026-12-20T19:02:53.054797+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -291,6 +291,15 @@
    "paywall": true
   },
   {
+   "label": "tagesschau",
+   "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
+   "summary": "Jahrelang wurde verhandelt, im Januar gab es die Einigung, nun steht die Unterschrift auf dem Papier: Die EU und Indien unterzeichneten ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
+   "link": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
+   "published": "2026-12-16T16:07:31+00:00",
+   "first_seen": "2026-12-20T19:02:53.054797+00:00",
+   "paywall": false
+  },
+  {
    "label": "SPIEGEL",
    "title": "EU und Indien unterzeichnen Abkommen für riesige Freihandelszone",
    "summary": "Die Europäische Union und Indien treiben ihr Freihandelsabkommen voran. Die laut Premier Modi »Mutter aller Deals« birgt Chancen für die deutsche Auto- und Pharmaindustrie. Doch es bleiben Hürden.",
@@ -300,30 +309,12 @@
    "paywall": false
   },
   {
-   "label": "WiWo",
-   "title": "Freihandelsabkommen: EU-Parlament gibt grünes Licht zu Handelsdeal mit Indonesien",
-   "summary": "Die EU und Indonesien wollen Zölle abbauen und Lieferketten verlässlicher machen. Wann könnten entsprechende Vereinbarungen angewendet werden?",
-   "link": "https://www.wiwo.de/politik/ausland/freihandelsabkommen-eu-parlament-stimmt-fuer-handelsdeal-mit-indonesien/100278330.html",
-   "published": "2026-12-16T14:16:33+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Munich Economic Debates: Was hat die AfD so erfolgreich gemacht?",
-   "summary": "Lässt sich der Sieg der Rechtsextremen in Sachsen-Anhalt mit der Angst vor zu viel Migration begründen? Oder waren Sorgen um die Lebenshaltungskosten ausschlaggebend? Clemens Fuest, der Chef des Ifo-Instituts, erklärt, was die Wissenschaft…",
-   "link": "https://www.sueddeutsche.de/wirtschaft/afd-sachsen-anhalt-clemens-fuest-ifo-wirtschaft-li.3597098",
-   "published": "2026-12-16T12:52:51+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Wirtschaftspartnerschaft - EU und Indien unterzeichnen Handelsabkommen",
-   "summary": "Nach jahrelangen Verhandlungen unterzeichnen Vertreter der EU und ​Indiens heute in Brüssel ein umfassendes Handelsabkommen. Durch die Vereinbarung sollen zahlreiche Zölle gesenkt oder ganz abgeschafft werden.",
-   "link": "https://www.deutschlandfunk.de/eu-und-indien-unterzeichnen-handelsabkommen-102.html",
-   "published": "2026-12-16T12:47:11+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
+   "label": "tagesschau",
+   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "summary": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+   "published": "2026-12-16T15:27:13+00:00",
+   "first_seen": "2026-12-20T19:02:53.054797+00:00",
    "paywall": false
   }
  ]

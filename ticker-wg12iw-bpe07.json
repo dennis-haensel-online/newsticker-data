@@ -1,7 +1,16 @@
 {
  "id": "wg12iw-bpe07",
- "updated": "2026-12-20T14:58:09.346386+00:00",
+ "updated": "2026-12-20T19:02:53.054797+00:00",
  "items": [
+  {
+   "label": "SZ",
+   "title": "Deutz-Chef Sebastian Schulte: „Der Dieselmotor ist nicht die Zukunft“",
+   "summary": "Deutz-Chef Sebastian Schulte hat dem traditionsreichen Motorenbauer eine Rüstungssparte verpasst. Im Gespräch erklärt der Manager, wieso auch Elektrofahrzeuge übers Schlachtfeld summen und warum die AfD dem Standort schadet.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/deutz-schulte-afd-ukraine-diesel-li.3583136",
+   "published": "2026-12-20T14:58:42+00:00",
+   "first_seen": "2026-12-20T19:02:53.054797+00:00",
+   "paywall": true
+  },
   {
    "label": "tagesschau",
    "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
@@ -588,6 +597,15 @@
    "paywall": true
   },
   {
+   "label": "tagesschau",
+   "title": "Was beinhaltet das Freihandelsabkommen der EU mit Indien?",
+   "summary": "Jahrelang wurde verhandelt, im Januar gab es die Einigung, nun steht die Unterschrift auf dem Papier: Die EU und Indien unterzeichneten ein Freihandelsabkommen. Was regelt es? Und wie eng sind die gegenseitigen Handelsbeziehungen bislang?",
+   "link": "https://www.tagesschau.de/wirtschaft/eu-indien-freihandelsabkommen-102.html",
+   "published": "2026-12-16T16:07:31+00:00",
+   "first_seen": "2026-12-20T19:02:53.054797+00:00",
+   "paywall": false
+  },
+  {
    "label": "SPIEGEL",
    "title": "EU und Indien unterzeichnen Abkommen für riesige Freihandelszone",
    "summary": "Die Europäische Union und Indien treiben ihr Freihandelsabkommen voran. Die laut Premier Modi »Mutter aller Deals« birgt Chancen für die deutsche Auto- und Pharmaindustrie. Doch es bleiben Hürden.",
@@ -597,22 +615,13 @@
    "paywall": false
   },
   {
-   "label": "WiWo",
-   "title": "Freihandelsabkommen: EU-Parlament gibt grünes Licht zu Handelsdeal mit Indonesien",
-   "summary": "Die EU und Indonesien wollen Zölle abbauen und Lieferketten verlässlicher machen. Wann könnten entsprechende Vereinbarungen angewendet werden?",
-   "link": "https://www.wiwo.de/politik/ausland/freihandelsabkommen-eu-parlament-stimmt-fuer-handelsdeal-mit-indonesien/100278330.html",
-   "published": "2026-12-16T14:16:33+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Volkswagenkonzern: Grünes Licht für US-Werk von Audi – Hoffnung hierzulande",
-   "summary": "Als der Audi-Chef im US-Wahlkampf mit Trump ein Werk ankündigt, wird er heftig kritisiert. Nun hat VW die Pläne gebilligt. Auch für die bedrohten Standorte in Deutschland gibt es neue Signale.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/volkswagenkonzern-gruenes-licht-fuer-us-werk-von-audi-hoffnung-hierzulande/100278283.html",
-   "published": "2026-12-16T13:59:16+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": true
+   "label": "tagesschau",
+   "title": "EU und Indien unterzeichnen Freihandelsabkommen",
+   "summary": "Die EU und Indien haben das Abkommen für die größte Freihandelszone der Welt unterzeichnet. Deutsche Unternehmen erhoffen sich nun deutlich mehr Aufträge. Doch der indische Markt ist umkämpft. Von Tobias Faißt.",
+   "link": "https://www.tagesschau.de/wirtschaft/weltwirtschaft/freihandelsabkommen-indien-auswirkungen-deutschland-100.html",
+   "published": "2026-12-16T15:27:13+00:00",
+   "first_seen": "2026-12-20T19:02:53.054797+00:00",
+   "paywall": false
   }
  ]
 }
