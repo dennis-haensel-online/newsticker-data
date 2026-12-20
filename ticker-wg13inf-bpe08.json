@@ -1,7 +1,43 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-20T02:52:38.881708+00:00",
+ "updated": "2026-12-20T08:52:47.990567+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Cybersicherheit - Australien meldet Hackerangriff auf Innenministerium",
+   "summary": "Das australische Innenministerium ist Ziel eines Hackerangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/australien-meldet-hackerangriff-auf-innenministerium-100.html",
+   "published": "2026-12-20T08:51:23+00:00",
+   "first_seen": "2026-12-20T08:52:47.990567+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Medienbericht - KI soll offenbar einige Aufgaben von Fluglotsen in USA übernehmen",
+   "summary": "Die US-Luftfahrtbehörde FAA will offenbar einige Fluglotsen-Aufgaben von Künstlicher Intelligenz ausführen lassen. Die Bestrebungen von FAA-Chef Bryan Bedford befänden sich in einem frühen Stadium, berichtete die \"New York Times\" unter…",
+   "link": "https://www.deutschlandfunk.de/ki-soll-offenbar-einige-aufgaben-von-fluglotsen-in-usa-uebernehmen-102.html",
+   "published": "2026-12-20T08:51:23+00:00",
+   "first_seen": "2026-12-20T08:52:47.990567+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Deutschland gründet: Was steckt hinter dem Startup-Boom?",
+   "summary": "Während Industriekonzerne Stellen streichen, gibt es einen Gründungsrekord bei Startups in Deutschland. Einer der Treiber: Künstliche Intelligenz. Wo die Probleme stecken.",
+   "link": "https://www.zdfheute.de/wirtschaft/startup-gruendung-deutschland-kuenstliche-intelligenz-fachkraeftemangel-100.html",
+   "published": "2026-12-20T06:18:00+00:00",
+   "first_seen": "2026-12-20T08:52:47.990567+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Fotos und Musik auf Social Media: Was erlaubt ist",
+   "summary": "Das Foto vom Weihnachtsmarkt oder der Bescherung - die passende Musik verleiht jedem Post die besondere Note. Doch was sagt das Urheberrecht zum Einsatz von Musik unter Videos?",
+   "link": "https://www.zdfheute.de/ratgeber/instagram-musik-social-media-urheberrecht-gema-100.html",
+   "published": "2026-12-20T05:22:00+00:00",
+   "first_seen": "2026-12-20T08:52:47.990567+00:00",
+   "paywall": false
+  },
   {
    "label": "ZDF",
    "title": "Chinas Rechenzentren-Boom",
@@ -710,33 +746,6 @@
    "summary": "Der Chiphersteller STMicroelectronics liefert Amazon Laser-Chips für KI-Rechenzentren. Dafür baut der Konzern seine Fertigung in Frankreich aus.",
    "link": "https://www.wiwo.de/unternehmen/it/ki-stmicroelectronics-schliesst-milliarden-deal-ueber-laser-chips-mit-amazon/100278205.html",
    "published": "2026-12-16T11:03:00+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Ifo-Prognose sieht vor allem für Sachsen schwierige Zeiten",
-   "summary": "Die strukturellen Unterschiede zwischen der Wirtschaft in Ost und West bleiben. Rüstungsausgaben, KI-Boom und gestiegener Export entfalten im Osten nur eine geringe Wirkung.",
-   "link": "https://www.zdfheute.de/wirtschaft/ostdeutschland-wirtschaft-wachstum-prognose-ifo-100.html",
-   "published": "2026-12-16T10:04:00+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: KI-Agent oder Vermögensverwaltung: Wo Ihr Geld besser aufgehoben ist",
-   "summary": "Das Handelsblatt hat einen Agenten programmiert, der investiert. Seit einem Monat konkurriert er mit einer Vermögensverwaltung. Wer legt das Geld besser an?",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/vermoegen-ki-oder-menschlicher-berater-wer-ihr-geld-besser-investiert/100272647.html",
-   "published": "2026-12-16T09:25:00+00:00",
-   "first_seen": "2026-12-16T12:59:24.000602+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI und Bewusstsein: „Ein Charakter bildet sich wie bei einem Kind“",
-   "summary": "Der Pfarrer Brendan McGuire half dabei, der KI Claude eine „Verfassung“ zu geben. Ist sie für ihn also mehr als eine Maschine? Er sagt: Anthropic baut etwas auf, das dort niemand ganz versteht.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-was-ein-katholischer-mit-anthropic-zu-tun-hat/100275800.html",
-   "published": "2026-12-16T09:23:00+00:00",
    "first_seen": "2026-12-16T12:59:24.000602+00:00",
    "paywall": true
   }
