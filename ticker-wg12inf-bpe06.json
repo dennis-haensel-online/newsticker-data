@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-20T22:57:33.008066+00:00",
+ "updated": "2026-12-21T01:47:53.392048+00:00",
  "items": [
+  {
+   "label": "SPIEGEL",
+   "title": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer",
+   "summary": "Kaum ein Tag ohne neuen Hack: Auch bei Eurostar sind Informationen von Kundinnen und Kunden abhandengekommen. Das Bahnunternehmen rät Betroffenen zu konkreten Schritten.",
+   "link": "https://www.spiegel.de/wirtschaft/eurostar-bahnunternehmen-meldet-datenleck-bei-zulieferer-a-0ab2ba53-62cb-4d6a-8da2-17e5727ec878#ref=rss",
+   "published": "2026-12-21T01:05:00+00:00",
+   "first_seen": "2026-12-21T01:47:53.392048+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Kanada, Schweiz, Australien - Neue Welle von Cyberangriffen: Hunderttausende sensbible Daten erbeutet",
+   "summary": "In der Schweiz haben Kriminelle offenbar die Daten von tausenden Polizisten, Richtern und anderen Staatsbediensteten abgegriffen. Auch aus Australien und Kanada wurden neue Cyberangriffe gemeldet.",
+   "link": "https://www.deutschlandfunk.de/neue-welle-von-cyberangriffen-hunderttausende-sensbible-daten-erbeutet-102.html",
+   "published": "2026-12-21T00:33:35+00:00",
+   "first_seen": "2026-12-21T01:47:53.392048+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Kanada, Schweiz, Australien - Neue Welle von Cyberangriffen: Hunderttausende sensbible Daten erbeutet",
@@ -109,15 +127,6 @@
    "published": "2026-12-17T04:00:00+00:00",
    "first_seen": "2026-12-17T08:07:02.331361+00:00",
    "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Berliner Fintech: Kontist bekommt nach Cyberangriff Probleme nicht in den Griff – Kunden drohen mit Kündigung",
-   "summary": "Zahlreiche Kunden des Fintechs Kontist können noch immer keine Überweisungen tätigen. Der Ärger über Umgang und Kommunikation nach dem Cyberangriff wächst. Was Betroffene tun sollten.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-kontist-bekommt-probleme-nicht-geloest-kunden-verlieren-geduld/100278073.html",
-   "published": "2026-12-16T15:43:13+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": true
   }
  ]
 }

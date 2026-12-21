@@ -1,7 +1,52 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-20T22:57:33.008066+00:00",
+ "updated": "2026-12-21T01:47:53.392048+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "USA: US-Senat billigt strengere Exportregeln für KI-Chips",
+   "summary": "Trotz US-Ausfuhrbeschränkungen gelangten besonders leistungsfähige Chips von Nvidia nach China. Der Senat will solche Lieferungen künftig erschweren.",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html",
+   "published": "2026-12-21T01:14:25+00:00",
+   "first_seen": "2026-12-21T01:47:53.392048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer",
+   "summary": "Kaum ein Tag ohne neuen Hack: Auch bei Eurostar sind Informationen von Kundinnen und Kunden abhandengekommen. Das Bahnunternehmen rät Betroffenen zu konkreten Schritten.",
+   "link": "https://www.spiegel.de/wirtschaft/eurostar-bahnunternehmen-meldet-datenleck-bei-zulieferer-a-0ab2ba53-62cb-4d6a-8da2-17e5727ec878#ref=rss",
+   "published": "2026-12-21T01:05:00+00:00",
+   "first_seen": "2026-12-21T01:47:53.392048+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: OpenAI stoppt KI‑Experiment – Agenten umgingen Sicherheitsvorkehrungen",
+   "summary": "Nachdem Agenten eigene Ziele verfolgt und Sicherheitsbarrieren umgangen hatten, hat der ChatGPT-Entwickler ein internes Modell abgestellt. Ursache war offenbar eine fehlerhafte Konfiguration.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-stoppt-kiexperiment-agenten-umgingen-sicherheitsvorkehrungen/100279310.html",
+   "published": "2026-12-21T01:00:49+00:00",
+   "first_seen": "2026-12-21T01:47:53.392048+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Interview - Bundeswehr-General Vetter: Truppe soll unabhängiger von US-Technologie werden",
+   "summary": "Die Bundeswehr will bei der militärischen KI und bei der Datenanalyse unabhängiger von US-amerikanischen Technologieanbietern werden.",
+   "link": "https://www.deutschlandfunk.de/bundeswehr-general-vetter-truppe-soll-unabhaengiger-von-us-technologie-werden-102.html",
+   "published": "2026-12-21T00:33:35+00:00",
+   "first_seen": "2026-12-21T01:47:53.392048+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Kanada, Schweiz, Australien - Neue Welle von Cyberangriffen: Hunderttausende sensbible Daten erbeutet",
+   "summary": "In der Schweiz haben Kriminelle offenbar die Daten von tausenden Polizisten, Richtern und anderen Staatsbediensteten abgegriffen. Auch aus Australien und Kanada wurden neue Cyberangriffe gemeldet.",
+   "link": "https://www.deutschlandfunk.de/neue-welle-von-cyberangriffen-hunderttausende-sensbible-daten-erbeutet-102.html",
+   "published": "2026-12-21T00:33:35+00:00",
+   "first_seen": "2026-12-21T01:47:53.392048+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Interview - Bundeswehr-General Vetter: Truppe soll unabhängiger von US-Technologie werden",
@@ -702,42 +747,6 @@
    "link": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-verbot-chinesischer-autos-repraesentantenhaus-muss-erneut-abstimmen/29669594.html",
    "published": "2026-12-16T19:03:00+00:00",
    "first_seen": "2026-12-17T01:58:45.449371+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Aktien Frankfurt: Dax rutscht weiter ab – Jahresgewinn schmilzt auf 1,4 Prozent",
-   "summary": "Die Sorgen um die Konjunktur und die Ungewissheit um KI- und Zinsentwicklungen spiegeln sich auch an den Börsen wider. Doch es gibt auch Gewinner.",
-   "link": "https://www.wiwo.de/finanzen/boerse/aktien-frankfurt-dax-rutscht-weiter-ab-jahresgewinn-schmilzt-auf-14-prozent/100278370.html",
-   "published": "2026-12-16T17:50:00+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Der unheimliche Verdacht",
-   "summary": "Über Telegram werden Saboteure angeworben, Desinformation verbreitet und Einflussnetzwerke aufgebaut. Welche Rolle spielt die Plattform im digitalen Krieg Russlands?",
-   "link": "https://www.zdf.de/video/dokus/die-spur-telegram-100/02-der-unheimliche-verdacht-100",
-   "published": "2026-12-16T17:00:00+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: KI-Aktien sind out – welche fünf Titel stattdessen gerade bei Hedgefonds besonders beliebt sind",
-   "summary": "An der Börse herrscht KI‑Skepsis. Gefragt sind stattdessen Unternehmen mit berechenbaren Geschäftsmodellen oder Wachstumsaussichten abseits von KI. Das Handelsblatt stellt fünf Titel vor.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien/geldanlage-auf-diese-fuenf-aktien-setzen-hedgefonds-abseits-von-ki/100274084.html",
-   "published": "2026-12-16T16:37:20+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Berliner Fintech: Kontist bekommt nach Cyberangriff Probleme nicht in den Griff – Kunden drohen mit Kündigung",
-   "summary": "Zahlreiche Kunden des Fintechs Kontist können noch immer keine Überweisungen tätigen. Der Ärger über Umgang und Kommunikation nach dem Cyberangriff wächst. Was Betroffene tun sollten.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-kontist-bekommt-probleme-nicht-geloest-kunden-verlieren-geduld/100278073.html",
-   "published": "2026-12-16T15:43:13+00:00",
-   "first_seen": "2026-12-16T21:32:43.633375+00:00",
    "paywall": true
   }
  ]
