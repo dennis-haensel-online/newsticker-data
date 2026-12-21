@@ -1,7 +1,25 @@
 {
  "id": "wg12iw-bpe18",
- "updated": "2026-12-21T01:47:53.392048+00:00",
+ "updated": "2026-12-21T08:06:10.974576+00:00",
  "items": [
+  {
+   "label": "tagesschau",
+   "title": "Marktbericht: Letzte Chance für DAX-Endspurt",
+   "summary": "Dank starker US-Börsen dürfte der DAX seine Erholung zu Wochenbeginn zunächst fortsetzen. Doch wie nachhaltig die Gewinne sind, wird sich zeigen. Denn am Mittwoch stehen neue US-Inflationsdaten an.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-boerse-dax-dow-jones-aktien-100.html",
+   "published": "2026-12-21T06:18:06+00:00",
+   "first_seen": "2026-12-21T08:06:10.974576+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Nikkei, Yen, Hang Seng: Asiens Börsen folgen Wall Street ins Plus – Zinssorgen bleiben",
+   "summary": "Asiens Börsen ziehen nach der Wall-Street-Erholung zum Ende der Vorwoche an. Doch US-Inflationsdaten könnten die Zinssorgen neu anfachen – und neue Exportbeschränkungen beschäftigen Anleger.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-yen-hang-seng-asiens-boersen-folgen-wall-street-ins-plus-zinssorgen-bleiben/100279325.html",
+   "published": "2026-12-21T04:07:12+00:00",
+   "first_seen": "2026-12-21T08:06:10.974576+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Handelsblatt-Adventskalender: Wie hoch wird die Inflationsrate in Deutschland 2027 im Jahresdurchschnitt liegen?",
@@ -387,24 +405,6 @@
    "link": "https://www.handelsblatt.com/finanzen/geldpolitik/ezb-hebt-christine-lagarde-die-zinsen-vor-ihrem-abschied-weiter-an/100274425.html",
    "published": "2026-12-17T03:04:01+00:00",
    "first_seen": "2026-12-17T08:07:02.331361+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Geldpolitik - Hohe Inflation: EZB steht vor dritter Zinserhöhung 2026",
-   "summary": "Die Europäische Zentralbank entscheidet heute, ob sie angesichts der steigenden Verbraucherpreise zum dritten Mal in diesem Jahr die Leitzinsen erhöht.",
-   "link": "https://www.deutschlandfunk.de/hohe-inflation-ezb-steht-vor-dritter-zinserhoehung-100.html",
-   "published": "2026-12-17T01:43:25+00:00",
-   "first_seen": "2026-12-17T01:58:45.449371+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Hohe Inflation im Euroraum: Pablo Hernández de Cos übernimmt die EZB in schwieriger Zeit",
-   "summary": "Erstmals seit Gründung der Europäischen Zentralbank 1998 stellt Spanien den Präsidenten. Pablo Hernández de Cos rückt inmitten hoher Inflation und Sorgen um Frankreich an die Spitze. Wofür steht er?",
-   "link": "https://www.handelsblatt.com/politik/deutschland/hohe-inflation-im-euroraum-pablo-hernandez-de-cos-uebernimmt-die-ezb-in-schwieriger-zeit/100278448.html",
-   "published": "2026-12-16T23:30:06+00:00",
-   "first_seen": "2026-12-17T01:58:45.449371+00:00",
    "paywall": true
   }
  ]
