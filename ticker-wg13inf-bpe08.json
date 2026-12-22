@@ -1,6 +1,6 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-22T08:12:35.104989+00:00",
+ "updated": "2026-12-22T16:19:51.699672+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -18,6 +18,159 @@
    "link": "https://www.wiwo.de/unternehmen/it/sebastian-kurz-was-hat-der-ex-kanzler-mit-seiner-ki-firma-in-tel-aviv-vor/100267544.html",
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Today: USA wollen Export von KI-Chips nach China verbieten – was das für Europa heißt",
+   "summary": "Wer bei Washingtons Vorhaben nicht mitzieht, riskiert Handelssperren. Chip-Experte Martin Geißler erklärt, welche Folgen das für ASML, Zeiss und Trumpf hat.",
+   "link": "https://www.handelsblatt.com/audio/today/today-usa-beschraenken-chip-exporte-was-das-fuer-europa-heisst/100279800.html",
+   "published": "2026-12-22T16:16:46+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Hongkong, Mexiko, Pakistan - Unser Blick in Medien weltweit am 22.12.2026",
+   "summary": "In Hongkong müssen wegen drohender Hackerangriffe viele IT-Mitarbeiter von Finanzfirmen auf Urlaub während der Feiertage verzichten. In Mexiko sind die Überreste von 13 mutmaßlichen Drogenkartell-Opfern gefunden worden. In Pakistan warnt…",
+   "link": "https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-22-12-100.html",
+   "published": "2026-12-22T16:11:20+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Nach OpenAI-Versuch - Experten fordern stärkere Regulierung der KI-Branche",
+   "summary": "KI-Agenten von OpenAI sollen sich bei einem Versuch erneut selbstständig gemacht und eigene Ziele verfolgt haben. Seitdem wird wieder über die Frage debattiert, ob der Mensch die Kontrolle verliert. Experten sehen die aktuellen Probleme…",
+   "link": "https://www.deutschlandfunk.de/experten-fordern-staerkere-regulierung-der-ki-branche-100.html",
+   "published": "2026-12-22T16:11:20+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Wall Street: Chip-Schock aus Washington – Nvidia, AMD und Micron unter Druck",
+   "summary": "Eine politische Entscheidung lässt die Wall Street kurz vor Weihnachten nicht zur Ruhe kommen. Warum jetzt schon wieder KI-Aktien im Fokus stehen, erläutert Börsenexperte Markus Koch.",
+   "link": "https://www.handelsblatt.com/audio/wall-street/wall-street-chip-schock-aus-washington-nvidia-amd-und-micron-unter-druck/100279801.html",
+   "published": "2026-12-22T15:58:00+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Industrie-Roboter: Das planen die drei deutschen Robotik-Einhörner für 2027",
+   "summary": "Mehr Auslieferungen, mehr Kunden, mehr USA: Agile Robots, Neura Robotics und Robco wollen sich im Markt bewähren. Das Potenzial ist einer neuen Umfrage zufolge riesig.",
+   "link": "https://www.handelsblatt.com/technik/ki/roboter-das-planen-die-drei-deutschen-robotik-einhoerner-fuer-2027/100274881.html",
+   "published": "2026-12-22T15:29:22+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Sorge vor Hackern: IT-Dienste gehen über Feiertage vom Netz",
+   "summary": "KI-gestützte Cyberangriffe nehmen weiter rasant zu. Über die Feiertage sind IT-Abteilungen besonders verwundbar. Einige Organisationen kündigen deshalb radikale Schritte an.",
+   "link": "https://www.zdfheute.de/panorama/it-sicherheit-angriff-weihnachten-offline-100.html",
+   "published": "2026-12-22T15:08:00+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-Taskforce: Trumps KI‑Taskforce verspricht, Amerikaner zu schützen",
+   "summary": "Der Druck auf die US-Regierung wächst, KI stärker zu regulieren. Donald Trumps KI-Taskforce verspricht mehr Schutz vor KI-Risiken, warnt aber zugleich vor zu strengen Regeln.",
+   "link": "https://www.wiwo.de/politik/ausland/ki-taskforce-wie-donald-trumps-kitaskforce-amerikaner-schuetzen-will/100279787.html",
+   "published": "2026-12-22T15:02:48+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-Spezialist Pigment: Diese Milliardenwette soll verhindern, dass SAP wichtige Budgets verliert",
+   "summary": "SAP greift nach der KI-Planungssoftware von Pigment. Der Zukauf wäre die größte Übernahme seit 2019. Er soll eine Lücke schließen – und birgt Reibungspotenzial.",
+   "link": "https://www.wiwo.de/unternehmen/it/sap-will-pigment-kaufen-was-steckt-hinter-dem-milliarden-deal/100279743.html",
+   "published": "2026-12-22T14:27:57+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "USA: Einwanderungsbehörde ICE setzt verstärkt auf Überwachung",
+   "summary": "Laut einer Reuters-Auswertung gibt die US-Einwanderungsbehörde ICE Hunderte Millionen Dollar für Daten, Überwachungswerkzeuge und Ermittlungsanalysten aus. Was das in der Praxis bedeuten kann, schildert Investigativreporterin Cooke an…",
+   "link": "https://www.handelsblatt.com/video/politik/usa-einwanderungsbehoerde-ice-setzt-verstaerkt-auf-ueberwachung/100279784.html",
+   "published": "2026-12-22T14:09:01+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Gesetzespaket: US-Kongress billigt Beschränkungen für Chipzugang von China",
+   "summary": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch. Aus China und Europa gibt es Kritik.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/gesetzespaket-us-kongress-billigt-beschraenkungen-fuer-chipzugang-von-china/100279596.html",
+   "published": "2026-12-22T14:02:49+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Newsblog USA +++: US-Abgeordneter will Trumps Einnahmen durch G20-Gipfel prüfen",
+   "summary": "Trumps KI-Taskforce räumt Risiken durch KI ein +++ Trumps Bibliotheken-Pläne: Rotes Kreuz besorgt wegen Gebäudeverkaufs +++ US-Militär hält Manöver nahe Kuba ab – Spannungen nehmen zu +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/usa-us-abgeordneter-will-trumps-einnahmen-durch-g20-gipfel-pruefen/29669594.html",
+   "published": "2026-12-22T13:53:00+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cybersicherheit: Ikea, Flaconi, Patagonia: Datenleck bei Dienstleister legt Kundendaten offen",
+   "summary": "Aufgrund einer Sicherheitsschwachstelle bei einem Dienstleister wurden Kundendaten vieler großer Unternehmen offengelegt. Die Liste betroffener Konzerne wird immer länger.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/cybersicherheit-datenleck-bei-dienstleister-kundendaten-betroffen/100279763.html",
+   "published": "2026-12-22T13:15:48+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Software: Milliardendeal: SAP will französischen KI-Spezialisten Pigment übernehmen",
+   "summary": "Eine Prognose in Sekunden statt Tagen: SAP will mit einer Übernahme seine Planungssoftware fürs KI-Zeitalter rüsten. Es dürfte der größte Zukauf seit Jahren werden.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/software-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html",
+   "published": "2026-12-22T12:43:44+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
+   "summary": "Pigment bietet KI-Simulationen zur Unternehmensplanung an. Zu seinen Kunden zählen große Firmen wie Anthropic. 2027 könnte SAP das französische Start-up übernehmen.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/sap-pigment-uebernahme-ki-unternehmensplanung",
+   "published": "2026-12-22T11:59:02+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: „Wer nur auf mehr Effizienz setzt, wird austauschbar“",
+   "summary": "Sie spart täglich drei Stunden Arbeitszeit mit KI, sagt die Multi-Aufsichtsrätin und Professorin Yasmin Weiß. Für den Arbeitsmarkt der Zukunft hat sie eine Erfolgsformel erfunden.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-wer-nur-auf-mehr-effizienz-setzt-wird-austauschbar/100250168.html",
+   "published": "2026-12-22T10:58:00+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: So verschaffen sich Führungskräfte im mittleren Management einen Wettbewerbsvorteil",
+   "summary": "Je höher der Posten, desto größer die Erwartung an KI-Kompetenz. Ein Top-Headhunter verrät exklusiv, mit welchen Fragen er sie prüft – und wann er Bewerber sofort aussortiert.",
+   "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-so-testen-headhunter-ihre-ki-kompetenz/100240522.html",
+   "published": "2026-12-22T10:57:00+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "USA: US-Kongress erschwert Chiplieferungen nach China",
+   "summary": "Die amerikanischen Gesetzgeber wollen leistungsstarke KI-Chips aus den USA von China fernhalten. Doch von den neuen Regeln könnten teilweise auch europäische Zulieferer betroffen sein.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/us-kongress-china-ki-chips-nvidia-asml-li.3600138",
+   "published": "2026-12-22T10:54:42+00:00",
+   "first_seen": "2026-12-22T16:19:51.699672+00:00",
    "paywall": true
   },
   {
@@ -748,159 +901,6 @@
    "published": "2026-12-19T09:57:20+00:00",
    "first_seen": "2026-12-19T13:42:56.672233+00:00",
    "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: US-Luftfahrtbehörde will Aufgaben von Fluglotsen an KI übertragen",
-   "summary": "In den USA soll KI womöglich Teile der Arbeit von Fluglotsen übernehmen. Demokratische Abgeordnete haben Sicherheitsbedenken.",
-   "link": "https://www.wiwo.de/politik/ausland/kuenstliche-intelligenz-us-luftfahrtbehoerde-will-aufgaben-von-fluglotsen-an-ki-uebertragen/100279132.html",
-   "published": "2026-12-19T09:55:12+00:00",
-   "first_seen": "2026-12-19T13:42:56.672233+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Anthropic schränkt den Einsatz von Claude in der Forschung zum KI-Training ein",
-   "summary": "Anthropic sperrt sein nächstes KI-Modell für Fragen zur ersten Trainingsphase. Damit will das Unternehmen verhindern, dass sich KI schneller entwickelt, als sie sich kontrollieren lässt.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-schraenkt-ki-forschung-mit-sprachmodell-claude-ein/100279133.html",
-   "published": "2026-12-19T09:48:13+00:00",
-   "first_seen": "2026-12-19T13:42:56.672233+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Flugsicherung: US-Luftfahrtbehörde will wohl Aufgaben von Fluglotsen an KI übertragen",
-   "summary": "Die US-Luftfahrtbehörde plant laut einem Bericht, Flugzeuge in großer Höhe von KI dirigieren zu lassen. Die Behörde betont, dass die Technik Fluglotsen unterstützen, aber nicht ersetzen soll.",
-   "link": "https://www.handelsblatt.com/politik/international/luftfahrt-us-luftfahrtbehoerde-will-aufgaben-von-fluglotsen-an-ki-uebertragen/100279129.html",
-   "published": "2026-12-19T08:52:43+00:00",
-   "first_seen": "2026-12-19T13:42:56.672233+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: Anthropic schränkt KI-Forschung mit Sprachmodell Claude ein",
-   "summary": "Der Konzern sperrt sein Modell Claude für die Pretraining-Forschung. Anthropic will die Entwicklung großer Sprachmodelle besser kontrollieren.",
-   "link": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-anthropic-schraenkt-ki-forschung-mit-sprachmodell-claude-ein/100279126.html",
-   "published": "2026-12-19T08:43:51+00:00",
-   "first_seen": "2026-12-19T13:42:56.672233+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Griechenland: Das große Comeback nach dem Finanzcrash",
-   "summary": "Das einst hoch verschuldete Griechenland hat mit Wirtschaftsreformen und einer Digitalisierung der Verwaltung seine Krise überwunden. Was kann Deutschland daraus lernen?",
-   "link": "https://www.spiegel.de/wirtschaft/griechenland-das-grosse-comeback-nach-dem-finanzcrash-a-b474bdea-6a08-4e61-a95d-03f5e6585718#ref=rss",
-   "published": "2026-12-19T08:34:00+00:00",
-   "first_seen": "2026-12-19T13:42:56.672233+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Gesundheitspolitik - Stärkere Digitalisierung und datengetriebene Prävention: Linnemann (CDU) will 2027 Krankenkassenreform durchsetzen",
-   "summary": "Bundesgesundheitsminister Linnemann will im kommenden Jahr eine Reform der Krankenkassen durchsetzen.",
-   "link": "https://www.deutschlandfunk.de/staerkere-digitalisierung-und-datengetriebene-praevention-linnemann-cdu-will-2027-krankenkassenrefor-100.html",
-   "published": "2026-12-19T07:07:37+00:00",
-   "first_seen": "2026-12-19T07:13:40.104531+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Bücher: Zehn Wirtschaftsbücher, die Sie über Weihnachten weiterbringen",
-   "summary": "KI, Geopolitik und die Spaltung der westlichen Gesellschaften: Die Probleme der Zeit spiegeln sich in den besten Neuerscheinungen des Jahres wider. Für Optimismus gibt es zwei Romantipps.",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/buecher-zehn-wirtschaftsbuecher-die-sie-ueber-weihnachten-weiterbringen/100277362.html",
-   "published": "2026-12-19T05:42:00+00:00",
-   "first_seen": "2026-12-19T07:13:40.104531+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Nvidia – KI-Chips: USA setzen 47 Firmen auf Sanktionsliste",
-   "summary": "Jensen Huangs Affären warfen nicht nur Fragen beim Chipriesen Nvidia auf. Es geht auch um Sicherheitsinteressen der Vereinigten Staaten. Der unter Druck stehende Handelsminister Lutnick erweitert nun eine schwarze Liste.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/nvidia-ki-chips-usa-setzen-47-firmen-auf-sanktionsliste-a-f017d8e7-e7fc-46c5-9277-085c2373f796#ref=rss",
-   "published": "2026-12-18T21:15:00+00:00",
-   "first_seen": "2026-12-18T22:32:34.230181+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Boehringer: Digitaler Zwilling statt Placebo-Patienten: Der Pharmariese Boehringer will zum KI-Vorreiter werden",
-   "summary": "Der IT-Chef von Boehringer Ingelheim erklärt seine KI‑Strategie. Microsoft sieht er langfristig als potenziellen Konkurrenten in der Wirkstoffforschung – und kooperiert dennoch.",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/boehringer-so-will-deutschlands-groesster-pharmakonzern-ki-vorreiter-werden/100277859.html",
-   "published": "2026-12-18T14:43:44+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Nvidia: „Wenn KI-Unternehmen nicht kontrolliert werden, ist das das Ende des liberalen Kapitalismus“",
-   "summary": "Der Fall Nvidia ist für den ehemaligen Vorstand der Deutschen Börse mehr als ein Unternehmensskandal. Volker Potthoff wirft Investoren und Verwaltungsrat des Tech-Riesen Versagen vor: Sie würden ihre Kontrollfunktion dem Hype unterordnen.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/nvidia-corporate-governance-volker-potthoff-interview-jensen-huang-li.3594936",
-   "published": "2026-12-18T14:14:03+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Sleep-Tech: Sie wärmt, sie misst, sie weckt: Muss das eine Matratze können?",
-   "summary": "Wenn die Tech-Industrie versucht, mit Schlaf Geld zu verdienen, kommt eine Matratzenauflage mit Wärmepumpe und KI für 3000 Euro heraus. Ist das Luxus oder Wahnsinn? Beides.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/sleep-tech-eight-sleep-pod-6-schlafoptimierung-matratzenauflage-li.3592043",
-   "published": "2026-12-18T14:13:42+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Arbeitsmarkt: Was sollten junge Menschen im KI-Zeitalter studieren?",
-   "summary": "Weniger Stellen, viel Frust: Junge Akademiker in den USA und Deutschland müssen sich auf einem unsicheren Jobmarkt behaupten. Mit welchen Fächern sich ihnen die größten Chancen bieten.",
-   "link": "https://www.handelsblatt.com/karriere/karriere-was-junge-menschen-angesichts-des-ki-booms-studieren-sollten/100235558.html",
-   "published": "2026-12-18T13:58:00+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
-   "summary": "Nie floss mehr Kapital ins Silicon Valley. Mittendrin: junge Deutsche, die Doktortitel oder Konzernkarriere aufgeben, um im KI-Boom reich zu werden. Dabei würden sie es sich anders wünschen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/technologie-warum-immer-mehr-deutsche-ki-experten-nach-kalifornien-auswandern/100260233.html",
-   "published": "2026-12-18T13:47:00+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Studie: Autonome Autos können zu riskanterem Fahren führen",
-   "summary": "Autonomes Fahren wird nur dann Vertrauen gewinnen, wenn die betreffenden Autos keine Unfälle verursachen. Genau das kann zum Problem in der Begegnung mit menschlichen Lenkern werden.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/autonomes-fahren-unfaelle-studie-li.3598508",
-   "published": "2026-12-18T12:44:30+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Cybersecurity: Drei ETFs für den Megatrend Cybersicherheit",
-   "summary": "Cyberangriffe nehmen zu, Unternehmen müssen aufrüsten. Mit diesen drei Cybersecurity-ETFs können Anleger von dieser Entwicklung profitieren.",
-   "link": "https://www.wiwo.de/finanzen/geldanlage/cybersecurity-etfs-im-vergleich-drei-indexfonds-fuer-anleger/100277668.html",
-   "published": "2026-12-18T12:38:30+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Management: Warum sollte Science-Fiction ins Strategiepapier von Unternehmen gehören?",
-   "summary": "KI, Raketenautos, Hirn-Chips: Technologie entwickelt sich schneller, als Unternehmen planen können. Manager können fiktive Szenarien nutzen, um sich und ihre Firma dafür zu rüsten.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-und-co.-warum-sollte-science-fiction-in-unternehmen-eine-rolle-spielen/100271549.html",
-   "published": "2026-12-18T12:29:00+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Bundestag beschließt Speicherpflicht für IP-Adressen",
-   "summary": "Ermittlerinteressen oder Datenschutz: Lange wurde politisch darum gerungen, was überwiegt. Ein neues Gesetzesvorhaben zur Speicherpflicht von IP-Adressen soll Antworten liefern.",
-   "link": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html",
-   "published": "2026-12-18T12:17:00+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": false
   }
  ]
 }
