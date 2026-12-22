@@ -1,7 +1,16 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-21T18:24:38.815533+00:00",
+ "updated": "2026-12-22T01:05:50.318444+00:00",
  "items": [
+  {
+   "label": "WiWo",
+   "title": "Gehaltsreport 2026: In diesen Branchen verdienen Informatiker am meisten",
+   "summary": "Künstliche Intelligenz verändert den Arbeitsmarkt radikal – besonders in der IT. In diesen Branchen winken trotzdem noch Spitzengehälter.",
+   "link": "https://www.wiwo.de/erfolg/beruf/informatiker-gehaltsreport-2026-wo-it-spezialisten-am-meisten-geld-verdienen/100263209.html",
+   "published": "2026-12-24T11:00:00+00:00",
+   "first_seen": "2026-12-22T01:05:50.318444+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Geschäfte in Tel Aviv: Die KI-Firma von Sebastian Kurz geht steil – und polarisiert",
@@ -9,6 +18,24 @@
    "link": "https://www.wiwo.de/unternehmen/it/sebastian-kurz-was-hat-der-ex-kanzler-mit-seiner-ki-firma-in-tel-aviv-vor/100267544.html",
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
+   "summary": "Washington will China von KI-Chips - und von Maschinen zu deren Herstellung abschneiden. Das trifft auch Europas wertvollsten Konzern ASML und dessen deutschen Partner Zeiss.",
+   "link": "https://www.handelsblatt.com/politik/international/chipindustrie-neuer-ki-chip-bann-des-us-kongresses-trifft-auch-europaeische-konzerne/100279582.html",
+   "published": "2026-12-22T00:23:57+00:00",
+   "first_seen": "2026-12-22T01:05:50.318444+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI-Wettlauf: US-Kongress beschließt Gesetze zu Chiplieferungen nach China",
+   "summary": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/ki-wettlauf-us-kongress-beschliesst-gesetze-zu-chiplieferungen-nach-china/100279580.html",
+   "published": "2026-12-21T22:15:00+00:00",
+   "first_seen": "2026-12-22T01:05:50.318444+00:00",
    "paywall": true
   },
   {
@@ -863,42 +890,6 @@
    "summary": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?",
    "link": "https://www.handelsblatt.com/technik/ki/technologie-in-diesen-branchen-punkten-bewerber-mit-ki-kenntnissen-01/100251207.html",
    "published": "2026-12-17T15:09:00+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
-   "summary": "Die EU-Kommission hat eine Strafe in Milliardenhöhe gegen die Plattform TikTok verhängt. TikTok soll wegen süchtig machender Funktionen 1,91 Milliarden Euro zahlen. Zudem verlangte die Kommission grundlegende Änderungen der App. Konkret…",
-   "link": "https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-100.html",
-   "published": "2026-12-17T15:07:16+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI-Briefing: 100 Dollar im Monat für fünf Stunden KI-Assistent pro Woche",
-   "summary": "OpenAIs Skydive soll den Computer auf Zuruf bedienen. Doch die Nutzung ist eng begrenzt. Was das über die Kosten der KI-Agenten verrät. Die wichtigsten KI-News der Woche.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-briefing/ki-briefing-100-dollar-im-monat-fuer-fuenf-stunden-ki-assistent-pro-woche/100278285.html",
-   "published": "2026-12-17T15:00:00+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI und Bewusstsein: „Ein Charakter bildet sich wie bei einem Kind“",
-   "summary": "Der Pfarrer Brendan McGuire half dabei, der KI Claude eine „Verfassung“ zu geben. Ist sie für ihn also mehr als eine Maschine? Er sagt: Anthropic baut etwas auf, das dort niemand ganz versteht.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-sie-bauen-etwas-das-sie-nicht-ganz-verstehen-01/100275800.html",
-   "published": "2026-12-17T14:49:00+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: KI-Agent oder Vermögensverwaltung: Wo Ihr Geld besser aufgehoben ist",
-   "summary": "Das Handelsblatt hat einen Agenten programmiert, der investiert. Seit einem Monat konkurriert er mit einer Vermögensverwaltung. Wer legt das Geld besser an?",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/geldanlage-kann-ein-ki-agent-besser-investieren-als-anlageprofis-01/100272647.html",
-   "published": "2026-12-17T14:39:00+00:00",
    "first_seen": "2026-12-17T15:29:47.084718+00:00",
    "paywall": true
   }
