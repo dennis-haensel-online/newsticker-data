@@ -1,7 +1,61 @@
 {
  "id": "wg13iw-bpe22",
- "updated": "2026-12-22T16:19:51.699672+00:00",
+ "updated": "2026-12-22T21:44:21.723684+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Nachfolge: Nvidia-Chef Huang legt Plan für plötzlichen Ausfall vor",
+   "summary": "Nvidia-Chef Jensen Huang hat ein Übergangsteam und einen Nachfolgeplan vorgestellt. Zudem will der Konzern mit neuen Kontrollen Exportregeln besser einhalten.",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
+   "published": "2026-12-22T20:51:40+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Bonität: S&P senkt Bonitätsnote für Nvidia – Sorgen über Unternehmensführung",
+   "summary": "Die Ratingagentur S P senkt Nvidias Kreditwürdigkeit. Mängel in der Unternehmensführung und Unsicherheiten bei Exportkontrollen belasten den Chipkonzern.",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/bonitaet-sp-senkt-bonitaetsnote-fuer-nvidia-sorgen-ueber-unternehmensfuehrung/100279826.html",
+   "published": "2026-12-22T19:31:10+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Newsblog USA +++: Trump will Rotkreuz-Zentrale in Weißes Haus eingliedern",
+   "summary": "US-Militär hält Manöver nahe Kuba ab +++ USA setzen EU mit Fragen zu Migration unter Druck +++ Trumps KI-Taskforce räumt Risiken durch KI ein +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/usa-trump-will-rotkreuz-zentrale-in-weisses-haus-eingliedern/29669594.html",
+   "published": "2026-12-22T19:00:00+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Brüssel sieht Schikane aus Washington: USA wollen Europa Handel mit China verbieten",
+   "summary": "Die USA greifen tief in Europas Handelspolitik ein: Die EU soll verpflichtet werden, keine KI-Supermaschinen mehr nach China zu exportieren. mehr...",
+   "link": "https://taz.de/Bruessel-sieht-Schikane-aus-Washington/!6240560/",
+   "published": "2026-12-22T17:03:00+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Gastkommentar: Was Regierungen gegen die Frustration der Jungen tun sollten",
+   "summary": "Populisten bieten alte Rezepte wie Zölle als neue Lösungen an, obwohl die schon früher gescheitert sind. Kenneth Rogoff, ehemals Chefökonom des IWF, erklärt, welche Politik stattdessen hilft.",
+   "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-was-regierungen-gegen-die-frustration-der-jungen-tun-sollten/100275207.html",
+   "published": "2026-12-22T16:50:29+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Migration: Ab Januar weniger feste Kontrollen an deutschen Grenzen",
+   "summary": "Weniger stationäre Kontrollen, mehr mobile Fahndungen: Ab Januar soll sich der Alltag an deutschen Grenzen ändern. Wie das Bundesinnenministerium den Schritt begründet.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/migration-ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen/100279813.html",
+   "published": "2026-12-22T16:34:10+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Today: USA wollen Export von KI-Chips nach China verbieten – was das für Europa heißt",
@@ -27,6 +81,15 @@
    "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktbericht-us-exportkontrollen-asml-zeiss-100.html",
    "published": "2026-12-22T13:19:58+00:00",
    "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "US-Exportkontrollen sollen auch Europäer treffen",
+   "summary": "Mit seinen strikteren Exportkontrollen für Computerchips trifft der US-Kongress auch Unternehmen in Europa. Besonders der Anlagenbauer ASML könnte Geschäft einbüßen - und mit ihm seine deutschen Zulieferer. Von Detlev Landmesser.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/us-exportkontrollen-asml-zeiss-100.html",
+   "published": "2026-12-22T13:19:58+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
    "paywall": false
   },
   {
@@ -287,33 +350,6 @@
    "summary": "Die Bundesbank hebt ihre Prognosen für Deutschland. Infrastruktur, Verteidigung und Exporte stützen den Aufschwung – die Inflation bleibt hoch.",
    "link": "https://www.wiwo.de/politik/konjunktur/konjunktur-bundesbank-erwartet-anhaltenden-aufschwung-in-deutschland/100278936.html",
    "published": "2026-12-18T13:13:06+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-   "summary": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-   "published": "2026-12-18T11:30:51+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Konjunktur: Bundesbank sieht anhaltenden Aufschwung",
-   "summary": "Hohe Staatsausgaben, die Exporte und der Konsum der Verbraucher stützen die deutsche Wirtschaft aus Sicht der Bundesbank über Jahre. Bei der Inflation hat sie aber schlechte Nachrichten.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/bundesbank-aufschwung-wirtschaft-inflation-li.3598399",
-   "published": "2026-12-18T11:30:15+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Konjunkturprognose: Bundesbank sieht anhaltenden Aufschwung - und hohe Inflation",
-   "summary": "Hohe Staatsausgaben, die Exporte und der Konsum der Verbraucher stützen die deutsche Wirtschaft aus Sicht der Bundesbank über Jahre. Bei der Inflation hat sie aber schlechte Nachrichten.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konjunkturprognose-bundesbank-sieht-anhaltenden-aufschwung-und-hohe-inflation/100278953.html",
-   "published": "2026-12-18T10:40:03+00:00",
    "first_seen": "2026-12-18T13:30:15.869598+00:00",
    "paywall": true
   }

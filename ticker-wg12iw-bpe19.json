@@ -1,6 +1,6 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-22T16:19:51.699672+00:00",
+ "updated": "2026-12-22T21:44:21.723684+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -9,6 +9,15 @@
    "link": "https://www.wiwo.de/erfolg/beruf/informatiker-gehaltsreport-2026-wo-it-spezialisten-am-meisten-geld-verdienen/100263209.html",
    "published": "2026-12-24T11:00:00+00:00",
    "first_seen": "2026-12-22T01:05:50.318444+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Ifo Institut warnt: Deutschland fällt bei der Digitalisierung weiter zurück",
+   "summary": "Es mangelt an digitalen Kompetenzen, einem starken IT-Sektor und einer modernen Verwaltung, sagt das ifo Institut. Der Bund sieht dennoch Fortschritte.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/ifo-institut-warnt-deutschland-faellt-bei-der-digitalisierung-weiter-zurueck/100279798.html",
+   "published": "2026-12-22T16:12:49+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
    "paywall": true
   },
   {
@@ -325,87 +334,6 @@
    "published": "2026-12-18T12:31:14+00:00",
    "first_seen": "2026-12-18T13:30:15.869598+00:00",
    "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
-   "summary": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investitionen und steigende Exporte einen anhaltenden Aufschwung. Gleichzeitig bleiben strukturelle Probleme.",
-   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
-   "published": "2026-12-18T11:30:51+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Konjunktur: Bundesbank sieht anhaltenden Aufschwung",
-   "summary": "Hohe Staatsausgaben, die Exporte und der Konsum der Verbraucher stützen die deutsche Wirtschaft aus Sicht der Bundesbank über Jahre. Bei der Inflation hat sie aber schlechte Nachrichten.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/bundesbank-aufschwung-wirtschaft-inflation-li.3598399",
-   "published": "2026-12-18T11:30:15+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Konsumklima: Maue Käuferstimmung: Konsum kann nicht zu Wachstum beitragen",
-   "summary": "Das Konsumklima in Deutschland kommt nicht in Fahrt. Die Deutschen halten ihr Geld eher zusammen, als es auszugeben.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konsumklima-maue-kaeuferstimmung-konsum-kann-nicht-zu-wachstum-beitragen/100278860.html",
-   "published": "2026-12-18T10:48:19+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Karriere: Plötzlich arbeitslos – wie Manager auf ihre Kündigung reagieren sollten",
-   "summary": "Firmen trennen sich von Top-Leuten, diskret, aber radikal. Ein Führungskräfte-Experte nennt vier Tipps für betroffene Manager – und wie sie ihre Chancen wahren.",
-   "link": "https://www.handelsblatt.com/karriere/karriere-was-fuehrungskraefte-bei-einer-fristlosen-kuendigung-tun-sollten/100184083.html",
-   "published": "2026-12-18T10:48:00+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Gen Z: „Die Demut kehrt zurück – aber nicht bei allen“",
-   "summary": "Vier-Tage-Woche, Homeoffice – lange bestimmte die Generation Z die Bedingungen am Arbeitsmarkt. Jetzt schrumpft das Jobangebot für Einsteiger massiv. Wie forsch können sie noch auftreten?",
-   "link": "https://www.handelsblatt.com/karriere/gen-z-warum-junge-berufseinsteiger-zunehmend-an-verhandlungsmacht-verlieren/100256476.html",
-   "published": "2026-12-18T10:47:00+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Konjunkturprognose: Bundesbank sieht anhaltenden Aufschwung - und hohe Inflation",
-   "summary": "Hohe Staatsausgaben, die Exporte und der Konsum der Verbraucher stützen die deutsche Wirtschaft aus Sicht der Bundesbank über Jahre. Bei der Inflation hat sie aber schlechte Nachrichten.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konjunkturprognose-bundesbank-sieht-anhaltenden-aufschwung-und-hohe-inflation/100278953.html",
-   "published": "2026-12-18T10:40:03+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Geldpolitik: Künftiger EZB-Präsident tritt als BIZ-Chef zurück",
-   "summary": "Andrea Maechler führt die BIZ nach dem Rücktritt von Pablo Hernández de Cos kommissarisch. Die Suche nach seiner Nachfolge beginnt.",
-   "link": "https://www.wiwo.de/unternehmen/banken/geldpolitik-kuenftiger-ezb-praesident-tritt-als-biz-chef-zurueck/100278908.html",
-   "published": "2026-12-18T10:24:38+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Rente: Clemens Fuest kritisiert Friedrich Merz und SPD für Kurs in der Alterssicherung",
-   "summary": "Dem Kanzler fehlt der Plan, die SPD torpediert die Rentenreform, und die AfD feiert: Ifo-Chef Clemens Fuest fordert von der Regierung mehr Mut zu unpopulären Entscheidungen.",
-   "link": "https://www.spiegel.de/wirtschaft/service/rente-clemens-fuest-kritisiert-friedrich-merz-und-spd-fuer-kurs-in-der-alterssicherung-a-cf24ebc7-a95d-48d3-8dec-60882c499734#ref=rss",
-   "published": "2026-12-18T10:17:00+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Marktbericht: DAX startet gemächlich in den Tag",
-   "summary": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus der deutschen Konjunktur kommen dagegen trübe Nachrichten.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
-   "published": "2026-12-18T10:10:01+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": false
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-22T16:19:51.699672+00:00",
+ "updated": "2026-12-22T21:44:21.723684+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -21,12 +21,84 @@
    "paywall": true
   },
   {
+   "label": "DLF",
+   "title": "Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - offenbar KI für Attacke genutzt",
+   "summary": "Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-offenbar-ki-fuer-attacke-genutzt-100.html",
+   "published": "2026-12-22T20:59:40+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Newsblog USA +++: Trump will Rotkreuz-Zentrale in Weißes Haus eingliedern",
+   "summary": "US-Militär hält Manöver nahe Kuba ab +++ USA setzen EU mit Fragen zu Migration unter Druck +++ Trumps KI-Taskforce räumt Risiken durch KI ein +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/usa-trump-will-rotkreuz-zentrale-in-weisses-haus-eingliedern/29669594.html",
+   "published": "2026-12-22T19:00:00+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Interview: UBS-Strategin Sonja Laud: „Wir erleben gerade einen Realitätscheck“",
+   "summary": "Für UBS-Strategin Sonja Laud sind fehlende KI-Effizienzgewinne dafür verantwortlich, dass Aktieninvestoren nervös werden. Kurzfristig sieht sie zwei Risiken – bis hin zu Verwerfungen am Anleihemarkt.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/aktien-wir-erleben-gerade-einen-realitaetscheck/100276478.html",
+   "published": "2026-12-22T18:02:41+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Brüssel sieht Schikane aus Washington: USA wollen Europa Handel mit China verbieten",
+   "summary": "Die USA greifen tief in Europas Handelspolitik ein: Die EU soll verpflichtet werden, keine KI-Supermaschinen mehr nach China zu exportieren. mehr...",
+   "link": "https://taz.de/Bruessel-sieht-Schikane-aus-Washington/!6240560/",
+   "published": "2026-12-22T17:03:00+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyber-Kriminalität: „d-you“-App vor dem Start: Hackerangriffe auf digitale Brieftasche des Bundes erwartet",
+   "summary": "Das BSI hat für den geplanten Start der App am 2. Januar 2027 strikte Auflagen erlassen. Sowohl die Cyberbehörde als auch das Digitalministerium rechnen von Beginn an mit Attacken.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/d-you-app-cyberattacken-auf-digitale-brieftasche-des-bundes-erwartet/100279769.html",
+   "published": "2026-12-22T17:00:04+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Märkte Insight: Zwei Trends, die das kommende Börsenjahr prägen werden",
+   "summary": "Droht der KI-Crash? Wie kommen die Märkte mit deutlich höheren Zinsen zurecht? Die Antworten auf diese Fragen werden über die Kursentwicklung 2027 entscheiden, meint Michael Maisch.",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/aktienmarkt-zwei-trends-die-das-kommende-boersenjahr-praegen-werden/100279072.html",
+   "published": "2026-12-22T16:33:12+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelsblatt Live: US-Börsenexperte Koch: Weihnachtswoche könnte für den Tech-Sektor ungewöhnlich verlaufen",
+   "summary": "„Normalerweise ist die Weihnachtswoche geprägt durch dünnes Handelsvolumen und eine gute Markbreite – die Börse plätschert so langsam nach oben“, sagt Markus Koch. Restriktionen aus Washington belasten jedoch einige Chip- und KI-Werte.",
+   "link": "https://www.handelsblatt.com/video/finanzen/handelsblatt-live-us-boersenexperte-koch-weihnachtswoche-koennte-fuer-den-tech-sektor-ungewoehnlich-verlaufen/100279809.html",
+   "published": "2026-12-22T16:21:55+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
+  {
    "label": "Handelsblatt",
    "title": "Today: USA wollen Export von KI-Chips nach China verbieten – was das für Europa heißt",
    "summary": "Wer bei Washingtons Vorhaben nicht mitzieht, riskiert Handelssperren. Chip-Experte Martin Geißler erklärt, welche Folgen das für ASML, Zeiss und Trumpf hat.",
    "link": "https://www.handelsblatt.com/audio/today/today-usa-beschraenken-chip-exporte-was-das-fuer-europa-heisst/100279800.html",
    "published": "2026-12-22T16:16:46+00:00",
    "first_seen": "2026-12-22T16:19:51.699672+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Ifo Institut warnt: Deutschland fällt bei der Digitalisierung weiter zurück",
+   "summary": "Es mangelt an digitalen Kompetenzen, einem starken IT-Sektor und einer modernen Verwaltung, sagt das ifo Institut. Der Bund sieht dennoch Fortschritte.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/ifo-institut-warnt-deutschland-faellt-bei-der-digitalisierung-weiter-zurueck/100279798.html",
+   "published": "2026-12-22T16:12:49+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
    "paywall": true
   },
   {
@@ -829,78 +901,6 @@
    "published": "2026-12-20T08:51:23+00:00",
    "first_seen": "2026-12-20T08:52:47.990567+00:00",
    "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Deutschland gründet: Was steckt hinter dem Startup-Boom?",
-   "summary": "Während Industriekonzerne Stellen streichen, gibt es einen Gründungsrekord bei Startups in Deutschland. Einer der Treiber: Künstliche Intelligenz. Wo die Probleme stecken.",
-   "link": "https://www.zdfheute.de/wirtschaft/startup-gruendung-deutschland-kuenstliche-intelligenz-fachkraeftemangel-100.html",
-   "published": "2026-12-20T06:18:00+00:00",
-   "first_seen": "2026-12-20T08:52:47.990567+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Fotos und Musik auf Social Media: Was erlaubt ist",
-   "summary": "Das Foto vom Weihnachtsmarkt oder der Bescherung - die passende Musik verleiht jedem Post die besondere Note. Doch was sagt das Urheberrecht zum Einsatz von Musik unter Videos?",
-   "link": "https://www.zdfheute.de/ratgeber/instagram-musik-social-media-urheberrecht-gema-100.html",
-   "published": "2026-12-20T05:22:00+00:00",
-   "first_seen": "2026-12-20T08:52:47.990567+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Chinas Rechenzentren-Boom",
-   "summary": "Mit dem KI-Boom wächst der Bedarf an Datenzentren. Während der Westen über Strompreise und Datenschutz streitet, nutzt China günstige, grüne Energie und duldet keinen Widerstand.",
-   "link": "https://www.zdfheute.de/politik/ausland/ki-china-usa-rechenzentrum-wettlauf-100.html",
-   "published": "2026-12-19T17:09:00+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI: Verschlüsselung in Gefahr: Droht dem Internet der Enigma-Moment?",
-   "summary": "Niemand sieht sie, alle vertrauen ihr: Kryptografie schützt Onlinebanking, Chats und Software-Updates. Technische Durchbrüche durch KI stellen das infrage. Die Zeit wird knapp.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-verschluesselung-in-gefahr-droht-dem-internet-der-enigma-moment/100277709.html",
-   "published": "2026-12-19T16:23:09+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Leben mit Aktien: Warum der KI-Optimismus seinen Höhepunkt erreicht haben könnte",
-   "summary": "Vieles rund um Künstliche Intelligenz war in den vergangenen Jahren mit Euphorie verbunden. Doch die Stimmung hat sich gedreht. Anleger sollten reagieren.",
-   "link": "https://www.wiwo.de/finanzen/boerse/ki-aktien-warum-der-ki-optimismus-seinen-hoehepunkt-erreicht-haben-koennte/100278224.html",
-   "published": "2026-12-19T14:23:27+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Indien - Einschränkung der Nutzung von Sozialen Medien und KI für Minderjährige",
-   "summary": "In Indien soll die Nutzung von Sozialen Medien und Künstlicher Intelligenz für Minderjährige deutlich eingeschränkt werden.",
-   "link": "https://www.deutschlandfunk.de/einschraenkung-der-nutzung-von-sozialen-medien-und-ki-fuer-minderjaehrige-100.html",
-   "published": "2026-12-19T13:39:58+00:00",
-   "first_seen": "2026-12-19T13:42:56.672233+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Cyberattacken auf Aldi – Filialen in Australien betroffen",
-   "summary": "Die Welle an Hackerangriffen geht weiter, nun ist auch Aldi betroffen. Der Lebensmitteldiscounter meldete einen Sicherheitsvorfall in Australien. Ein Konkurrent hat ebenfalls Probleme.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/cyberattacken-auf-aldi-filialen-in-australien-betroffen-a-e20bd149-9c41-4012-a227-c44446ee24ea#ref=rss",
-   "published": "2026-12-19T13:37:00+00:00",
-   "first_seen": "2026-12-19T13:42:56.672233+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-Halbleiter: Trump will Kabinettsstreit um Nvidia-Chips geschlichtet haben",
-   "summary": "Im Streit um Nvidia-Chips, Megaspeed und China wächst der Druck auf die US-Regierung. Senatoren verlangen Aufklärung und sichern Dokumente.",
-   "link": "https://www.wiwo.de/politik/ausland/nvidia-trump-will-kabinettsstreit-um-nvidia-chips-geschlichtet-haben/100279134.html",
-   "published": "2026-12-19T09:57:20+00:00",
-   "first_seen": "2026-12-19T13:42:56.672233+00:00",
-   "paywall": true
   }
  ]
 }

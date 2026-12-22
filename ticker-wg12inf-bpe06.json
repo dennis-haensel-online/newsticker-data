@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-22T16:19:51.699672+00:00",
+ "updated": "2026-12-22T21:44:21.723684+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - offenbar KI für Attacke genutzt",
+   "summary": "Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-offenbar-ki-fuer-attacke-genutzt-100.html",
+   "published": "2026-12-22T20:59:40+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyber-Kriminalität: „d-you“-App vor dem Start: Hackerangriffe auf digitale Brieftasche des Bundes erwartet",
+   "summary": "Das BSI hat für den geplanten Start der App am 2. Januar 2027 strikte Auflagen erlassen. Sowohl die Cyberbehörde als auch das Digitalministerium rechnen von Beginn an mit Attacken.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/d-you-app-cyberattacken-auf-digitale-brieftasche-des-bundes-erwartet/100279769.html",
+   "published": "2026-12-22T17:00:04+00:00",
+   "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Hongkong, Mexiko, Pakistan - Unser Blick in Medien weltweit am 22.12.2026",
@@ -224,15 +242,6 @@
    "summary": "Ermittlerinteressen oder Datenschutz: Lange wurde politisch darum gerungen, was überwiegt. Ein neues Gesetzesvorhaben zur Speicherpflicht von IP-Adressen soll Antworten liefern.",
    "link": "https://www.zdfheute.de/politik/deutschland/ip-adressen-speicherpflicht-bundestag-100.html",
    "published": "2026-12-18T12:17:00+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Eingriff in den Datenschutz: Bundestag beschließt Gesetz zur Speicherung von IP-Adressen",
-   "summary": "IP-Adressen sind wie digitale Autokennzeichen von internetfähigen Geräten. Schwarz-Rot beschließt, dass sie jetzt anlasslos gespeichert werden dürfen. mehr...",
-   "link": "https://taz.de/Eingriff-in-den-Datenschutz/!6239693/",
-   "published": "2026-12-18T11:25:00+00:00",
    "first_seen": "2026-12-18T13:30:15.869598+00:00",
    "paywall": false
   }
