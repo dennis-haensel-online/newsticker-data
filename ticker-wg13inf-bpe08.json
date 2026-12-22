@@ -1,6 +1,6 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-22T01:05:50.318444+00:00",
+ "updated": "2026-12-22T08:12:35.104989+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -18,6 +18,150 @@
    "link": "https://www.wiwo.de/unternehmen/it/sebastian-kurz-was-hat-der-ex-kanzler-mit-seiner-ki-firma-in-tel-aviv-vor/100267544.html",
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - Daten abgeflossen",
+   "summary": "Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-daten-abgeflossen-100.html",
+   "published": "2026-12-22T08:05:15+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Technologie - Anthropic verschärft Sicherheitsregeln für KI-Modelle",
+   "summary": "Der US-Softwarekonzern Anthropic hat nach eigenen Angaben neue Sicherheitsvorkehrungen eingeführt, um unbefugte ‌Handlungen seiner Modelle ⁠für Künstliche ⁠Intelligenz einzudämmen.",
+   "link": "https://www.deutschlandfunk.de/anthropic-verschaerft-sicherheitsregeln-fuer-ki-modelle-104.html",
+   "published": "2026-12-22T08:05:15+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Geheimdienst - Keine Hinweise auf staatliche Akteure bei Cyberangriffen in Australien",
+   "summary": "Nach einer Welle von Cyberangriffen auf Behörden, Unternehmen und Organisationen in Australien haben Sicherheitsbehörden kriminelle Akteure aus dem Ausland verantwortlich gemacht.",
+   "link": "https://www.deutschlandfunk.de/keine-hinweise-auf-staatliche-akteure-bei-cyberangriffen-in-australien-102.html",
+   "published": "2026-12-22T08:05:15+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Nach Nvidia-Affäre: US-Kongress erschwert Chiplieferungen nach China",
+   "summary": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch. mehr...",
+   "link": "https://taz.de/Nach-Nvidia-Affaere/!6240521/",
+   "published": "2026-12-22T08:05:00+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Management: Warum sollte Science-Fiction ins Strategiepapier von Unternehmen gehören?",
+   "summary": "KI, Raketenautos, Hirn-Chips: Technologie entwickelt sich schneller, als Unternehmen planen können. Manager können fiktive Szenarien nutzen, um sich und ihre Firma dafür zu rüsten.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-warum-wird-science-fiction-fuer-unternehmen-zunehmend-interessant/100271549.html",
+   "published": "2026-12-22T08:02:00+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: Intel sichert sich in China offenbar Milliarden-Zusagen für KI-Chips",
+   "summary": "Zu den Kunden gehörten einem Insider zufolge die Technologiekonzerne ByteDance, Alibaba und Tencent. Das potenzielle Ordervolumen soll sich auf 16 bis 22 Milliarden Dollar belaufen.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-intel-sichert-sich-in-china-offenbar-milliarden-zusagen-fuer-ki-chips/100279665.html",
+   "published": "2026-12-22T07:55:17+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Gehaltsreport: Mehr als 120.000 Euro! In diesen Branchen verdienen Personaler am besten",
+   "summary": "Abfindungsprogramme, KI‑Schulungen, Kündigungsschutzklagen – der Job von Personalern ist gerade anspruchsvoll. Wo zeigt sich das auch im Gehalt?",
+   "link": "https://www.wiwo.de/erfolg/beruf/gehalt-personaler-in-diesen-branchen-verdienen-sie-am-meisten/100268436.html",
+   "published": "2026-12-22T07:40:00+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Künstliche Intelligenz: Anthropic verschärft Sicherheitsregeln für KI-Modelle",
+   "summary": "Anthropic testet Wartezeiten für KI-Modelle und schärft die Regeln für Claude. So soll die menschliche Kontrolle über KI gesichert werden.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/wartezeiten-fuer-ki-anthropic-verschaerft-sicherheitsregeln-fuer-claude/100279647.html",
+   "published": "2026-12-22T07:25:00+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
+   "summary": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "published": "2026-12-22T06:59:31+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: Tausende Pflegekräfte in Kalifornien streiken wegen KI-Einsatzes",
+   "summary": "„Vertraut den Pflegekräften, nicht der KI“ steht auf den Schildern der Streikenden. Ihre Gewerkschaft fordert, dass Beschäftigte KI-Anwendungen ablehnen dürfen, die sie für unsicher halten.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-tausende-pflegekraefte-in-kalifornien-streiken-wegen-ki-einsatzes/100279651.html",
+   "published": "2026-12-22T06:26:38+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Gesetzespaket: US-Kongress erschwert Chiplieferungen nach China",
+   "summary": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/gesetzespaket-us-kongress-erschwert-chiplieferungen-nach-china/100279596.html",
+   "published": "2026-12-22T06:21:28+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: Anthropic verschärft Sicherheitsregeln für KI-Modelle",
+   "summary": "Die neuen Regeln sollen sicherstellen, dass KI unter menschlicher Kontrolle bleibt. Anthropic testet zudem, wie sich die selbstständige Weiterentwicklung der KI bremsen lässt.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-anthropic-verschaerft-sicherheitsregeln-fuer-ki-modelle/100279646.html",
+   "published": "2026-12-22T06:11:33+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "KI-Slop auf dem Weihnachtsmarkt: „Alles glänzt und leuchtet“",
+   "summary": "KI-Bilder werben auf Weihnachtsmärkten immer öfter für Glühwein, Bratwurst und Co. Ein Grund sind die Kosten. Auf einem Münchner Markt sind die Meinungen dazu gemischt.",
+   "link": "https://www.zdfheute.de/video/panorama-ki-werbung-plakate-weihnachtsmarkt-video-100.html",
+   "published": "2026-12-22T06:10:00+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Nikkei, Topix, Kospi: US-Chip-Restriktionen belasten asiatische Börsen – Auto-Werte stützen Nikkei",
+   "summary": "Der US-Kongress hat ein Gesetzespaket beschlossen, das Exporte von leistungsstarken Chips für KI nach China einschränken soll. Das trübt die Stimmung der Anleger in Asien.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-kospi-us-chip-restriktionen-belasten-asiatische-boersen-auto-werte-stuetzen-nikkei/100279625.html",
+   "published": "2026-12-22T04:42:03+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Kommentar: KI‑Codes – Europa weiß nicht, ob seine Geheimnisse noch sicher sind",
+   "summary": "Kalifornische KI-Labore finden Schwächen in kryptografischen Verfahren, die als unknackbar galten. Washington hält die Details zurück. Was dagegen hilft, kostet Milliarden.",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-kicodes-europa-weiss-nicht-ob-seine-geheimnisse-noch-sicher-sind/100278661.html",
+   "published": "2026-12-22T03:08:06+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Silicon Valley: Hype um KI-Sprachsteuerung Skydive bedroht Apples „Burggraben“",
+   "summary": "OpenAIs Sprachsteuerung Skydive bedient Macs schneller als ein Mensch. Experten sehen Apples Hoheit über die Nutzer in Gefahr. Doch eine Schwäche des KI-Agenten könnte dem Konzern helfen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/skydive-hype-um-ki-sprachsteuerung-bedroht-apples-burggraben/100279592.html",
+   "published": "2026-12-22T03:01:20+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
    "paywall": true
   },
   {
@@ -757,141 +901,6 @@
    "published": "2026-12-18T12:17:00+00:00",
    "first_seen": "2026-12-18T13:30:15.869598+00:00",
    "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Personalberatung: Diese sechs Headhunter vermitteln Deutschlands Topmanager",
-   "summary": "Krise und KI treffen die Branche der Headhunter hart. Doch diese sechs Personalberater platzieren weiter Vorstände und Aufsichtsräte. Wer sind sie, wie ticken sie, für wen arbeiten sie?",
-   "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-wie-sechs-headhunter-trotz-branchenkrise-vorstaende-vermitteln/100256456.html",
-   "published": "2026-12-18T11:54:00+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Eingriff in den Datenschutz: Bundestag beschließt Gesetz zur Speicherung von IP-Adressen",
-   "summary": "IP-Adressen sind wie digitale Autokennzeichen von internetfähigen Geräten. Schwarz-Rot beschließt, dass sie jetzt anlasslos gespeichert werden dürfen. mehr...",
-   "link": "https://taz.de/Eingriff-in-den-Datenschutz/!6239693/",
-   "published": "2026-12-18T11:25:00+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Konsum: Verbraucher verzichten und vergleichen mehr",
-   "summary": "Einer Erhebung zufolge wollen fast die Hälfte der Deutschen im nächsten Jahr weniger ausgeben - etwa für Fitnessstudios und Restaurantbesuche. Die KI hilft dabei.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konsum-verbraucher-verzichten-und-vergleichen-mehr/100278831.html",
-   "published": "2026-12-18T04:00:11+00:00",
-   "first_seen": "2026-12-18T06:01:46.058620+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Leseempfehlung: Zehn Bücher, die Sie über Weihnachten wirklich weiterbringen",
-   "summary": "KI, Geopolitik und die Spaltung der westlichen Gesellschaften: Die Probleme der Zeit spiegeln sich in den besten Neuerscheinungen des Jahres wider. Für Optimismus gibt es zwei Romantipps.",
-   "link": "https://www.handelsblatt.com/arts_und_style/leseempfehlung-zehn-buecher-die-sie-ueber-weihnachten-wirklich-weiterbringen/100277362.html",
-   "published": "2026-12-18T03:00:00+00:00",
-   "first_seen": "2026-12-18T06:01:46.058620+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Talent des Jahres: Mit 15 KI-Entwickler, mit 18 Unternehmer – Die faszinierende Geschichte des Florian Scherl",
-   "summary": "Der Unternehmer entwickelte schon früh erste KI-Anwendungen – und zeigt so, welche Talente in Deutschland schlummern. Jetzt müssen wir sie nur noch heben.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-mit-18-jahren-zum-ersten-eigenen-unternehmen/100275616.html",
-   "published": "2026-12-18T03:00:00+00:00",
-   "first_seen": "2026-12-18T06:01:46.058620+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Jungunternehmer des Jahres: Vom Hauptschüler zum Einhorn-Gründer – So schaffte Neura-Gründer David Reger den Aufstieg",
-   "summary": "Der Gründer und Vorstandschef von Neura Robotics hat nicht nur ein mit Milliarden Euro bewertetes Unternehmen geschaffen. Er zeigt zudem, warum es sich lohnt, in physische KI zu investieren.",
-   "link": "https://www.handelsblatt.com/technik/ki/robotik-so-schaffte-neura-gruender-david-reger-den-aufstieg/100275613.html",
-   "published": "2026-12-18T03:00:00+00:00",
-   "first_seen": "2026-12-18T06:01:46.058620+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Social Media - EU-Kommission verhängt Milliardenstrafe gegen TikTok wegen Suchtgefahr",
-   "summary": "Die EU-Kommission hat eine Strafe in Milliardenhöhe gegen die Plattform TikTok verhängt. TikTok soll wegen süchtig machender Funktionen 1,91 Milliarden Euro zahlen. Zudem verlangte die Kommission grundlegende Änderungen der App. Konkret…",
-   "link": "https://www.deutschlandfunk.de/eu-kommission-verhaengt-milliardenstrafe-gegen-tiktok-wegen-suchtgefahr-102.html",
-   "published": "2026-12-17T22:43:43+00:00",
-   "first_seen": "2026-12-18T00:01:56.842697+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Ein Erfolg jagt den nächsten: Fachmagazin: KI in der Mathematik ist Durchbruch des Jahres",
-   "summary": "KI-Systeme liefern Beweise für bislang ungelöste mathematische Rätsel – doch viele davon sind für Menschen kaum zu verstehen. Warum „Science“ darin trotzdem den Durchbruch des Jahres sieht.",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/ein-erfolg-jagt-den-naechsten-fachmagazin-ki-in-der-mathematik-ist-durchbruch-des-jahres/100278767.html",
-   "published": "2026-12-17T19:00:04+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Börse USA: US-Aktien erholen sich – Stimmung für Techwerte hellt sich massiv auf",
-   "summary": "Die Erholung der KI-Werte setzt sich an der Tech-Börse in den USA fort. Auch in der Pharmabranche gibt es einen großen Gewinner.",
-   "link": "https://www.wiwo.de/finanzen/boerse/boerse-usa-us-aktien-erholen-sich-stimmung-fuer-techwerte-hellt-sich-massiv-auf/100278748.html",
-   "published": "2026-12-17T18:50:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Urheberrecht und KI: KI-Training und die Frage nach dem Forschungsprivileg",
-   "summary": "Ein Fotograf will verhindern, dass mit seinen Fotos ohne Bezahlung KI trainiert wird. Der Bundesgerichtshof (BGH) hat dazu Fragen an den EuGH. mehr...",
-   "link": "https://taz.de/Urheberrecht-und-KI/!6239318/",
-   "published": "2026-12-17T17:06:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Mit KI-Musik gegen hohe Gema-Gebühren",
-   "summary": "Auf dem Leverkusener Christkindchenmarkt wird mit künstlicher Intelligenz generierte Weihnachtsmusik für Stimmung gesorgt. Der Grund sind zu hohe Gema-Gebühren.",
-   "link": "https://www.zdfheute.de/video/panorama-leverkusen-weihnachtsmarkt-ki-musik-video-100.html",
-   "published": "2026-12-17T17:02:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: „Wer nur auf mehr Effizienz setzt, wird austauschbar“",
-   "summary": "Sie spart täglich drei Stunden Arbeitszeit mit KI, sagt die Multi-Aufsichtsrätin und Professorin Yasmin Weiß. Für den Arbeitsmarkt der Zukunft hat sie eine Erfolgsformel erfunden.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-ein-mindset-aendert-man-nicht-ueber-nacht/100250168.html",
-   "published": "2026-12-17T15:31:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Dots, Muse, Eigen: Das trauen die Konzerne ihren neuen KI-Agenten schon zu",
-   "summary": "KI-Agenten verhandeln mit Lieferanten und schreiben Programme für Industrieanlagen. Jetzt bringen Meta und OpenAI ihre Agenten nach Deutschland. Das Kartellamt sieht das kritisch.",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-welche-risiken-bestehen-bei-der-nutzung-neuer-ki-agenten-01/100275684.html",
-   "published": "2026-12-17T15:23:00+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Deep Read: Beging Anthropic „einen der größten und dreistesten Diebstähle der Geschichte“?",
-   "summary": "US-Buchautoren bekommen nun Geld von Anthropic – das KI-Modell Claude wurde mit Raubkopien gefüttert. Ähnliche Klagen der Musikindustrie bedrohen nun das Geschäftsmodell der ganzen Branche.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-warum-musikverlage-zum-milliardenrisiko-fuer-anthropic-werden-koennten-01/100273930.html",
-   "published": "2026-12-17T15:17:00+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "KI-Jobmarkt: Forscher, Entwickler und geschulte Anwender – in diesen Branchen können Sie mit KI-Kenntnissen punkten",
-   "summary": "Unternehmen schreiben immer weniger Stellen aus. Der Bedarf an KI-Experten aber wächst – es fehlen Fachkräfte zur Umsetzung der deutschen KI‑Strategie. Wo eröffnen sich Chancen für Bewerber?",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-in-diesen-branchen-punkten-bewerber-mit-ki-kenntnissen-01/100251207.html",
-   "published": "2026-12-17T15:09:00+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
-   "paywall": true
   }
  ]
 }

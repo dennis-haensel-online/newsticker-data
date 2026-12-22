@@ -1,6 +1,6 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-22T01:05:50.318444+00:00",
+ "updated": "2026-12-22T08:12:35.104989+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -9,6 +9,33 @@
    "link": "https://www.wiwo.de/erfolg/beruf/informatiker-gehaltsreport-2026-wo-it-spezialisten-am-meisten-geld-verdienen/100263209.html",
    "published": "2026-12-24T11:00:00+00:00",
    "first_seen": "2026-12-22T01:05:50.318444+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
+   "summary": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "published": "2026-12-22T06:59:31+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Kommentar: Der SPD ist nicht zu trauen – auch nicht mit Schwesig und Heil",
+   "summary": "Die CDU/CSU hat die Steuerreform gestoppt, weil sie erst bei der Arbeitsmarkt-Reform etwas sehen will. Das könnte sich als goldener Griff erweisen – erst recht mit den neuen SPD-Chefs.",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-der-spd-ist-nicht-zu-trauen-02/100278428.html",
+   "published": "2026-12-22T06:16:00+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Börse am 22. Dezember: Dax vorbörslich stabil: Sieben Punkte, die für Anleger wichtig sind",
+   "summary": "Am deutschen Aktienmarkt könnte eine Weihnachtsrally gelingen. Zumindest eine runde Marke nimmt der Dax wieder in den Blick. Einige Impulse kommen heute konjunkturseitig.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-und-boerse-aktuell-sieben-punkte-die-fuer-anleger-heute-wichtig-sind/100002161.html",
+   "published": "2026-12-22T05:03:00+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
    "paywall": true
   },
   {
@@ -405,96 +432,6 @@
    "link": "https://www.deutschlandfunk.de/ezb-hebt-leitzins-auf-2-75-prozent-an-102.html",
    "published": "2026-12-17T22:43:43+00:00",
    "first_seen": "2026-12-18T00:01:56.842697+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Dax aktuell: Dax schließt über 25.000 Punkte – Tech-Aktien im Plus",
-   "summary": "Der Dax erobert am Donnerstag die 25.000-Punkte-Marke zurück. Auch die erwartungsgemäße Zinserhöhung der EZB steht dem nicht im Weg. Die Hoffnung auf eine Jahresendrallye bleibt.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dax-aktuell-dax-schliesst-ueber-25.000-punkte-ezb-hebt-leitzins/100278491.html",
-   "published": "2026-12-17T16:59:23+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldpolitik: Legt die EZB im März nach? Auf diese acht Faktoren kommt es an",
-   "summary": "Bleibt die EZB ihrer gewohnten Herangehensweise treu, müsste der Leitzins im Frühjahr auf drei Prozent steigen. Spricht nach der jetzigen Zinserhöhung mehr dafür oder dagegen?",
-   "link": "https://www.handelsblatt.com/finanzen/geldpolitik/inflation-legt-die-ezb-im-maerz-nach-auf-diese-acht-faktoren-kommt-es-an/100277855.html",
-   "published": "2026-12-17T16:54:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Today: Ifo-Chef Fuest: Wenn wichtige Reformen scheitern, ist die Koalition gefährdet",
-   "summary": "Der Ifo-Präsident sieht eine Erholung ohne echten Aufschwung. Im Interview erklärt er, warum die verschobene Rentenreform doppelt schwer wiegt.",
-   "link": "https://www.handelsblatt.com/audio/today/today-fuest-sieht-im-reformstau-eine-gefahr-fuer-die-koalition/100278736.html",
-   "published": "2026-12-17T16:27:12+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Ausblick 2027: In der Grauzone",
-   "summary": "Der Kanzler steckt in der Reformkrise fest. Und mit ihm das Land. Die Inflation will nicht weichen. Und Kiew könnte Europa als Unterstützerin verlieren: 2027 wird ein heikles und schwieriges Jahr.",
-   "link": "https://www.wiwo.de/politik/konjunktur/ausblick-2027-in-der-grauzone/100275655.html",
-   "published": "2026-12-17T16:25:29+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "BörsenTag: Die Angst vor Inflation und Zinsdruck geht um",
-   "summary": "Wie erwartet hat die EZB den Leitzins angehoben. Über die weitere Entwicklung an den Finanzmärkten entscheidet nun vor allem der Ausblick.",
-   "link": "https://www.wiwo.de/finanzen/boerse/ezb-zinserhoehung-was-der-zinsschritt-fuer-die-maerkte-bedeutet/100278565.html",
-   "published": "2026-12-17T16:07:32+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Kommentar: Burnhams Rezept gegen rechts hat einen entscheidenden Haken",
-   "summary": "Der britische Premier hält mit seinem Zehnjahresplan die Populisten in Schach. Doch einen Teil seiner Wirtschaftspolitik sollten andere Regierungen besser nicht kopieren.",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-burnhams-rezept-gegen-rechts-hat-einen-entscheidenden-haken/100278560.html",
-   "published": "2026-12-17T15:34:34+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: „Wer nur auf mehr Effizienz setzt, wird austauschbar“",
-   "summary": "Sie spart täglich drei Stunden Arbeitszeit mit KI, sagt die Multi-Aufsichtsrätin und Professorin Yasmin Weiß. Für den Arbeitsmarkt der Zukunft hat sie eine Erfolgsformel erfunden.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-ein-mindset-aendert-man-nicht-ueber-nacht/100250168.html",
-   "published": "2026-12-17T15:31:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Karriere: Plötzlich arbeitslos – wie Manager auf ihre Kündigung reagieren sollten",
-   "summary": "Firmen trennen sich von Top-Leuten, diskret, aber radikal. Ein Führungskräfte-Experte nennt vier Tipps für betroffene Manager – und wie sie ihre Chancen wahren.",
-   "link": "https://www.handelsblatt.com/karriere/karriere-wie-fuehrungskraefte-professionell-auf-eine-kuendigung-reagieren-sollten/100184083.html",
-   "published": "2026-12-17T15:30:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Vermögen: Bin ich schon reich oder nicht? Dieser Rechner liefert die Antwort",
-   "summary": "Trotz Inflation zeigen aktuelle Daten, dass die Vermögen in Deutschland gewachsen sind. Der Handelsblatt-Rechner zeigt Ihnen, wo Sie im Vergleich zur deutschen Bevölkerung stehen.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/vermoegen-sind-sie-reich-oder-nicht-dieser-rechner-zeigt-es-ihnen-01/100149729.html",
-   "published": "2026-12-17T15:25:00+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Finanzen - EZB hebt Leitzins auf 2,75 Prozent an",
-   "summary": "Die Europäische Zentralbank ‌hebt ⁠den Leitzins ⁠zum dritten Mal in diesem Jahr an.",
-   "link": "https://www.deutschlandfunk.de/ezb-hebt-leitzins-auf-2-75-prozent-an-100.html",
-   "published": "2026-12-17T15:07:16+00:00",
-   "first_seen": "2026-12-17T15:29:47.084718+00:00",
    "paywall": false
   }
  ]

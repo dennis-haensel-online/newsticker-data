@@ -1,7 +1,34 @@
 {
  "id": "wg13iw-bpe22",
- "updated": "2026-12-22T01:05:50.318444+00:00",
+ "updated": "2026-12-22T08:12:35.104989+00:00",
  "items": [
+  {
+   "label": "tagesschau",
+   "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
+   "summary": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
+   "published": "2026-12-22T06:59:31+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Nikkei, Topix, Kospi: US-Chip-Restriktionen belasten asiatische Börsen – Auto-Werte stützen Nikkei",
+   "summary": "Der US-Kongress hat ein Gesetzespaket beschlossen, das Exporte von leistungsstarken Chips für KI nach China einschränken soll. Das trübt die Stimmung der Anleger in Asien.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-topix-kospi-us-chip-restriktionen-belasten-asiatische-boersen-auto-werte-stuetzen-nikkei/100279625.html",
+   "published": "2026-12-22T04:42:03+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Chip-Exporte nach China: US-Kongress verschärft Kontrollen",
+   "summary": "Das US-Repräsentantenhaus hat ein weitreichendes Gesetz zur Kontrolle von Chip-Exporten verabschiedet und zur Unterschrift an US-Präsident Donald Trump weitergeleitet.",
+   "link": "https://www.zdfheute.de/wirtschaft/usa-kongress-gesetze-chiplieferungen-china-100.html",
+   "published": "2026-12-22T04:35:00+00:00",
+   "first_seen": "2026-12-22T08:12:35.104989+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Chipindustrie: US-Kongress beschließt schärfere Chip-Exportkontrollen nach China",
@@ -289,33 +316,6 @@
    "published": "2026-12-17T19:32:51+00:00",
    "first_seen": "2026-12-17T20:09:11.865446+00:00",
    "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "LNG-Importe aus den USA: Von Russland befreit – jetzt abhängig von den USA",
-   "summary": "Europa ist wieder abhängig von einer einzigen LNG-Exportnation: den USA. Exklusive Satellitenbilder zeigen den massiven Ausbau der Industrie in Texas.",
-   "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/wirtschaft-von-oben-von-russland-befreit-jetzt-abhaengig-von-den-usa/100278063.html",
-   "published": "2026-12-17T19:00:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "AfD-Regierung in Sachsen-Anhalt: „Diese Politik tut dem Bundesland nicht gut“",
-   "summary": "Was erwartet die Zivilgesellschaft von der AfD-Regierung in Sachsen-Anhalt? Wir haben mit einer Lehrerin, einer Ärztin, einer Schülerin mit Migrationshintergrund und anderen gesprochen. mehr...",
-   "link": "https://taz.de/AfD-Regierung-in-Sachsen-Anhalt/!6238585/",
-   "published": "2026-12-17T18:57:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "+++ Newsblog USA +++: Repräsentantenhaus überstimmt Trumps Veto bei Epstein-Gesetz",
-   "summary": "US-Kongress treibt Importverbot von China-Autos voran +++ Trump feuert stellvertretende UN-Botschafterin Tammy Bruce +++ Meta führt App-Beschränkungen für Teenager in den USA ein +++ Der Newsblog.",
-   "link": "https://www.handelsblatt.com/politik/international/usa-repraesentantenhaus-ueberstimmt-trumps-veto-bei-epstein-gesetz/29669594.html",
-   "published": "2026-12-17T17:14:00+00:00",
-   "first_seen": "2026-12-17T20:09:11.865446+00:00",
-   "paywall": true
   }
  ]
 }
