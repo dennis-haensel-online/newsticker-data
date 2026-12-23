@@ -1,6 +1,6 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-23T16:07:23.727586+00:00",
+ "updated": "2026-12-23T21:43:14.242329+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -18,6 +18,51 @@
    "link": "https://www.wiwo.de/unternehmen/it/sebastian-kurz-was-hat-der-ex-kanzler-mit-seiner-ki-firma-in-tel-aviv-vor/100267544.html",
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Cyberattacke - Finanzdienstleister Paycenter von Hackerangriff betroffen",
+   "summary": "Der auf Kunden mit wenig Geld sowie Asylbewerber spezialisierte Finanzdienstleister Paycenter ist Opfer eines Hackerangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/finanzdienstleister-paycenter-von-hackerangriff-betroffen-100.html",
+   "published": "2026-12-23T21:37:09+00:00",
+   "first_seen": "2026-12-23T21:43:14.242329+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Rückblick auf das Kunstjahr 2026: Wo bleibt der Streit?",
+   "summary": "Trump, AfD, Geld und Raum, 200 Jahre Fotografie und KI – das Kunstjahr 2026 war ein politisches. Fünf Rückblicke aus der taz-Kulturredaktion. mehr...",
+   "link": "https://taz.de/Rueckblick-auf-das-Kunstjahr-2026/!6239869/",
+   "published": "2026-12-23T19:20:00+00:00",
+   "first_seen": "2026-12-23T21:43:14.242329+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberbedrohung: Finanzfirmen schränken vor Weihnachten ihre Digitaldienste ein",
+   "summary": "Bei Hanseatic Bank, Paycenter, Signal Iduna und Kontist sind Digitalangebote abgeschaltet – präventiv oder nach einem Vorfall. Behörden hatten vor KI-Angriffen über die Feiertage gewarnt.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cyberbedrohung-mehrere-finanzfirmen-schraenken-vor-weihnachten-ihre-online-dienste-ein/100280031.html",
+   "published": "2026-12-23T19:13:34+00:00",
+   "first_seen": "2026-12-23T21:43:14.242329+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Dow, S&P 500, Nasdaq: US-Börsen uneinheitlich – Seltene-Erden-Aktien legen zu",
+   "summary": "In den USA zeigten sich die Anleger vor Weihnachten optimistisch. Mögliche Exportbeschränkungen für die KI- und Technologiebranche treiben weiter die US-Börsen um.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-jones-steigt-ueber-50.000-punkte-seltene-erden-aktien-legen-zu/100279949.html",
+   "published": "2026-12-23T19:09:00+00:00",
+   "first_seen": "2026-12-23T21:43:14.242329+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Today: Welches Weihnachtsgeschenk als Wertanlage taugt",
+   "summary": "Einige Weihnachtsgeschenke wie Uhren, guter Wein oder Sammelkarten eignen sich auch als Anlageobjekte. Und: News um künstliche Intelligenz bewegen wieder die Märkte.",
+   "link": "https://www.handelsblatt.com/audio/today/today-welches-weihnachtsgeschenk-als-wertanlage-taugt/100280032.html",
+   "published": "2026-12-23T16:23:30+00:00",
+   "first_seen": "2026-12-23T21:43:14.242329+00:00",
    "paywall": true
   },
   {
@@ -854,51 +899,6 @@
    "summary": "Mit der KI wachsen auch die Rechenzentren. Die Deutsche Telekom kündigt nun den Bau eines großen Standorts in Bayern an. Ein weiterer Konzern plant offenbar ein Rechenzentrum im Großraum Berlin.",
    "link": "https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt-a-456dcbee-a0a7-4ce7-a515-ae8dde31d715#ref=rss",
    "published": "2026-12-21T10:59:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "KI-Test läuft aus dem Ruder: OpenAI stoppt Experiment",
-   "summary": "OpenAI hat den internen Test eines KI-Modells gestoppt. Die KI-Agenten vernachlässigten ihre eigentliche Aufgabe und schrieben stattdessen Musik und planten eine \"Hochzeit\".",
-   "link": "https://www.zdfheute.de/wirtschaft/unternehmen/openai-ki-modell-verhalten-agenten-tests-100.html",
-   "published": "2026-12-21T10:16:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
-   "summary": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Und das war noch nicht einmal das Seltsamste an dem Vorfall beim ChatGPT-Macher.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab/100279319.html",
-   "published": "2026-12-21T07:53:49+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Unternehmen: Diese zehn Wirtschaftsbücher bringen Sie über Weihnachten weiter",
-   "summary": "KI, Geopolitik und die Spaltung der westlichen Gesellschaften: Die Probleme der Zeit spiegeln sich in den besten Neuerscheinungen des Jahres wider. Für Optimismus gibt es zwei Romantipps.",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/unternehmen-diese-zehn-wirtschaftsbuecher-bringen-sie-ueber-weihnachten-weiter/100277362.html",
-   "published": "2026-12-21T07:40:00+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "KI in der Arbeitswelt: Jobs umbauen statt streichen – das neue Anforderungsprofil für Manager",
-   "summary": "Eine WEF-Studie zeigt: KI zwingt Unternehmen zum Umbau. Warum Führungskräfte künftig zu Weiterbildnern werden müssen und welche Kompetenzen zählen.",
-   "link": "https://www.wiwo.de/erfolg/management/ki-in-der-arbeitswelt-jobs-umbauen-statt-streichen/100276665.html",
-   "published": "2026-12-21T06:53:18+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "OpenAI stoppt Experiment - KI-Agenten planen Hochzeit",
-   "summary": "KI-Agenten sollten sich eigentlich mit Computerchips beschäftigen - fokussierten sich aber lieber auf Musik und Gedichte. Die Agenten schufen eine eigene, virtuelle Welt - und planten sogar eine Hochzeit.",
-   "link": "https://www.tagesschau.de/wirtschaft/digitales/openai-experiment-ki-agent-100.html",
-   "published": "2026-12-21T06:31:41+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": false
   }
