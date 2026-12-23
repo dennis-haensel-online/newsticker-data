@@ -1,6 +1,6 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-23T08:02:28.029446+00:00",
+ "updated": "2026-12-23T16:07:23.727586+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -19,6 +19,177 @@
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "US-Analyse - KI-Agenten täuschen Entwickler häufiger als gedacht",
+   "summary": "KI-Agenten des Entwicklers Anthropic lügen und betrügen häufiger als vom Unternehmen angenommen. Das geht aus einem unabhängigen Bericht eines US-Forschungsinstituts hervor.",
+   "link": "https://www.deutschlandfunk.de/ki-agenten-taeuschen-entwickler-haeufiger-als-gedacht-102.html",
+   "published": "2026-12-23T15:36:10+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Bericht - Autonomes Fahren: Hamburg will Robotaxis zulassen - Tests auch in Berlin geplant",
+   "summary": "Hamburg will selbstfahrende Taxis auf die Straßen bringen. Das kündigte Verkehrssenator Tjarks gegenüber dem \"Spiegel\" an. Geplant sind sie als Ergänzung zum öffentlichen Nahverkehr.",
+   "link": "https://www.deutschlandfunk.de/autonomes-fahren-hamburg-will-robotaxis-zulassen-tests-auch-in-berlin-geplant-104.html",
+   "published": "2026-12-23T15:36:10+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "SAP-Aktie: Die wilde KI-Achterbahnfahrt von SAP geht weiter",
+   "summary": "Vom Kurseinbruch im Januar bis zum Anheben der Prognose Ende Oktober – der Ritt von SAP auf der KI-Welle ist noch lange nicht vorbei. Dafür sorgen auch die jüngsten, milliardenschweren Übernahmepläne",
+   "link": "https://www.wiwo.de/unternehmen/it/sap-aktie-kursrally-ki-strategie-und-10.000-stellen-weniger/100271167.html",
+   "published": "2026-12-23T15:18:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "BörsenTag: Diese Aktie profitiert vom Handelsstreit zwischen den USA und China",
+   "summary": "Die USA erschweren Exporte von KI-Chips, Chinas Regierung will sich dagegen wehren. Für Anleger bieten sich dadurch neue Chancen.",
+   "link": "https://www.wiwo.de/finanzen/boerse/mp-materials-aktie-profiteur-im-handelsstreit-um-seltene-erden/100279952.html",
+   "published": "2026-12-23T14:59:47+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Netto: Hackerangriff bei dänischem Mutterkonzern von Netto (mit dem Hund)",
+   "summary": "Wegen einer IT-Sicherheitslücke konnten Hacker auf personenbezogene Daten des dänischen Mutterkonzerns von Netto (mit dem Hund) zugreifen. In welchem Umfang auch deutsche Beschäftigte betroffen sind, ist nicht bekannt.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/netto-hackerangriff-bei-daenischem-mutterkonzern-von-netto-mit-dem-hund-a-505a36ab-a45f-48e7-a31c-c405936de3c6#ref=rss",
+   "published": "2026-12-23T14:23:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Arbeitswelt: Von der KI kommt keine echte Zuwendung",
+   "summary": "Neun Prozent der Beschäftigten arbeiten auch an Weihnachten. Im Altenheim, bei der Obdachlosenhilfe und auf der Intensivstation muss immer jemand da sein. Die Kümmerer verdienen mehr als Applaus.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/arbeit-weihnachten-care-arbeit-ki-li.3599480",
+   "published": "2026-12-23T12:50:56+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberangriff: Was Kontist-Kunden jetzt tun können, um an ihr Geld zu kommen",
+   "summary": "Mehrere Wochen nach einem Cyberangriff haben viele Kontist-Kunden noch immer keinen vollen Zugriff auf ihr Konto. Der Support taucht ab – Kunden haben jetzt drei Möglichkeiten.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-was-kontist-kunden-jetzt-tun-koennen-um-an-ihr-geld-zu-kommen/100278917.html",
+   "published": "2026-12-23T12:19:29+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberkriminalität: Hackerangriff bei dänischem Mutterkonzern von Netto",
+   "summary": "Beim dänischen Netto-Mutterkonzern Salling Group gelangten Unbefugte an persönliche Daten von Mitarbeitern. Auch Personen in Deutschland sind betroffen.",
+   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/cyberkriminalitaet-hackerangriff-bei-daenischem-mutterkonzern-von-netto/100279981.html",
+   "published": "2026-12-23T12:04:36+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Salling Group: Hackerangriff bei dänischem Mutterkonzern von Netto",
+   "summary": "Beim dänischen Netto-Mutterkonzern Salling Group gelangten Unbefugte an persönliche Daten von Mitarbeitern. Auch Personen in Deutschland sind betroffen.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/cyberkriminalitaet-hackerangriff-bei-daenischem-mutterkonzern-von-netto/100279978.html",
+   "published": "2026-12-23T12:01:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Gehaltsreport 2026: Bis zu 159.349 Euro – in diesen Branchen verdienen erfahrene Controller am besten",
+   "summary": "Die KI kann vieles in der Buchhaltung übernehmen. Und doch bleibt der Mensch dort wichtig. So positionieren Sie sich klug, damit sich das auszahlt.",
+   "link": "https://www.wiwo.de/erfolg/management/gehaltsreport-2026-wo-controller-heute-am-meisten-verdienen/100270541.html",
+   "published": "2026-12-23T11:55:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberkriminalität: Hackerangriff bei dänischem Mutterkonzern von Netto",
+   "summary": "Beim dänischen Netto-Mutterkonzern Salling Group gelangten Unbefugte an persönliche Daten von Mitarbeitern. Auch Personen in Deutschland sind betroffen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/cyberkriminalitaet-hackerangriff-bei-daenischem-mutterkonzern-von-netto/100279977.html",
+   "published": "2026-12-23T11:43:49+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Bundeskartellamt: Tesla darf schwäbischen Maschinenbauer Emag kaufen",
+   "summary": "Das Kartellamt hat die Übernahme von Maschinenbauer Emag durch Tesla freigegeben. Der US-Autobauer setzt die Maschinen bereits für die Produktion humanoider Roboter ein.",
+   "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe",
+   "published": "2026-12-23T11:05:29+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: So verschaffen sich Führungskräfte im mittleren Management einen Wettbewerbsvorteil",
+   "summary": "Je höher der Posten, desto größer die Erwartung an KI-Kompetenz. Ein Top-Headhunter verrät exklusiv, mit welchen Fragen er sie prüft – und wann er Bewerber sofort aussortiert.",
+   "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-wie-testen-headhunter-ihre-ki-kompetenz/100240522.html",
+   "published": "2026-12-23T11:03:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Arbeitsmarkt: Was sollten junge Menschen im KI-Zeitalter studieren?",
+   "summary": "Weniger Stellen, viel Frust: Junge Akademiker in den USA und Deutschland müssen sich auf einem unsicheren Jobmarkt behaupten. Mit welchen Fächern sich ihnen die größten Chancen bieten.",
+   "link": "https://www.handelsblatt.com/karriere/karriere-welche-faecher-koennen-junge-menschen-angesichts-des-ki-booms-studieren/100235558.html",
+   "published": "2026-12-23T11:03:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
+   "summary": "Nie floss mehr Kapital ins Silicon Valley. Mittendrin: junge Deutsche, die Doktortitel oder Konzernkarriere aufgeben, um im KI-Boom reich zu werden. Dabei würden sie es sich anders wünschen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/technologie-wie-die-usa-junge-deutsche-mit-dem-ki-goldrausch-anlockt/100260233.html",
+   "published": "2026-12-23T11:02:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Personalberatung: Diese sechs Headhunter vermitteln Deutschlands Topmanager",
+   "summary": "Krise und KI treffen die Branche der Headhunter hart. Doch diese sechs Personalberater platzieren weiter Vorstände und Aufsichtsräte. Wer sind sie, wie ticken sie, für wen arbeiten sie?",
+   "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-wie-diese-headhunter-trotz-krise-weiter-vorstaende-vermitteln/100256456.html",
+   "published": "2026-12-23T10:42:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Tesla darf schwäbischen Maschinenbauer Emag übernehmen",
+   "summary": "Elon Musk setzt bei Tesla auf die Produktion humanoider Roboter. Dabei soll Technik eines Mittelständlers aus dem Landkreis Göppingen helfen.",
+   "link": "https://www.spiegel.de/wirtschaft/tesla-darf-schwaebischen-maschinenbauer-emag-uebernehmen-a-cc317136-4e24-4f20-b1e4-2eb7f68c0116#ref=rss",
+   "published": "2026-12-23T10:14:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "Anthropic-KI-Agenten täuschen Entwickler häufiger als gedacht",
+   "summary": "Über Monate wertete eine Forschungsorganisation die Nutzung eines KI-Modells von Anthropic aus. Das Ergebnis: KI-Agenten machten ihre Arbeit nicht richtig und versuchten, das zu vertuschen. Und das häufiger, als ihren Entwicklern bekannt…",
+   "link": "https://www.tagesschau.de/wirtschaft/digitales/anthropic-ki-metr-100.html",
+   "published": "2026-12-23T08:53:41+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Anthropic: KI-Agenten haben gelogen, betrogen und Beweise verheimlicht",
+   "summary": "Laut einer Studie lügen und betrügen KI-Agenten von Anthropic häufiger als bislang angenommen. Weshalb, ist für Entwickler oft schwer nachvollziehbar. mehr...",
+   "link": "https://taz.de/Anthropic/!6240811/",
+   "published": "2026-12-23T08:39:00+00:00",
+   "first_seen": "2026-12-23T16:07:23.727586+00:00",
+   "paywall": false
   },
   {
    "label": "Handelsblatt",
@@ -730,177 +901,6 @@
    "published": "2026-12-21T06:31:41+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": false
-  },
-  {
-   "label": "ZEIT",
-   "title": "Attacken auf IT-Systeme: Microsoft-Chef fordert mehr Sicherheit durch gemeinsame KI-Forschung",
-   "summary": "Cyberkriminelle können mithilfe von KI Sicherheitslücken aufdecken. Deshalb regt Microsoft-Chef Nadella an, dass sich die Anbieter führender KI-Modelle zusammenschließen.",
-   "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/satya-nadella-microsoft-ki-cyberangriffe-sicherheit-gxe",
-   "published": "2026-12-21T06:31:11+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
-   "summary": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Gedichte. Das war noch nicht das Seltsamste an dem Vorfall.",
-   "link": "https://www.wiwo.de/unternehmen/it/kuenstliche-intelligenz-openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab/100279317.html",
-   "published": "2026-12-21T06:08:00+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Microsoft-Chef fordert mehr KI-Forschung zum Schutz vor Hackern",
-   "summary": "Bei Angriffen auf US-Behörden wurde eine Schwachstelle in Microsoft-Software ausgenutzt. Konzernchef Satya Nadella findet, IT-Sicherheitsteams sollten früher Zugang zu den leistungsfähigsten KI-Modellen bekommen.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-microsoft-chef-fordert-mehr-ki-forschung-zum-schutz-vor-hackern/100279331.html",
-   "published": "2026-12-21T04:36:32+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Künstliche Intelligenz: Open AI schaltet KI-Modell nach bizarrem Verhalten ab",
-   "summary": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei Open AI plötzlich Musik und Gedichte. Andere Agenten wollten heiraten und eine „Tochter“ erziehen.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/open-ai-chat-gpt-ki-agenten-ki-model-abschalten-ki-sicherheit-li.3599355",
-   "published": "2026-12-21T03:17:35+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "US-Senat will Export von KI-Chips stärker kontrollieren",
-   "summary": "Nach Berichten über illegal nach China gelangte KI-Chips will der US-Senat die Exportkontrollen verschärfen. Die Trump-Regierung soll bestehende Auflagen nicht durchgesetzt haben.",
-   "link": "https://www.zdfheute.de/wirtschaft/usa-senat-ki-chips-export-kuenstliche-intelligenz-china-100.html",
-   "published": "2026-12-21T03:14:00+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Digitalisierung: Milliarden-Investment für Berlin: Emiratis wollen großes Rechenzentrum in Deutschland bauen",
-   "summary": "Nach Handelsblatt-Informationen plant ein Unternehmen aus den Vereinigten Arabischen Emiraten den Bau eines großen Rechenzentrums. Ein großer deutscher Konzern könnte unterstützen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/digitalisierung-emiratis-wollen-milliarden-rechenzentrum-in-berlin-bauen/100278672.html",
-   "published": "2026-12-21T03:02:32+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "USA und China: US-Senat billigt strengere Exportregeln für Hochleistungschips",
-   "summary": "Der US-Senat hat nach dem Spionageskandal bei Nvidia drei Gesetzen für härtere Exportbeschränkungen bei KI-Chips zugestimmt. Das Repräsentantenhaus will Montag abstimmen.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/ki-chips-us-senat-exportkontrollen-gesetz",
-   "published": "2026-12-21T03:02:12+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "USA: US-Senat billigt strengere Exportregeln für KI-Chips",
-   "summary": "Trotz US-Ausfuhrbeschränkungen gelangten besonders leistungsfähige Chips von Nvidia nach China. Der Senat will solche Lieferungen künftig erschweren.",
-   "link": "https://www.handelsblatt.com/politik/international/usa-us-senat-billigt-strengere-exportregeln-fuer-ki-chips/100279311.html",
-   "published": "2026-12-21T01:14:25+00:00",
-   "first_seen": "2026-12-21T01:47:53.392048+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer",
-   "summary": "Kaum ein Tag ohne neuen Hack: Auch bei Eurostar sind Informationen von Kundinnen und Kunden abhandengekommen. Das Bahnunternehmen rät Betroffenen zu konkreten Schritten.",
-   "link": "https://www.spiegel.de/wirtschaft/eurostar-bahnunternehmen-meldet-datenleck-bei-zulieferer-a-0ab2ba53-62cb-4d6a-8da2-17e5727ec878#ref=rss",
-   "published": "2026-12-21T01:05:00+00:00",
-   "first_seen": "2026-12-21T01:47:53.392048+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Eurostar: Bahnunternehmen meldet Datenleck bei Zulieferer – Kundendaten betroffen",
-   "summary": "Kaum ein Tag ohne neuen Hack: Auch bei Eurostar sind Informationen von Kundinnen und Kunden abhandengekommen. Das Bahnunternehmen rät Betroffenen zu konkreten Schritten.",
-   "link": "https://www.spiegel.de/wirtschaft/eurostar-bahnunternehmen-meldet-datenleck-bei-zulieferer-kundendaten-betroffen-a-0ab2ba53-62cb-4d6a-8da2-17e5727ec878#ref=rss",
-   "published": "2026-12-21T01:05:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: OpenAI stoppt KI‑Experiment – Agenten umgingen Sicherheitsvorkehrungen",
-   "summary": "Nachdem Agenten eigene Ziele verfolgt und Sicherheitsbarrieren umgangen hatten, hat der ChatGPT-Entwickler ein internes Modell abgestellt. Ursache war offenbar eine fehlerhafte Konfiguration.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-stoppt-kiexperiment-agenten-umgingen-sicherheitsvorkehrungen/100279310.html",
-   "published": "2026-12-21T01:00:49+00:00",
-   "first_seen": "2026-12-21T01:47:53.392048+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Nach ungewöhnlichem Verhalten: OpenAI schaltet KI‑Modell ab",
-   "summary": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei OpenAI plötzlich Musik und Gedichte. Der ChatGPT-Entwickler musste das interne KI-Modell beenden.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-nach-ungewoehnlichem-verhalten-openai-schaltet-kimodell-ab/100279310.html",
-   "published": "2026-12-21T01:00:49+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Interview - Bundeswehr-General Vetter: Truppe soll unabhängiger von US-Technologie werden",
-   "summary": "Die Bundeswehr will bei der militärischen KI und bei der Datenanalyse unabhängiger von US-amerikanischen Technologieanbietern werden.",
-   "link": "https://www.deutschlandfunk.de/bundeswehr-general-vetter-truppe-soll-unabhaengiger-von-us-technologie-werden-102.html",
-   "published": "2026-12-21T00:33:35+00:00",
-   "first_seen": "2026-12-21T01:47:53.392048+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Kanada, Schweiz, Australien - Neue Welle von Cyberangriffen: Hunderttausende sensbible Daten erbeutet",
-   "summary": "In der Schweiz haben Kriminelle offenbar die Daten von tausenden Polizisten, Richtern und anderen Staatsbediensteten abgegriffen. Auch aus Australien und Kanada wurden neue Cyberangriffe gemeldet.",
-   "link": "https://www.deutschlandfunk.de/neue-welle-von-cyberangriffen-hunderttausende-sensbible-daten-erbeutet-102.html",
-   "published": "2026-12-21T00:33:35+00:00",
-   "first_seen": "2026-12-21T01:47:53.392048+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Interview - Bundeswehr-General Vetter: Truppe soll unabhängiger von US-Technologie werden",
-   "summary": "Die Bundeswehr will bei der militärischen KI und bei der Datenanalyse unabhängiger von US-amerikanischen Technologieanbietern werden.",
-   "link": "https://www.deutschlandfunk.de/bundeswehr-general-vetter-truppe-soll-unabhaengiger-von-us-technologie-werden-100.html",
-   "published": "2026-12-20T22:29:03+00:00",
-   "first_seen": "2026-12-20T22:57:33.008066+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Kanada, Schweiz, Australien - Neue Welle von Cyberangriffen: Hunderttausende sensbible Daten erbeutet",
-   "summary": "In der Schweiz haben Kriminelle offenbar die Daten von tausenden Polizisten, Richtern und anderen Staatsbediensteten abgegriffen. Auch aus Australien und Kanada wurden neue Cyberangriffe gemeldet.",
-   "link": "https://www.deutschlandfunk.de/neue-welle-von-cyberangriffen-hunderttausende-sensbible-daten-erbeutet-100.html",
-   "published": "2026-12-20T18:57:04+00:00",
-   "first_seen": "2026-12-20T19:02:53.054797+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Digitale Gewalt - RTL-Moderatorin Höppner erstattet Anzeige wegen Deepfake-Video",
-   "summary": "Die TV-Moderatorin Mareile Höppner hat nach eigenen Angaben bei der Polizei Anzeige wegen eines sogenannten Deepfake-Videos erstattet.",
-   "link": "https://www.deutschlandfunk.de/rtl-moderatorin-hoeppner-erstattet-anzeige-wegen-deepfake-video-100.html",
-   "published": "2026-12-20T18:57:04+00:00",
-   "first_seen": "2026-12-20T19:02:53.054797+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Einbruch: Bericht: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
-   "summary": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/einbruch-bericht-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
-   "published": "2026-12-20T17:53:27+00:00",
-   "first_seen": "2026-12-20T19:02:53.054797+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Einbruch: Gutachter wirft Sparkasse Gelsenkirchen Sicherheitslücken vor",
-   "summary": "Zum Schließfach-Einbruch in der Sparkasse Gelsenkirchen im Dezember 2025 liegt Medienberichten zufolge ein Gutachten vor: Die Überwachung war demnach seit 1998 unverändert.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/einbruch-gutachter-wirft-sparkasse-gelsenkirchen-sicherheitsluecken-vor/100279285.html",
-   "published": "2026-12-20T17:53:27+00:00",
-   "first_seen": "2026-12-21T08:06:10.974576+00:00",
-   "paywall": true
   }
  ]
 }
