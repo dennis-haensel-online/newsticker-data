@@ -1,6 +1,6 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-23T01:52:28.128224+00:00",
+ "updated": "2026-12-23T08:02:28.029446+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -18,6 +18,69 @@
    "link": "https://www.wiwo.de/unternehmen/it/sebastian-kurz-was-hat-der-ex-kanzler-mit-seiner-ki-firma-in-tel-aviv-vor/100267544.html",
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: „Wer nur auf mehr Effizienz setzt, wird austauschbar“",
+   "summary": "Sie spart täglich drei Stunden Arbeitszeit mit KI, sagt die Multi-Aufsichtsrätin und Professorin Yasmin Weiß. Für den Arbeitsmarkt der Zukunft hat sie eine Erfolgsformel erfunden.",
+   "link": "https://www.handelsblatt.com/technik/ki/technologie-die-konsequenz-der-ki-nutzung-ist-noch-gar-nicht-geklaert/100250168.html",
+   "published": "2026-12-23T07:31:00+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-Chips: Washington greift China an – und verprellt seine engsten Verbündeten",
+   "summary": "Der US-Kongress will China bei KI-Chips ausbremsen. Peking droht mit Vergeltung. Auf dem Spiel steht auch das Milliardengeschäft europäischer Konzerne.",
+   "link": "https://www.wiwo.de/politik/ausland/us-chipsanktionen-gegen-china-warum-asml-und-verbuendete-um-ihre-geschaefte-bangen/100279893.html",
+   "published": "2026-12-23T07:26:33+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI: Anthropic-Agenten täuschen Entwickler offenbar häufiger als gedacht",
+   "summary": "Eine Studie zeigt, dass KI-Agenten der Firma deutlich häufiger Ergebnisse verschleieren als bisher angenommen. Auch Anthropic selbst sieht erhebliche Risiken.",
+   "link": "https://www.handelsblatt.com/technik/ki/ki-anthropic-agenten-taeuschen-entwickler-offenbar-haeufiger-als-gedacht/100279900.html",
+   "published": "2026-12-23T06:13:52+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Morning Briefing: Roboter: Vorsprung da, Tempo fehlt",
+   "summary": "Deutschland spielt in der humanoiden Robotik vorn mit: Bei Agile Robots und Neura Robotics sind die Bücher voll. 2027 muss daraus der Schritt in die Werke werden.",
+   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-roboter-vorsprung-da-tempo-fehlt/100279713.html",
+   "published": "2026-12-23T05:22:18+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Morning Briefing Podcast: Robotik-Start-Ups müssen 2027 liefern / KI-Boom ja, aber wo bleibt der Gewinn?",
+   "summary": "Deutschland spielt in der humanoiden Robotik vorn mit: Bei Agile Robots und Neura Robotics sind die Bücher voll. 2027 muss daraus der Schritt in die Werke werden.",
+   "link": "https://www.handelsblatt.com/audio/podcast-morning-briefing/morning-briefing-podcast-robotik-start-ups-muessen-2027-liefern---ki-boom-ja-aber-wo-bleibt-der-gewinn/100279895.html",
+   "published": "2026-12-23T05:21:58+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Fingerprinting & Co: So analysieren Webseiten Ihr Surfverhalten",
+   "summary": "Wer glaubt, Cookies sind das größte Problem beim Datenschutz im Internet, irrt: Es gibt noch andere Technologien, die den Browser oder das Gerät erkennen - und sie sind völlig unsichtbar.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/fingerprinting-co-so-analysieren-webseiten-ihr-surfverhalten/100279884.html",
+   "published": "2026-12-23T04:16:04+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Arbeiten: Immer mit der Ruhe! Warum Langsamkeit für uns wieder wichtiger wird",
+   "summary": "Schnelligkeit galt traditionell als Ausweis besonderer Kompetenz. Doch künstliche Intelligenz könnte eine bislang unterschätzte Fähigkeit aufwerten: etwas auch langsam tun zu können.",
+   "link": "https://www.handelsblatt.com/karriere/karriere-warum-im-ki-zeitalter-die-langsamkeit-das-tempo-schlaegt/100277934.html",
+   "published": "2026-12-23T03:00:00+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
    "paywall": true
   },
   {
@@ -838,69 +901,6 @@
    "published": "2026-12-20T17:53:27+00:00",
    "first_seen": "2026-12-21T08:06:10.974576+00:00",
    "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "KI in der Geldanlage: „Wenn man nicht mit KI arbeitet, hat man keine Chance mehr“",
-   "summary": "Künstliche Intelligenz verändert die Finanzwelt, aber nicht überall. Source-4-Alpha-Vorstand Christian Funke erklärt, wo die wirklichen Veränderungen liegen.",
-   "link": "https://www.wiwo.de/finanzen/geldanlage/ki-in-der-geldanlage-warum-anlagestrategie-ohne-ki-keine-chance-mehr-hat/100278312.html",
-   "published": "2026-12-20T14:04:08+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Technologie: Wie Anthropic die Konkurrenz bremst",
-   "summary": "Der US-Konzern blockiert die KI-Forschung von Wettbewerbern mit seinen Modellen – für die eigene gilt die Sperre nicht.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-ki-forschung-wettbewerber-modelle-regulatory-capture-li.3599129",
-   "published": "2026-12-20T13:59:32+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Frankreich: Cyberangriff auf Crédit Mutuel Arkéa – 220 Millionen Euro Beute",
-   "summary": "Bei einem Cyberangriff auf das französische Geldhaus Crédit Mutuel Arkéa sind offenbar 220 Millionen Euro gestohlen worden – mehr als doppelt so viel wie zunächst angenommen. Gegen neun Verdächtige wird ermittelt.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss",
-   "published": "2026-12-20T13:14:00+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Neues Gesetz zur Vorratsdatenspeicherung: Es riecht nach Überwachungsstaat",
-   "summary": "Ein neues Gesetz verpflichtet Internet-Provider, IP-Adressen drei Monate lang zu speichern. Es gibt kaum Widerstand. mehr...",
-   "link": "https://taz.de/Neues-Gesetz-zur-Vorratsdatenspeicherung/!6240009/",
-   "published": "2026-12-20T13:09:00+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Zwischen KI und Traditionskunst: Wie das Neue in die Welt kommt",
-   "summary": "Abstraktes auf Fotopapier und chilenisches Design aus besseren Zeiten, während die KI im Überfluss heraushaut: Ausstellungen in Frankfurt im Dezember. mehr...",
-   "link": "https://taz.de/Zwischen-KI-und-Traditionskunst/!6236224/",
-   "published": "2026-12-20T12:49:00+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Kolumne „Inside America“: Warum der CEO von Anthropic mit seinem Pferd Calypso spricht",
-   "summary": "Die Künstliche Intelligenz ist im US-Mainstream angekommen. Die Rollen von Schurke und Held sind dabei meisterlich verteilt. Mit offenem Ende.",
-   "link": "https://www.handelsblatt.com/meinung/kolumnen/kolumne-inside-america-warum-der-ceo-von-anthropic-mit-seinem-pferd-calypso-spricht/100278791.html",
-   "published": "2026-12-20T11:43:42+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Cybersicherheit - Australien meldet Hackerangriff auf Innenministerium",
-   "summary": "Das australische Innenministerium ist Ziel eines Hackerangriffs geworden.",
-   "link": "https://www.deutschlandfunk.de/australien-meldet-hackerangriff-auf-innenministerium-100.html",
-   "published": "2026-12-20T08:51:23+00:00",
-   "first_seen": "2026-12-20T08:52:47.990567+00:00",
-   "paywall": false
   }
  ]
 }

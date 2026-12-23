@@ -1,7 +1,52 @@
 {
  "id": "ik",
- "updated": "2026-12-23T01:52:28.128224+00:00",
+ "updated": "2026-12-23T08:02:28.029446+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Studie - Befristete Arbeitsverträge besonders häufig bei jungen Menschen",
+   "summary": "Von befristeten Arbeitsverträgen sind besonders häufig junge Menschen, Beschäftigte ohne Berufsabschluss und Arbeitnehmer mit Migrationshintergrund betroffen.",
+   "link": "https://www.deutschlandfunk.de/befristete-arbeitsvertraege-besonders-haeufig-bei-jungen-menschen-100.html",
+   "published": "2026-12-23T07:56:20+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Sachsen - Landtag in Dresden beschließt Doppelhaushalt für 2027/2028",
+   "summary": "In Sachsen hat der Landtag den von der Minderheitsregierung eingebrachten Doppelhaushalt für die Jahre 2027 und 2028 beschlossen.",
+   "link": "https://www.deutschlandfunk.de/landtag-in-dresden-beschliesst-doppelhaushalt-fuer-2027-122.html",
+   "published": "2026-12-23T07:56:20+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Migration: Ab Januar weniger feste Kontrollen an deutschen Grenzen",
+   "summary": "Weniger stationäre Kontrollen, mehr mobile Fahndungen: Ab Januar soll sich der Alltag an deutschen Grenzen ändern. Wie das Bundesinnenministerium den Schritt begründet.",
+   "link": "https://www.wiwo.de/politik/deutschland/migration-ab-januar-weniger-feste-kontrollen-an-deutschen-grenzen/100279814.html",
+   "published": "2026-12-23T06:49:00+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Kritik an Boris Rhein: „Er redet über alles, nur nicht über Hessen“",
+   "summary": "Hessens Ministerpräsident blinkt nach rechts und kürzt bei Integration. Die Zustimmung für die CDU sinkt. Kein Wunder, meint der Grünen-Fraktionschef. mehr...",
+   "link": "https://taz.de/Kritik-an-Boris-Rhein/!6240387/",
+   "published": "2026-12-23T06:11:00+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Moderne - Die Sexuelle Befreiung",
+   "summary": "Das 20. Jahrhundert gilt als Epoche der sexuellen Freiheit, in der moralische Tabus gebrochen und Rechte für sexuelle Minderheiten erkämpft wurden. Aber stimmt das?",
+   "link": "https://www.zdf.de/video/dokus/zdfinfo-geschichte-der-liebe-100/zdfinfo-geschichte-der-liebe-moderne-die-sexuelle-befreiung-100",
+   "published": "2026-12-23T04:00:00+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Jemen - Huthis melden mindestens 17 Tote bei Angriff auf Lager bei Sanaa",
@@ -45,6 +90,15 @@
    "link": "https://taz.de/Spielfilm-We-Are-All-Strangers/!6240232/",
    "published": "2026-12-22T18:44:00+00:00",
    "first_seen": "2026-12-22T21:44:21.723684+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Dem Fachkräftemangel zum Trotz: Pflegehelferin in den Irak abgeschoben",
+   "summary": "In Schleswig-Holstein wird eine junge Frau nachts abgeholt und ausgeflogen. So etwas wollte die Landesregierung eigentlich vermeiden. mehr...",
+   "link": "https://taz.de/Dem-Fachkraeftemangel-zum-Trotz/!6240658/",
+   "published": "2026-12-22T16:58:00+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
    "paywall": false
   },
   {
@@ -217,15 +271,6 @@
    "published": "2026-12-18T16:38:19+00:00",
    "first_seen": "2026-12-18T18:31:00.283817+00:00",
    "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Flüchtlinge - Mindestens 14 Tote bei Bootsunglück vor Lampedusa",
-   "summary": "Beim Untergang eines Flüchtlingsboots in der Nähe der italienischen Insel Lampedusa sind mindestens 14 Menschen ums Leben gekommen.",
-   "link": "https://www.deutschlandfunk.de/mindestens-14-tote-bei-bootsunglueck-vor-lampedusa-100.html",
-   "published": "2026-12-18T13:20:08+00:00",
-   "first_seen": "2026-12-18T13:30:15.869598+00:00",
-   "paywall": false
   }
  ]
 }

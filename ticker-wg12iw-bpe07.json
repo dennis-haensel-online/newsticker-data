@@ -1,7 +1,70 @@
 {
  "id": "wg12iw-bpe07",
- "updated": "2026-12-23T01:52:28.128224+00:00",
+ "updated": "2026-12-23T08:02:28.029446+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "New York Times - Nvidia-Chips in iranischen Drohnen gefunden",
+   "summary": "Einem Medienbericht zufolge sind hochmoderne Chips des Nvidia-Konzerns in iranischen Drohnen gefunden worden.",
+   "link": "https://www.deutschlandfunk.de/nvidia-chips-in-iranischen-drohnen-gefunden-102.html",
+   "published": "2026-12-23T07:56:20+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-Chips: Washington greift China an – und verprellt seine engsten Verbündeten",
+   "summary": "Der US-Kongress will China bei KI-Chips ausbremsen. Peking droht mit Vergeltung. Auf dem Spiel steht auch das Milliardengeschäft europäischer Konzerne.",
+   "link": "https://www.wiwo.de/politik/ausland/us-chipsanktionen-gegen-china-warum-asml-und-verbuendete-um-ihre-geschaefte-bangen/100279893.html",
+   "published": "2026-12-23T07:26:33+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Nvidia-Chef: Jensen Huang plant seine Nachfolge und bildet ein Übergangsteam",
+   "summary": "Nvidia baut für den Fall eines plötzlichen Ausfalls von Jensen Huang vor: Der Konzernchef hat einen schriftlichen Nachfolgeplan vorgelegt.",
+   "link": "https://www.wiwo.de/unternehmen/it/nvidia-chef-jensen-huang-plant-nachfolge-und-bildet-ein-uebergangsteam/100279908.html",
+   "published": "2026-12-23T06:54:33+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Nvidia: Jensen Huang legt Plan für seine Nachfolge vor",
+   "summary": "Als Nvidia-Gründer Jensen Huang zuletzt wegen einer Affäre zeitweilig abtreten musste, erschien der Konzern kopflos. In Zukunft will der Chiphersteller besser vorbereitet sein.",
+   "link": "https://www.spiegel.de/wirtschaft/nvidia-jensen-huang-legt-plan-fuer-seine-nachfolge-vor-a-03aed883-43a7-4b16-aaf5-83b85d97e9a4#ref=rss",
+   "published": "2026-12-23T06:27:00+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Chiphersteller: Nach Kritik an Führungskultur: Nvidia-Chef Huang legt Plan für plötzlichen Ausfall vor",
+   "summary": "Die Ratingagentur S P stuft den Konzern wegen Mängeln in der Unternehmensführung herab. Mit Reformen will Nvidia das ändern und auch Exportkontrollen besser einhalten.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
+   "published": "2026-12-23T06:23:09+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Gewinn-Ausschüttungen: Dividenden-Rekord für Dax-Aktionäre erwartet",
+   "summary": "Die meisten Konzerne in Dax und MDax erhöhen für das Geschäftsjahr 2026 voraussichtlich die Gewinnausschüttung für ihre Anteilseigner. Doch bei einigen Unternehmen gehen Aktionäre leer aus.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/gewinn-ausschuettungen-dividenden-rekord-fuer-dax-aktionaere-erwartet/100279874.html",
+   "published": "2026-12-23T04:00:13+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Aktie im Blick: Das gibt es nur einmal – mehr als 1000 Prozent seit Ende 2023",
+   "summary": "Wer vor rund drei Jahren in Siemens-Energy-Aktien investierte, verzeichnet heute einen enormen Zuwachs. 2027 dürfte der Kurs des Dax-Konzerns wieder stark schwanken. Was heißt das für Anleger?",
+   "link": "https://www.handelsblatt.com/finanzen/aktie-im-blick-das-gibt-es-nur-einmal-mehr-als-1000-prozent-seit-ende-2023/100279418.html",
+   "published": "2026-12-23T03:00:00+00:00",
+   "first_seen": "2026-12-23T08:02:28.029446+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Baltikum - Litauen schränkt Immobilienkauf für Russen und Belarussen weiter ein",
@@ -503,42 +566,6 @@
    "summary": "Die Techniker Krankenkasse hat Millionen Versicherte in Deutschland. Im kommenden Jahr könnten Hunderttausende dazukommen.",
    "link": "https://www.wiwo.de/unternehmen/versicherer/fusion-tk-will-mit-anderer-krankenkasse-fusionieren/100279080.html",
    "published": "2026-12-18T17:12:05+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Rüstung: Triebwerksbauer MTU erwägt Gegengebot für britische Melrose",
-   "summary": "Der Münchner Triebwerksbauer erwägt eine milliardenschwere Übernahme des britischen Rivalen GKN Aerospace. Ein möglicher Bieterwettstreit mit zwei Finanzinvestoren verunsichert die Anleger.",
-   "link": "https://www.handelsblatt.com/unternehmen/industrie/ruestung-triebwerksbauer-mtu-erwaegt-gegengebot-fuer-britische-melrose/100279053.html",
-   "published": "2026-12-18T16:27:56+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Heftige Kritik von Unternehmer: Herrenknecht poltert: Hausverbot für Özdemir",
-   "summary": "Martin Herrenknecht meint es offenbar ernst: Baden-Württembergs Ministerpräsident Cem Özdemir soll ein Jahr lang nicht in sein Werk kommen. Dabei hat der Regierungschef gar nicht gefragt.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/heftige-kritik-von-unternehmer-herrenknecht-poltert-hausverbot-fuer-oezdemir/100278865.html",
-   "published": "2026-12-18T14:10:52+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geständnis ohne Gegenleistung?: Wirecard: Verteidiger des Kronzeugen fordern mildes Urteil",
-   "summary": "Im Wirecard-Prozess steht der Kronzeuge vor unerfreulichen Aussichten: Trotz Geständnisses und der Kooperation mit den Ermittlern will die Staatsanwaltschaft ihn jahrelang ins Gefängnis schicken.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/gestaendnis-ohne-gegenleistung-wirecard-verteidiger-des-kronzeugen-fordern-mildes-urteil/100279021.html",
-   "published": "2026-12-18T14:00:17+00:00",
-   "first_seen": "2026-12-18T18:31:00.283817+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
-   "summary": "Nie floss mehr Kapital ins Silicon Valley. Mittendrin: junge Deutsche, die Doktortitel oder Konzernkarriere aufgeben, um im KI-Boom reich zu werden. Dabei würden sie es sich anders wünschen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/technologie-warum-immer-mehr-deutsche-ki-experten-nach-kalifornien-auswandern/100260233.html",
-   "published": "2026-12-18T13:47:00+00:00",
    "first_seen": "2026-12-18T18:31:00.283817+00:00",
    "paywall": true
   }
