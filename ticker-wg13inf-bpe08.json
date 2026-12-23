@@ -1,6 +1,6 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-22T21:44:21.723684+00:00",
+ "updated": "2026-12-23T01:52:28.128224+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -19,6 +19,15 @@
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - offenbar KI für Attacke genutzt",
+   "summary": "Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-offenbar-ki-fuer-attacke-genutzt-104.html",
+   "published": "2026-12-23T01:49:00+00:00",
+   "first_seen": "2026-12-23T01:52:28.128224+00:00",
+   "paywall": false
   },
   {
    "label": "DLF",
@@ -889,15 +898,6 @@
    "title": "Cybersicherheit - Australien meldet Hackerangriff auf Innenministerium",
    "summary": "Das australische Innenministerium ist Ziel eines Hackerangriffs geworden.",
    "link": "https://www.deutschlandfunk.de/australien-meldet-hackerangriff-auf-innenministerium-100.html",
-   "published": "2026-12-20T08:51:23+00:00",
-   "first_seen": "2026-12-20T08:52:47.990567+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Medienbericht - KI soll offenbar einige Aufgaben von Fluglotsen in USA übernehmen",
-   "summary": "Die US-Luftfahrtbehörde FAA will offenbar einige Fluglotsen-Aufgaben von Künstlicher Intelligenz ausführen lassen. Die Bestrebungen von FAA-Chef Bryan Bedford befänden sich in einem frühen Stadium, berichtete die \"New York Times\" unter…",
-   "link": "https://www.deutschlandfunk.de/ki-soll-offenbar-einige-aufgaben-von-fluglotsen-in-usa-uebernehmen-102.html",
    "published": "2026-12-20T08:51:23+00:00",
    "first_seen": "2026-12-20T08:52:47.990567+00:00",
    "paywall": false
