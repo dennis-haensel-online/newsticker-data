@@ -1,6 +1,6 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-23T21:43:14.242329+00:00",
+ "updated": "2026-12-24T02:04:17.201297+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -18,6 +18,33 @@
    "link": "https://www.wiwo.de/unternehmen/it/sebastian-kurz-was-hat-der-ex-kanzler-mit-seiner-ki-firma-in-tel-aviv-vor/100267544.html",
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Cyberattacke - Finanzdienstleister Paycenter von Hackerangriff betroffen",
+   "summary": "Der auf Kunden mit wenig Geld sowie Asylbewerber spezialisierte Finanzdienstleister Paycenter ist Opfer eines Hackerangriffs geworden.",
+   "link": "https://www.deutschlandfunk.de/finanzdienstleister-paycenter-von-hackerangriff-betroffen-106.html",
+   "published": "2026-12-24T01:43:40+00:00",
+   "first_seen": "2026-12-24T02:04:17.201297+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+   "summary": "Aus der KI-Branche gibt es regelmäßig Warnungen, die Technologie könne außer Kontrolle geraten. Sam Altman, der Chef von OpenAI, hätte gern eine Behörde, die den Entwicklern Grenzen setzt.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280075.html",
+   "published": "2026-12-24T00:13:44+00:00",
+   "first_seen": "2026-12-24T02:04:17.201297+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
+   "summary": "Aus der KI-Branche gibt es regelmäßig Warnungen, die Technologie könne außer Kontrolle geraten. Der Vorreiter OpenAI hätte gern eine Behörde, die den Entwicklern Grenzen setzt.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/kuenstliche-intelligenz-openai-chef-will-us-behoerde-zur-ki-regulierung/100280076.html",
+   "published": "2026-12-23T23:59:17+00:00",
+   "first_seen": "2026-12-24T02:04:17.201297+00:00",
    "paywall": true
   },
   {
@@ -872,33 +899,6 @@
    "summary": "Wird künstliche Intelligenz sich irgendwann ohne menschliches Zutun selbst optimieren – und damit den Menschen als Erfinder:in ablösen? Forschende haben da Zweifel. mehr...",
    "link": "https://taz.de/Selbstverbessernde-KI-Fuehrt-das-zum-Kollaps-oder-zur-Superintelligenz/!6236347/",
    "published": "2026-12-21T12:41:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Künstliche Intelligenz: Open AI schaltet KI-Modell nach bizarrem Verhalten ab",
-   "summary": "KI, die sich eigentlich mit einem Computerchip beschäftigen sollte, schrieb bei Open AI plötzlich Musik und Gedichte. Andere Agenten wollten heiraten und eine „Tochter“ erziehen.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/open-ai-ki-agenten-kuenstliche-intelligenz-chip-optimierung-eim1-li.3599461",
-   "published": "2026-12-21T11:33:54+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Künstliche Intelligenz: Eine„KI-Hochzeit“ ist noch kein Grund zur Panik. Aber wer so kommuniziert, hat kein Vertrauen verdient",
-   "summary": "Wie rührend: Künstliche Intelligenzen sollen Gedichte geschrieben und eine Hochzeit geplant haben. Konzerne wie Open AI müssen mehr Aufklärung schaffen.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/kuenstliche-intelligenz-open-ai-ki-agenten-hochzeit-transparenz-kommentar-li.3599459",
-   "published": "2026-12-21T11:28:22+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Bayern: Telekom plant KI-Rechenzentrum bei Schweinfurt",
-   "summary": "Mit der KI wachsen auch die Rechenzentren. Die Deutsche Telekom kündigt nun den Bau eines großen Standorts in Bayern an. Ein weiterer Konzern plant offenbar ein Rechenzentrum im Großraum Berlin.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/bayern-telekom-plant-ki-rechenzentrum-bei-schweinfurt-a-456dcbee-a0a7-4ce7-a515-ae8dde31d715#ref=rss",
-   "published": "2026-12-21T10:59:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": false
   }
