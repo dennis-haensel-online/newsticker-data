@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:04:17.201297+00:00",
+ "updated": "2026-12-24T09:39:11.142046+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -38,12 +38,642 @@
    "paywall": true
   },
   {
+   "label": "Handelsblatt",
+   "title": "Bundespräsident: Steinmeier würdigt in Weihnachtsansprache Vielfalt und ruft zu Dankbarkeit auf",
+   "summary": "Der Bundespräsident dankt Menschen, die sich für das Gemeinwohl einsetzen, und ruft dazu auf, das weiter zu tun – „ganz gleich, wer regiert“. Woraus das Staatsoberhaupt Hoffnung schöpft.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundespraesident-steinmeier-wuerdigt-vielfalt-und-ruft-zu-dankbarkeit-auf/100280126.html",
+   "published": "2026-12-24T09:30:59+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Flüssigerdgas: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa",
+   "summary": "Ab Januar entfallen wegen EU-Sanktionen Gaslieferungen aus Russland. Laut einem US-Diplomaten planen die USA die Lücke zu füllen – Angebote werden noch eingeholt.",
+   "link": "https://www.wiwo.de/politik/ausland/fluessigerdgas-usa-planen-lng-lieferungen-fuer-45-milliarden-dollar-nach-europa/100280123.html",
+   "published": "2026-12-24T09:30:09+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Weihnachten - Kirchen rufen zu Zuversicht und Nächstenliebe auf",
+   "summary": "Vertreter der christlichen Kirchen in Deutschland haben zu Weihnachten zu Zuversicht und Nächstenliebe aufgerufen. Der Vorsitzende der Deutschen Bischofskonferenz, Wilmer, sagte, Deutschland sei ein gutes Land. Vieles funktioniere und das…",
+   "link": "https://www.deutschlandfunk.de/kirchen-rufen-zu-zuversicht-und-naechstenliebe-auf-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Sachsen-Anhalt - Nach Medienberichten über vorbestraften AfD-Büroleiter - Richterbund fordert Erklärung von Justizminister",
+   "summary": "Der Deutsche Richterbund hat vom Justizminister der AfD-Regierung in Sachsen-Anhalt, Brämer, Aufklärung zur Einstellung eines vorbestraften Büroleiters verlangt.",
+   "link": "https://www.deutschlandfunk.de/nach-medienberichten-ueber-vorbestraften-afd-bueroleiter-richterbund-fordert-erklaerung-von-justizmi-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "\"Unerlaubte Nutzung\" - SpaceX bestätigt erstmals: Haben Satellitennetzwerk Starlink für die Ukraine eingeschränkt",
+   "summary": "Das US-Unternehmen SpaceX hat erstmals bestätigt, sein Satellitennetzwerk Starlink für die Ukraine eingeschränkt zu haben.",
+   "link": "https://www.deutschlandfunk.de/spacex-bestaetigt-erstmals-haben-satellitennetzwerk-starlink-fuer-die-ukraine-eingeschraenkt-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Konflikt mit Afghanistan - Mindestens 13 Tote nach mutmaßlichem Selbstmordattentat in Pakistan",
+   "summary": "Bei einem mutmaßlichen Selbstmordattentat im Nordwesten Pakistans sind mindestens 13 Menschen getötet worden.",
+   "link": "https://www.deutschlandfunk.de/mindestens-13-tote-nach-mutmasslichem-selbstmordattentat-in-pakistan-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Beziehungen zu China - Europaabgeordneter Gahler fordert Zusammenarbeit mit den USA nach Exportbeschränkungen für Computerchips",
+   "summary": "Der Europaabgeordnete Gahler rät bei den geplanten Chip-Exportbeschränkungen für China zu einer Zusammenarbeit zwischen EU und USA.",
+   "link": "https://www.deutschlandfunk.de/europaabgeordneter-gahler-fordert-zusammenarbeit-mit-den-usa-nach-exportbeschraenkungen-fuer-compute-102.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Religion - Präsidentin von katholischem Laiengremium warnt vor Anbiederung an rechten Zeitgeist - Kritik an JD Vance",
+   "summary": "Die Präsidentin des Zentralkomitees der deutschen Katholiken, Stetter-Karp, hat Christen vor einer Anbiederung an einen rechten Zeitgeist gewarnt.",
+   "link": "https://www.deutschlandfunk.de/praesidentin-von-katholischem-laiengremium-warnt-vor-anbiederung-an-rechten-zeitgeist-kritik-an-jd-v-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Außenhandel - USA und China verlängern Frist im Zollstreit",
+   "summary": "Die USA und China haben sich in ihrem Zollkonflikt auf eine Verlängerung ihres Handelsfriedens um sechs Monate geeinigt.",
+   "link": "https://www.deutschlandfunk.de/usa-und-china-verlaengern-frist-im-zollstreit-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Fünf Tage nach Unfall - Bahnstrecke bei Potsdam nach ICE-Unfall wieder frei",
+   "summary": "Fünf Tage nach einem ICE-Unfall bei Potsdam sind die Reparaturarbeiten an der Strecke beendet.",
+   "link": "https://www.deutschlandfunk.de/bahnstrecke-bei-potsdam-nach-ice-unfall-wieder-frei-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Zahlen der Bundespolizei - Mehr Angriffe auf Beschäftigte im Bahnverkehr als im Vorjahreszeitraum",
+   "summary": "Die Bundespolizei hat in diesem Jahr bis Oktober mehr als 3.100 Angriffe auf Beschäftigte im Bahnverkehr verzeichnet.",
+   "link": "https://www.deutschlandfunk.de/mehr-angriffe-auf-beschaeftigte-im-bahnverkehr-als-im-vorjahreszeitraum-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Flug- und Straßenverkehr - Schneestürme in den USA durchkreuzen an Weihnachten Reisepläne von Millionen Menschen",
+   "summary": "In den USA haben Winterstürme mit Schnee und Starkregen zu zahlreichen Flugausfällen und Behinderungen im Straßenverkehr geführt.",
+   "link": "https://www.deutschlandfunk.de/schneestuerme-in-den-usa-durchkreuzen-an-weihnachten-reiseplaene-von-millionen-menschen-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Bundesinnenministerium - Asyl-Klagen: Dauer der Verfahren nimmt wieder zu",
+   "summary": "Die Dauer von Gerichtsverfahren zu Asylentscheidungen hat in diesem Jahr zugenommen.",
+   "link": "https://www.deutschlandfunk.de/asyl-klagen-dauer-der-verfahren-nimmt-wieder-zu-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Förderprogramm - Bundesfamilienministerin Prien bezeichnet Umbau bei \"Demokratie Leben\" als Weiterentwicklung",
+   "summary": "Bundesfamilienministerin Prien hat den Vorwurf zurückgewiesen, das Förderprogramm \"Demokratie Leben\" abzuwickeln.",
+   "link": "https://www.deutschlandfunk.de/bundesfamilienministerin-prien-bezeichnet-umbau-bei-demokratie-leben-als-weiterentwicklung-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Kontroverse Debatten - BAMF zieht Sprachempfehlungen für private Gespräche über Migration zurück",
+   "summary": "Das Bundesamt für Migration und Flüchtlinge hat online gestellte Sprachempfehlungen für kontroverse Gespräche an Weihnachten zurückgezogen.",
+   "link": "https://www.deutschlandfunk.de/bamf-zieht-sprachempfehlungen-fuer-private-gespraeche-ueber-migration-zurueck-110.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "El Niño - Verschüttete Bergleute in Bolivien gerettet - Mindestens 61 Tote nach Schlammlawine in Peru",
+   "summary": "In Bolivien sind 26 Bergleute gerettet worden, die nach Überflutungen in einer Goldmine eingeschlossen waren.",
+   "link": "https://www.deutschlandfunk.de/verschuettete-bergleute-in-bolivien-gerettet-mindestens-61-tote-nach-schlammlawine-in-peru-100.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Angemessene Förderung - Parasportler machen mit Weihnachtsgedicht auf Missstände aufmerksam",
+   "summary": "Mehrere deutsche Parasportler haben mit einem Video zu Weihnachten auf die Missstände im deutschen Sportsystem aufmerksam gemacht.",
+   "link": "https://www.deutschlandfunk.de/parasportler-machen-mit-weihnachtsgedicht-auf-missstaende-aufmerksam-102.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Großbritannien - Zahn von rund 700.000 Jahre altem Steppenmammut gefunden",
+   "summary": "In Großbritannien hat ein Mädchen einen einen rund 700.000 Jahre alten versteinerten Steppenmammutzahn gefunden.",
+   "link": "https://www.deutschlandfunk.de/zahn-von-rund-700-000-jahre-altem-steppenmammut-gefunden-102.html",
+   "published": "2026-12-24T09:28:54+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Zollstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
+   "summary": "Peking und Washington verschaffen sich im Zollstreit ein weiteres halbes Jahr Zeit. Doch der Streit um den Zugang Chinas zu modernen KI-Chips belastet die Beziehungen.",
+   "link": "https://www.wiwo.de/politik/ausland/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280122.html",
+   "published": "2026-12-24T09:06:52+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "In dieser Bahn sitzt der Weihnachtsmann",
+   "summary": "In Warschau ist zur Weihnachtszeit eine ganz besondere Straßenbahn unterwegs. Die kostenlose Tour ist heiß begehrt und wer mitfahren möchte, muss beim Reservieren schnell sein.",
+   "link": "https://www.zdfheute.de/video/polen-weihnachtsmann-strassenbahn-video-100.html",
+   "published": "2026-12-24T09:02:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
    "label": "WiWo",
    "title": "Geschäfte in Tel Aviv: Die KI-Firma von Sebastian Kurz geht steil – und polarisiert",
    "summary": "Der gefallene Politpopstar aus Österreich hat in Israel eine Firma für Cybersicherheit gegründet. Sie ist drei Milliarden Dollar wert – und passt zu ihm.",
    "link": "https://www.wiwo.de/unternehmen/it/sebastian-kurz-was-hat-der-ex-kanzler-mit-seiner-ki-firma-in-tel-aviv-vor/100267544.html",
    "published": "2026-12-24T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Das war 2026 - Bilder eines Jahres",
+   "summary": "2026: ein Jahr, das noch lange nachhallen wird - politisch, gesellschaftlich, emotional. Der Jahresrückblick ruft die prägenden Momente und Bilder noch einmal auf.",
+   "link": "https://www.zdfheute.de/video/heute-nachrichten/album-2026-jahresrueckblick-100.html",
+   "published": "2026-12-24T09:00:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Nikkei und Topix: Asien-Börsen nach verlängertem Handelsabkommen zwischen USA und China im Aufwind",
+   "summary": "Die verlängerte Zollpause zwischen den beiden Ländern stützt Asiens Börsen. China droht jedoch mit Exportkontrollen für Seltene Erden. Auto-Aktien reagieren derweil auf eine mögliche Allianz.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/nikkei-und-topix-asien-boersen-nach-verlaengertem-handelsabkommen-im-aufwind/100280118.html",
+   "published": "2026-12-24T08:58:58+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Tipps von Experten: So schadet der Winter Ihrem Hörgerät nicht",
+   "summary": "Die Technik in einem Hörsystem ist empfindlich, Feuchtigkeit und Winterkälte können ihr zusetzen. Hörakustiker über die Dos (Mütze tragen!) und Don'ts (im Auto liegen lassen!).",
+   "link": "https://www.handelsblatt.com/technik/medizin/tipps-von-experten-so-schadet-der-winter-ihrem-hoergeraet-nicht/100280127.html",
+   "published": "2026-12-24T08:56:04+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Uhren: Bei Artketing fehlt kein „M“ – Zeit für Kunst in der Uhrenbranche",
+   "summary": "Die Uhrenbranche sucht den Flirt mit der Kunst. Unter dem Begriff Artketing läuft der Transfer von Kunstanspruch in kommerziellen Mehrwert.",
+   "link": "https://www.wiwo.de/leben/uhren-bei-artketing-fehlt-kein-m-zeit-fuer-kunst-in-der-uhrenbranche/100273217.html",
+   "published": "2026-12-24T08:51:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Bundespolitik +++: Richterbund fordert Erklärung von AfD-Justizminister",
+   "summary": "Kindergeld-Erhöhung verspätet – Grüne verlangen Zusage +++ Waffenverfahren wegen AfD-Einstufung sollen ruhen +++ Siegmund plant Gesetz zur Kündigung der Rundfunkverträge +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-richterbund-fordert-stellungnahme-von-afd-justizminister/100137034.html",
+   "published": "2026-12-24T08:50:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Die Wahrheit: Schneeflöckchen des Grauens",
+   "summary": "Die wahre Weihnachtsgeschichte: Wie durch ein festliches Kindheitstrauma das ganze Leben zum Glühweinsumpf wird. mehr...",
+   "link": "https://taz.de/Die-Wahrheit/!6235285/",
+   "published": "2026-12-24T08:49:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Weihnachtsansprache: Steinmeier würdigt Vielfalt und ermutigt zur Dankbarkeit",
+   "summary": "Der Bundespräsident dankt Menschen, die sich für das Gemeinwohl einsetzen, und ruft dazu auf, das weiter zu tun – „ganz gleich, wer regiert“.",
+   "link": "https://www.wiwo.de/politik/deutschland/weihnachtsansprache-steinmeier-wuerdigt-vielfalt-und-ermutigt-zur-dankbarkeit/100280119.html",
+   "published": "2026-12-24T08:48:05+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Gasversorgung: USA planen offenbar LNG-Lieferungen für 45 Milliarden Dollar nach Europa",
+   "summary": "Laut einem US-Botschafter wollen die USA russisches Flüssigerdgas in Europa ersetzen. Über Belgien sollen die Lieferungen auf den Kontinent gelangen. Doch sie müssen mit Konkurrenz rechnen.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/energie-usa-planen-offenbar-grosse-lng-lieferungen-nach-europa/100280121.html",
+   "published": "2026-12-24T08:47:10+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "wochentaz-Podcast: Ist der Mensch gut oder schlecht?",
+   "summary": "Jedes Jahr an Weihnachten diskutiert unser Autor mit seiner Mutter, ob der Mensch gut ist oder schlecht. In diesem Jahr fährt er mit Zweifeln zu ihr. mehr...",
+   "link": "https://taz.de/wochentaz-Podcast/!6240447/",
+   "published": "2026-12-24T08:47:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Christliche Bildkunst: Als Peter Paul Rubens das Leben fand",
+   "summary": "Malerfürst Peter Paul Rubens gab der Weihnachts­geschichte eine barocke Weltlichkeit. Die taucht auch bei Hannah Arendts Gedanken zur Natalität auf. mehr...",
+   "link": "https://taz.de/Christliche-Bildkunst/!6238484/",
+   "published": "2026-12-24T08:36:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Rundfunkfreiheit in Sachsen-Anhalt: Rückenwind für Radio Corax",
+   "summary": "Die regierende AfD hat den freien Sender aus Halle (Saale) zum Feind erklärt. Und damit eine Unterstützungswelle losgetreten. mehr...",
+   "link": "https://taz.de/Rundfunkfreiheit-in-Sachsen-Anhalt/!6235377/",
+   "published": "2026-12-24T08:34:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Ukraine: „Der Ausblick ist düster“ – Ukraine fällt in die Rezession",
+   "summary": "Die russischen Angriffe treffen die ukrainische Wirtschaft hart. Ökonomen erwarten, dass sich die Krise im neuen Jahr noch verschärft. Nur ein Sektor wächst noch.",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-der-ausblick-ist-duester-ukraine-faellt-in-die-rezession/100274160.html",
+   "published": "2026-12-24T08:30:04+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Ukraine-Krieg +++: Erste von drei Waffenruhen in Kraft – USA überwachen Feuerpause",
+   "summary": "Selenskyj schlägt Trump längere Waffenruhe vor +++ Geheimdienste vermuten offenbar russische Sabotage bei Explosionen in Serbien +++ Ukraine meldet Angriff auf Rot-Kreuz-Büros in Kiew +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-in-kraft-usa-ueberwachen-feuerpause/27982126.html",
+   "published": "2026-12-24T08:22:21+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Nahost-Konflikt +++: Iran zerstört US-Seedrohne in Straße von Hormus",
+   "summary": "Hisbollah kündigt Protest-Stopp über Weihnachten an +++ Saudi-Arabien wehrt Huthi-Rakete ab – Rebellen melden Angriffe +++ Irak meldet Drohnenangriffe auf zwei Öltanker +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/nahost-konflikt-iran-zerstoert-us-seedrohne-in-strasse-von-hormus/100136895.html",
+   "published": "2026-12-24T08:17:06+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Rüster und „Herr der Ringe“: Waffenflut aus Mittelerde",
+   "summary": "Von Palantir bis Onodrim: Warum Verteidigungs-Start-ups Namen aus „Herr der Ringe“ wählen, wie das rechtlich möglich ist und was Tolkien dazu sagen würde.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/palantir-anduril-co.-warum-ruestungs-start-ups-tolkien-waehlen/100278524.html",
+   "published": "2026-12-24T08:14:41+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Sozialwissenschaftler Martin Bujard: „Viele wollen zwei Kinder“",
+   "summary": "Aber dann kommt die Realität dazwischen. Ein Gespräch mit Martin Bujard über Geburtenraten und warum es eine bessere Familienpolitik braucht. mehr...",
+   "link": "https://taz.de/Sozialwissenschaftler-Martin-Bujard/!6235313/",
+   "published": "2026-12-24T08:03:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Konflikt im Libanon: Hisbollah kündigt Protest-Stopp über Weihnachten an",
+   "summary": "Immer wieder legen Straßenaktionen der Hisbollah im Libanon Teile der Hauptstadt Beirut lahm. Über die Weihnachtsfeiertage soll nun eine Pause eingelegt werden.",
+   "link": "https://www.handelsblatt.com/politik/international/konflikt-im-libanon-hisbollah-kuendigt-protest-stopp-ueber-weihnachten-an/100280116.html",
+   "published": "2026-12-24T08:00:01+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Automatisiertes Fahren in Deutschland: Teslas dürfen bald selbst lenken",
+   "summary": "Hinterm Steuer muss aber noch eine Person sitzen, die jederzeit die Kontrolle übernehmen kann. Deutschland folgt damit dem Beispiel der Niederlande. mehr...",
+   "link": "https://taz.de/Automatisiertes-Fahren-in-Deutschland/!6240853/",
+   "published": "2026-12-24T07:58:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Weltweiter Geburtenrückgang: Die Kinderlein kommen nicht",
+   "summary": "In fast allen Ländern der Welt fallen die Geburtenraten oft schneller als angenommen. Woran liegt das? Ein Faktencheck. mehr...",
+   "link": "https://taz.de/Weltweiter-Geburtenrueckgang/!6238508/",
+   "published": "2026-12-24T07:57:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Zweitägige Weihnachts-Waffenruhe in Kraft getreten",
+   "summary": "Unter Vermittlung durch die USA hatten sich Kiew und Moskau auf drei je zweitägige Feuerpausen geeinigt. Die erste trat am späten Abend in Kraft und gilt bis zum Ende des Freitags.",
+   "link": "https://www.zdfheute.de/politik/ausland/waffenruhe-weihnachten-in-kraft-ukraine-krieg-russland-100.html",
+   "published": "2026-12-24T07:53:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Wein als Investment: Lohnt es sich, in Wein zu investieren?",
+   "summary": "Für manche Spitzenweine zahlen Sammler Zehntausende Euro. Wie man geeignete Flaschen findet, was die Lagerung kostet und warum der Wiederverkauf Geduld verlangt",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/wein-investment-geldanlage-sommelier-rotwein-wert",
+   "published": "2026-12-24T07:48:35+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Lesch: Warum sich die Energiewende wirklich lohnt",
+   "summary": "100 Milliarden Euro gibt Deutschland jährlich für Öl, Gas und Kohle aus. Physiker Harald Lesch erklärt bei Lanz+Precht, warum sich die Energiewende langfristig rechnet.",
+   "link": "https://www.zdfheute.de/video/lup-energiewende-video-100.html",
+   "published": "2026-12-24T07:46:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "Warum Tschechien auf Weihnachtsfilme spezialisiert ist",
+   "summary": "Jedes Jahr hat in Tschechien ein neuer Weihnachtsfilm an Heiligabend Premiere - und fährt regelmäßig Rekordquoten ein. Die Produktionen sind aufwändig und Gesprächsstoff im ganzen Land. Von Marianne Allweiss.",
+   "link": "https://www.tagesschau.de/wirtschaft/weihnachtsfilme-tschechien-100.html",
+   "published": "2026-12-24T07:31:18+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "USA und China verlängern Pause im Zollstreit um sechs Monate",
+   "summary": "Die USA und China haben sich auf eine Verlängerung ihrer Handelsstreit-Pause bis zum 10. Juli 2027 verständigt. Die zuletzt vereinbarte Frist wäre im Januar ausgelaufen.",
+   "link": "https://www.zdfheute.de/wirtschaft/usa-trump-handelsstreit-pause-china-verlaengert-100.html",
+   "published": "2026-12-24T07:17:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Steuern: Griechenlands Steuerwunder – und was Deutschland davon lernen kann",
+   "summary": "Mit digitalen Rechnungen, vernetzten Daten und Künstlicher Intelligenz geht Athen gegen Steuerhinterziehung vor. Der finanzielle Ertrag ist beträchtlich.",
+   "link": "https://www.handelsblatt.com/politik/international/steuern-griechenlands-steuerwunder-und-was-deutschland-davon-lernen-kann/100273683.html",
+   "published": "2026-12-24T07:08:55+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Familien: Kindergeld-Erhöhung verspätet - Grüne verlangen Zusage",
+   "summary": "Die geplante Kindergeld-Erhöhung ist nicht mehr rechtzeitig vor dem Jahreswechsel beschlossen worden. Die Grünen im Bundestag haben eine klare Forderung an die schwarz-rote Koalition.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/familien-kindergeld-erhoehung-verspaetet-gruene-verlangen-zusage/100280113.html",
+   "published": "2026-12-24T07:05:04+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Zollstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
+   "summary": "Die USA und China verlängern ihre Handelspause bis zum 10. Juli 2027. Zusätzliche Zölle und verschärfte Exportkontrollen bleiben vorerst ausgesetzt und die Länder gewinnen Zeit für Verhandlungen.",
+   "link": "https://www.handelsblatt.com/politik/international/zollstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280069.html",
+   "published": "2026-12-24T06:46:17+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Bei Horst Lichter wird gewichtelt",
+   "summary": "Persönliche Geschenke, bewegende Geschichten und ein Festmenü von Nelson Müller: Die \"Bares für Rares\"-Familie feiert Weihnachten mit Musik und Überraschungen.",
+   "link": "https://www.zdfheute.de/panorama/prominente/horst-lichter-heiligabend-2026-100.html",
+   "published": "2026-12-24T06:37:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Warum wir Weihnachten feiern",
+   "summary": "Zwei Milliarden Christen auf der Welt feiern Weihnachten - aber was ist der Hintergrund des Festes? Und warum feiern nicht alle am gleichen Tag?",
+   "link": "https://www.zdfheute.de/wissen/weihnachten-fest-faq-100.html",
+   "published": "2026-12-24T06:34:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "So hell strahlte der Supermond in der Nacht",
+   "summary": "Der Vollmond war in dieser Nacht der Erde so nah wie kein anderer in diesem Jahr und strahlte besonders hell. Auch in Teilen Deutschlands war der Supermond zu sehen.",
+   "link": "https://www.zdfheute.de/panorama/supermond-nacht-heiligabend-vollmond-100.html",
+   "published": "2026-12-24T06:19:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Weihnachtsgespräch: „Wir Deutschen sind beim Thema Zusammenhalt besser als unser Ruf“",
+   "summary": "Die Vorsitzende der Evangelischen Kirche in Deutschland, Kirsten Fehrs, spricht über die Sehnsucht nach Frieden, warum Streit darüber wichtig ist – und was Nächstenliebe für die Ukraine ganz konkret bedeutet.",
+   "link": "https://www.wiwo.de/politik/deutschland/ekd-chefin-kirsten-fehrs-im-interview-waffen-fuer-die-ukraine-sind-legitim/100272353.html",
+   "published": "2026-12-24T06:00:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Licht kann man nie genug haben",
+   "summary": "Jeder erzählt die Weihnachtsgeschichte ein bisschen anders. Aber ist das nicht egal? Denn am Ende erzählt sie von Hoffnung und gibt Wärme.",
+   "link": "https://www.zdfheute.de/briefing/heiligabend-weihnachtsgeschichte-srowig-zdfheute-update-100.html",
+   "published": "2026-12-24T05:53:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Menschenhändlercamps in Thailand entdeckt",
+   "summary": "Thailändische Behörden haben in einer mehrtägigen Rettungsaktion mehr als 200 Menschen aus Lagern in der beliebten Urlaubsregion Krabi befreit.",
+   "link": "https://www.zdfheute.de/video/migranten-menschenhaendler-camps-befreit-video-100.html",
+   "published": "2026-12-24T05:21:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelsstreit: USA und China verlängern Pause im Zollstreit um sechs Monate",
+   "summary": "Im Zollkonflikt der beiden größten Volkswirtschaften zeichnet sich vorerst Entspannung ab. Doch der Zwist um den Export von KI-Chips spitzt sich zu. Peking droht mit Gegenmaßnahmen.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-usa-und-china-verlaengern-pause-im-zollstreit-um-sechs-monate/100280065.html",
+   "published": "2026-12-24T05:15:55+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Außenhandel: China bestätigt Verlängerung der Zollpause mit den USA",
+   "summary": "Peking und Washington verschaffen sich im Zollstreit ein weiteres halbes Jahr Zeit. Doch der Streit um den Zugang Chinas zu modernen KI-Chips belastet die Beziehungen.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/aussenhandel-china-bestaetigt-verlaengerung-der-zollpause-mit-den-usa/100280108.html",
+   "published": "2026-12-24T05:06:04+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Rechenzentren auf Rädern: Was Ihr Auto über Sie weiß und wem es das verrät",
+   "summary": "Das Auto kennt den Arbeitsweg, den Fahrstil und den Spritverbrauch. Was aber passiert eigentlich mit den Daten? Bleiben die im Fahrzeug? Wo profitieren wir davon und wo können wir die Bremse ziehen?",
+   "link": "https://www.handelsblatt.com/mobilitaet/motor/rechenzentren-auf-raedern-was-ihr-auto-ueber-sie-weiss-und-wem-es-das-verraet/100280105.html",
+   "published": "2026-12-24T04:59:06+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Digitaler Durchblick: Schnüffel-Stopp: Neuem Smart-TV das Datensammeln abgewöhnen",
+   "summary": "Fast alle Smart-TVs sammeln Daten - oft sogar auch dann, wenn man sich noch nicht einmal bei Diensten angemeldet hat: Getrackt wird, was wann, wie, wo und wie lange läuft. Was dagegen hilft.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/digitaler-durchblick-schnueffel-stopp-neuem-smart-tv-das-datensammeln-abgewoehnen/100280102.html",
+   "published": "2026-12-24T04:55:04+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Bayern Münchens Überfliegerinnen - Kölnerinnen überraschen",
+   "summary": "Die Frauen des FC Bayern München ziehen in der Fußball-Bundesliga einsame Kreise an der Spitze und bauen den Ungeschlagen-Rekord aus. Köln überrascht, ein Trainer ist schon weg.",
+   "link": "https://www.zdfheute.de/sport/fc-bayern-frauen-bundesliga-unbesiegbar-ungeschlagen-rekord-100.html",
+   "published": "2026-12-24T04:32:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Anlegen für Kinder: Wie Sie für Ihre Kinder ein Vermögen aufbauen",
+   "summary": "Wer ein Geldpolster für den Nachwuchs ansparen will, kommt an der Börse nicht vorbei. Und: an der Frühstartrente des Staats. Welche Strategien Eltern kennen sollten.",
+   "link": "https://www.zeit.de/geld/2026-12/anlegen-kinder-finanzen-geld-sparen",
+   "published": "2026-12-24T04:31:37+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Psychologin gibt Tipps: Selbstständiges Business: Was bei Existenzangst hilft",
+   "summary": "Schlaflose Nächte, Grübelschleifen und Scham: Die Sorge um das eigene Unternehmen kann enorm belasten. Wie Selbstständige wieder klarer auf ihre Lage blicken und handlungsfähig bleiben können.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/psychologin-gibt-tipps-selbststaendiges-business-was-bei-existenzangst-hilft/100280101.html",
+   "published": "2026-12-24T04:07:04+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Athener Riviera: Mini-Dubai am Meer? Athens Mega-Projekt kostet Milliarden",
+   "summary": "Auf dem Gelände des ehemaligen Flughafens der griechischen Hauptstadt wächst eines der größten Stadtentwicklungsprojekte Europas. „The Ellinikon“ protzt mit Superlativen. Aber es gibt Sorgen.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/athener-riviera-mini-dubai-am-meer-athens-mega-projekt-kostet-milliarden/100280096.html",
+   "published": "2026-12-24T04:00:32+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Zivilgesellschaft: Umbau bei „Demokratie Leben“: Vier von zehn Projekten neu",
+   "summary": "Das Bundesprogramm hat 2027 weniger Geld zur Verfügung und wird in Teilen neu aufgestellt. Dafür steckt Bundesfamilienministerin Prien viel Kritik ein. Sie selbst sieht sich auf dem richtigen Weg.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/zivilgesellschaft-umbau-bei-demokratie-leben-vier-von-zehn-projekten-neu/100280095.html",
+   "published": "2026-12-24T04:00:07+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Made in Berlin: Ihr fragt, wir antworten – die Weihnachtsfolge Made in Berlin",
+   "summary": "Kapitalmarktunion, Sondervermögen, steigende Benzinpreise: 2026 war ein bewegtes Jahr. In dieser Sonderfolge geben Josefine Fokuhl und Martin Greive Antworten auf die drängendsten Fragen der Hörerinnen und Hörer.",
+   "link": "https://www.handelsblatt.com/audio/made-in-berlin-podcast/ihr-fragt-wir-antworten-die-weihnachtsfolge-made-in-berlin/100280093.html",
+   "published": "2026-12-24T04:00:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Energiekosten: DIHK: Hohe Energiekosten sorgen für Produktionsverlagerungen",
+   "summary": "Zum Ende des Jahres scheint es in der Wirtschaft keinen Stimmungsumschwung zu geben. Ein Grund sind die weiterhin hohen Energiekosten.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/energiekosten-dihk-hohe-energiekosten-sorgen-fuer-produktionsverlagerungen/100280090.html",
+   "published": "2026-12-24T03:30:07+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Wohnungsbau: „Langfristig müssen wir weniger bauen – und vor allem flexibler“",
+   "summary": "Bau-Flaute, Kosten, neue Gesetze: Wie Ifo-Immobilienexperte Ludwig Dorffmeister die Zukunft des Wohnungsbaus einschätzt. Ein professioneller Blick in die Glaskugel.",
+   "link": "https://www.wiwo.de/unternehmen/dienstleister/wohnungsbau-in-der-krise-ifo-experte-ueber-prognose-bis-2029/100277915.html",
+   "published": "2026-12-24T03:17:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Zim Aircraft Seating: Wiedergeburt als Weltkonzern",
+   "summary": "Sechs Jahre nach der Insolvenz gilt das Flugsitz-Start-up Zim als Vorreiter – dank eines Finanzinvestors, Glück beim Produkt und dem Kauf eines chinesischen Wettbewerbers.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/zim-aircraft-seating-wie-der-flugsitzbauer-die-pleite-ueberwand/100279404.html",
+   "published": "2026-12-24T03:16:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Adler Group: Und welche Adler-Bauruine steht in Ihrer Stadt?",
+   "summary": "Vom einstigen Milliardenportfolio der Adler-Immobiliengruppe bleiben unfertige Projekte in wohl jeder deutschen Metropole. Adler will einige loswerden.",
+   "link": "https://www.wiwo.de/finanzen/immobilien/immobilien-und-welche-adler-bauruine-steht-in-ihrer-stadt/100278347.html",
+   "published": "2026-12-24T03:11:00+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Die Lage im Überblick: 48 Stunden schweigen die Waffen zwischen Moskau und Kiew",
+   "summary": "Kiew wollte eine längere Waffenruhe, vereinbart wurden drei kurze Feuerpausen zu den Feiertagen. Warum Moskau die längere Pause ablehnt und was die Unterbrechungen für die Ukraine bedeuten.",
+   "link": "https://www.handelsblatt.com/politik/international/die-lage-im-ueberblick-48-stunden-schweigen-die-waffen-zwischen-moskau-und-kiew/100280087.html",
+   "published": "2026-12-24T03:00:17+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Fahrzeugarten: Rekord: Mehr als eine Million neue SUVs in einem Jahr",
+   "summary": "Dass die Bauart den Markt dominiert, dürfte auch am Boom der Elektromobilität liegen. Im Fahrzeugbestand liegt allerdings ein anderes Segment vorn - noch.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/fahrzeugarten-rekord-mehr-als-eine-million-neue-suvs-in-einem-jahr/100280086.html",
+   "published": "2026-12-24T03:00:06+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: SK Hynix investiert zehn Milliarden Dollar in KI und Halbleiter",
+   "summary": "Der südkoreanische Chip-Hersteller plant für 2027 Milliarden-Investitionen in Künstliche Intelligenz. Damit will der Konzern sein Engagement über das bisherige Kerngeschäft hinaus ausbauen.",
+   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-sk-hynix-investiert-zehn-milliarden-dollar-in-ki-und-halbleiter/100280084.html",
+   "published": "2026-12-24T02:18:23+00:00",
+   "first_seen": "2026-12-24T09:39:11.142046+00:00",
    "paywall": true
   },
   {
@@ -12869,636 +13499,6 @@
    "link": "https://www.deutschlandfunk.de/deutsche-handballerinnen-spielen-gegen-frankreich-um-den-titel-102.html",
    "published": "2026-12-19T22:33:17+00:00",
    "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wintersport - Skispringerin Reisch glänzt bei Tournee-Generalprobe - Männer enttäuschen",
-   "summary": "Kurz vor der ersten Vierschanzentournee der Frauen hat Agnes Reisch beim Weltcup-Springen in Engelberg in der Schweiz den zweiten Platz belegt. Die 27-Jährige aus Isny musste sich nur der der Japanerin Nozomi Maruyama geschlagen geben. Die…",
-   "link": "https://www.deutschlandfunk.de/skispringerin-reisch-glaenzt-bei-tournee-generalprobe-maenner-enttaeuschen-106.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nordische Kombination - Nathalie Armbruster feiert ersten Weltcup-Sieg seit 22 Monaten",
-   "summary": "In der Nordischen Kombination hat die Schwarzwälderin Nathalie Armbruster ihren ersten Weltcupsieg nach 22 Monaten gefeiert.",
-   "link": "https://www.deutschlandfunk.de/nathalie-armbruster-feiert-ersten-weltcup-sieg-seit-22-monaten-106.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Hollywood-Film - Mehrere Vorpremieren von \"Dune: Part Three\" in China abgesagt",
-   "summary": "Der Hollywood-Film \"Dune: Part Three\" soll eigentlich am 31. Dezember in den Kinos in China starten. Jetzt wurden in dem Land aber einige Vorpremieren abgesagt - offenbar in Zusammenhang mit Äußerungen der Kostümbildnerin des Films.",
-   "link": "https://www.deutschlandfunk.de/mehrere-vorpremieren-von-dune-part-three-in-china-abgesagt-106.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Bildung - Medienbericht: 2025 deutlich weniger Studentenvisa in den USA",
-   "summary": "Die USA haben im vergangenen Jahr offenbar deutlich weniger Studentenvisa vergeben. Das berichtet die \"Welt am Sonntag\" unter Berufung auf eine Auswertung des arbeitgebernahen Instituts der Deutschen Wirtschaft. Demnach stellten die USA…",
-   "link": "https://www.deutschlandfunk.de/medienbericht-2025-deutlich-weniger-studentenvisa-in-den-usa-106.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Pop-Art-Ikone - Passanten in New York stellen letztes Werk von Roy Lichtenstein fertig",
-   "summary": "Rund 30 Jahre nach dem Tod von Roy Lichtenstein haben Hunderte Menschen in New York ein Wandbild der Pop-Art-Ikone fertiggestellt. An rund 500 Menschen wurden bunte Punkte verteilt, die sie auf die sechs mal vier Meter große Leinwand…",
-   "link": "https://www.deutschlandfunk.de/passanten-in-new-york-stellen-letztes-werk-von-roy-lichtenstein-fertig-110.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Sachsen-Anhalt - 1.100 Jahre alte Spange zeigt Marienbild aus dem Alltag",
-   "summary": "Eine rund 1.100 Jahre alte Gewandspange mit einer Mariendarstellung gibt Einblick in die Glaubenswelt zur Zeit der Christianisierung im heutigen Sachsen-Anhalt. Das zwei Zentimeter große Schmuckstück wurde 2024 von einem ehrenamtlichen…",
-   "link": "https://www.deutschlandfunk.de/1-100-jahre-alte-spange-zeigt-marienbild-aus-dem-alltag-106.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Moore - Torf-Mosaikjungfer ist Libelle des Jahres 2027",
-   "summary": "Die Torf-Mosaikjungfer ist zur Libelle des Jahres 2027 gewählt worden.",
-   "link": "https://www.deutschlandfunk.de/torf-mosaikjungfer-ist-libelle-des-jahres-106.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wetter - In der Nacht meist Wolken, teils Regen, 8 bis -3 Grad",
-   "summary": "Das Wetter: In der Nacht stark bewölkt, nur regional größere Wolkenlücken. Vor allem vom Süden bis in die östliche Mitte örtlich Regen. Im Südosten teils Nebel. Tiefsttemperaturen zwischen 8 und 2 Grad, in Bayern bis -3 Grad.",
-   "link": "https://www.deutschlandfunk.de/in-der-nacht-meist-wolken-teils-regen-8-bis-3-grad-100.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
-   "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
-   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
-   "published": "2026-12-19T22:33:00+00:00",
-   "first_seen": "2026-12-20T02:52:38.881708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Darum hat Torjäger Tietz Polens Nationalteam abgesagt",
-   "summary": "Der Mainzer Torjäger Phillip Tietz spielt die Saison seines Lebens. Im ZDFsportstudio berichtet er über das Angebot der polnischen Nationalmannschaft und warum er es absagte.",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-mainz-tietz-nationalmannschaft-polen-100.html",
-   "published": "2026-12-19T22:30:38+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Müller: \"Vergleichbar mit der ersten Bayern-Meisterschaft\"",
-   "summary": "Thomas Müller in Feierlaune - aber die Stimme hält. Nach dem ersten MLS-Triumph mit den Vancouver Whitecaps meldet er sich live von der Siegerparade.",
-   "link": "https://www.zdfheute.de/sport/fussball-mls-thomas-mueller-vancouver-whitecaps-100.html",
-   "published": "2026-12-19T22:06:00+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Machtwechsel in Israel: Rechte Opposition protestiert gegen israelische Regierung",
-   "summary": "Das zweite Wochenende in Folge demonstrieren Anhänger von Ex-Regierungschef Netanjahu gegen die neue israelische Regierung. Nach Ausschreitungen verstärkt die Polizei in Tel Aviv ihr Aufgebot.",
-   "link": "https://www.handelsblatt.com/politik/international/machtwechsel-in-israel-rechte-opposition-protestiert-gegen-israelische-regierung/100279182.html",
-   "published": "2026-12-19T21:54:21+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Kovac: \"Spiel war relativ zügig entschieden\"",
-   "summary": "BVB-Trainer Niko Kovac analysiert die Leistung seiner Mannschaft bei der 0:2-Niederlage in Leipzig. Die Niederlage vermasselt dem BVB die Wintermeisterschaft.",
-   "link": "https://www.zdfheute.de/sport/video/das-aktuelle-sportstudio/kovac-interview-rb-leipzig-borussia-dortmund-100.html",
-   "published": "2026-12-19T21:39:00+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Erinnerung an Breitscheidplatz-Attentat - Steinmeier beklagt Versagen des Staates",
-   "summary": "Bundespräsident Steinmeier hat bei der Gedenkfeier für die Opfer des Breitscheidplatz-Attentates in Berlin ein Versagen des Staates beklagt. Steinmeier sagte, den Angehörogen sei zu ihrem Verlust und ihren Traumata auch noch der Kampf um…",
-   "link": "https://www.deutschlandfunk.de/steinmeier-beklagt-versagen-des-staates-102.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Israel - Zehntausende demonstrieren erneut gegen neue Regierung von Premier Eisenkot",
-   "summary": "In Israel haben erneut tausende Menschen gegen die neue Regierung von Premier Eisenkot demonstriert.",
-   "link": "https://www.deutschlandfunk.de/zehntausende-demonstrieren-erneut-gegen-neue-regierung-von-premier-eisenkot-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Medienberichte - US-Geheimdienste vermuten nach Explosion in serbischer Sprengstofffabrik russische Beteiligung",
-   "summary": "Nach den Explosionen in einer serbischen Sprengstofffabrik gehen US-Geheimdienste laut Medienberichten von einer Beteiligung Russlands aus.",
-   "link": "https://www.deutschlandfunk.de/us-geheimdienste-vermuten-nach-explosion-in-serbischer-sprengstofffabrik-russische-beteiligung-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Medienbericht - Gutachter erhebt nach Einbruch Vorwürfe gegen Sparkasse Gelsenkirchen",
-   "summary": "In einem Gutachten zum Einbruch in eine Sparkasse in Gelsenkirchen vor einem Jahr werden der Bank gravierende Sicherheitsmängel attestiert.",
-   "link": "https://www.deutschlandfunk.de/gutachter-erhebt-nach-einbruch-vorwuerfe-gegen-sparkasse-gelsenkirchen-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Fußball-Bundesliga - Dortmund verliert in Leipzig - Leverkusen übernimmt Tabellenführung",
-   "summary": "In der Fußball-Bundesliga hat der bisherige Spitzenreiter Borussia Dortmund bei RB Leipzig mit 0:2 verloren. Bayer Leverkusen gewann gegen Eintracht Frankfurt mit 4:1 und eroberte dadurch die Tabellenführung.",
-   "link": "https://www.deutschlandfunk.de/dortmund-verliert-in-leipzig-leverkusen-uebernimmt-tabellenfuehrung-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nahost - Acht Tote im Gazastreifen nach israelischen Angriffen - zwei Tote im Libanon",
-   "summary": "Bei israelischen Angriffen auf den Gazastreifen sind nach Angaben örtlicher Krankenhäuser acht Menschen getötet worden.",
-   "link": "https://www.deutschlandfunk.de/acht-tote-im-gazastreifen-nach-israelischen-angriffen-zwei-tote-im-libanon-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nach Tod Aiwangers - Freie Wähler in Bayern: Mehring und Rahm als neue Landesvorsitzende gewählt",
-   "summary": "Die Freien Wähler in Bayern haben den Landesdigitalminister Mehring und die Landrätin von Rhön-Grabfeld, Rahm, als künftige Ko-Vorsitzende bestimmt.",
-   "link": "https://www.deutschlandfunk.de/freie-waehler-in-bayern-mehring-und-rahm-als-neue-landesvorsitzende-gewaehlt-104.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Großeinsatz der Polizei - 370 Festnahmen bei erneuten Protesten in Frankreich",
-   "summary": "Bei erneuten Protesten in Frankreich gegen die hohen Lebenshaltungskosten hat die Polizei 370 Menschen festgenommen.",
-   "link": "https://www.deutschlandfunk.de/370-festnahmen-bei-erneuten-protesten-in-frankreich-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "El Niño - Zwölf Tote bei schweren Überschwemmungen in Ecuador",
-   "summary": "In Ecuador sind bei heftigen Überschwemmungen mindestens zwölf Menschen ums Leben gekommen.",
-   "link": "https://www.deutschlandfunk.de/zwoelf-tote-bei-schweren-ueberschwemmungen-in-ecuador-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nach Schwesig und Heil - SPD-Vorstand nominiert auch stellvertretende Parteivorsitzende",
-   "summary": "Bei der SPD sind nach den beiden Kandidaten für die Doppelspitze, Schwesig und Heil, nun auch deren Stellvertreterinnen und Stellvertreter nominiert worden.",
-   "link": "https://www.deutschlandfunk.de/spd-vorstand-nominiert-auch-stellvertretende-parteivorsitzende-102.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Prüfung von AfD-Verbotsverfahren - Kritik an ablehnender Haltung von Innenminister Dobrindt",
-   "summary": "Die ablehnende Haltung von Bundesinnenminister Dobrindt gegenüber einer vom Bundesrat beschlossenen Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens stößt auf Kritik. Bremens Bürgermeister Bovenschulte von der SPD sagte der…",
-   "link": "https://www.deutschlandfunk.de/kritik-an-ablehnender-haltung-von-innenminister-dobrindt-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Zusammenstoß von ICE und Pkw - Streckenabschnitt bei Potsdam weiter gesperrt - Schwelbrand in ICE bei Bielefeld",
-   "summary": "Nach dem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg bleibt der Streckenabschnitt bei Potsdam bis auf Weiteres gesperrt.",
-   "link": "https://www.deutschlandfunk.de/streckenabschnitt-bei-potsdam-weiter-gesperrt-schwelbrand-in-ice-bei-bielefeld-100.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Jemen - Huthi berichten über neun Tote bei Luftangriffen Saudi-Arabiens",
-   "summary": "Die Huthi-Miliz im Jemen hat neue Luftangriffe Saudi-Arabiens auf die von ihr kontrollierte Hauptstadt Sanaa gemeldet.",
-   "link": "https://www.deutschlandfunk.de/huthi-berichten-ueber-neun-tote-bei-luftangriffen-saudi-arabiens-102.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wintersport - Skispringerin Reisch glänzt bei Tournee-Generalprobe - Männer enttäuschen",
-   "summary": "Kurz vor der ersten Vierschanzentournee der Frauen hat Agnes Reisch beim Weltcup-Springen in Engelberg in der Schweiz den zweiten Platz belegt. Die 27-Jährige aus Isny musste sich nur der der Japanerin Nozomi Maruyama geschlagen geben. Die…",
-   "link": "https://www.deutschlandfunk.de/skispringerin-reisch-glaenzt-bei-tournee-generalprobe-maenner-enttaeuschen-102.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nordische Kombination - Nathalie Armbruster feiert ersten Weltcup-Sieg seit 22 Monaten",
-   "summary": "In der Nordischen Kombination hat die Schwarzwälderin Nathalie Armbruster ihren ersten Weltcupsieg nach 22 Monaten gefeiert.",
-   "link": "https://www.deutschlandfunk.de/nathalie-armbruster-feiert-ersten-weltcup-sieg-seit-22-monaten-102.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Sachsen-Anhalt - 1.100 Jahre alte Spange zeigt Marienbild aus dem Alltag",
-   "summary": "Eine rund 1.100 Jahre alte Gewandspange mit einer Mariendarstellung gibt Einblick in die Glaubenswelt zur Zeit der Christianisierung im heutigen Sachsen-Anhalt. Das zwei Zentimeter große Schmuckstück wurde 2024 von einem ehrenamtlichen…",
-   "link": "https://www.deutschlandfunk.de/1-100-jahre-alte-spange-zeigt-marienbild-aus-dem-alltag-102.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Moore - Torf-Mosaikjungfer ist Libelle des Jahres 2027",
-   "summary": "Die Torf-Mosaikjungfer ist zur Libelle des Jahres 2027 gewählt worden.",
-   "link": "https://www.deutschlandfunk.de/torf-mosaikjungfer-ist-libelle-des-jahres-102.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wetter - In der Nacht Wolken, 8 bis -3 Grad",
-   "summary": "Das Wetter: In der Nacht stark bewölkt, nur regional größere Wolkenlücken. Gebietsweise Regen, vor allem vom Süden bis in die östliche Mitte. 8 bis -3 Grad. Morgen wechselnd bis stark bewölkt und bevorzugt im Süden und Osten gebietsweise…",
-   "link": "https://www.deutschlandfunk.de/in-der-nacht-wolken-8-bis-3-grad-104.html",
-   "published": "2026-12-19T20:45:22+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Sudan: Bevölkerung leidet unter Krieg",
-   "summary": "Der Krieg im Sudan trifft vor allem die Zivilbevölkerung. Viele sind auf der Flucht, doch selbst in Flüchtlingslagern sind sie vor Angriffen nicht sicher.",
-   "link": "https://www.zdfheute.de/video/heute-journal/atai-sudan-krieg-102.html",
-   "published": "2026-12-19T20:45:00+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Unterwegs mit einem Evakuierungsteam: Und sie schießen immer weiter",
-   "summary": "Für die Feiertage ist in der Ukraine eine Feuerpause angekündigt. Im ukrainisch kontrollierten Teil von Donezk verspricht sich davon niemand was. mehr...",
-   "link": "https://taz.de/Unterwegs-mit-einem-Evakuierungsteam/!6236329/",
-   "published": "2026-12-19T20:19:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "AfD in Magdeburg: Säuselnd verkauft die Frau rechten Dreck als Notwendigkeit",
-   "summary": "Das Kabinett von Ulrich Siegmund kommt ohne Frauen aus. Zum Glück fand sich für das Amt der Sprecherin schließlich doch noch eine. mehr...",
-   "link": "https://taz.de/AfD-in-Magdeburg/!6236266/",
-   "published": "2026-12-19T20:18:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Koalitionsverhandlungen in Berlin: Stoppt die SPD-Basis Rot-Grün-Rot?",
-   "summary": "Ob die Basis dem Regierungsbündnis ihren Segen geben wird, ist offen. Die SPD-Mitglieder in der Hauptstadt wollen laut einer Umfrage etwas anderes. mehr...",
-   "link": "https://taz.de/Koalitionsverhandlungen-in-Berlin/!6236254/",
-   "published": "2026-12-19T20:18:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Ende der 35-Stunden-Woche bei Mercedes: Und das soll die Krise der Binnenwirtschaft lösen?",
-   "summary": "Friedrich Merz sieht die unbezahlte Mehrarbeit bei Mercedes als Vorbild. Dabei bräuchte es das genaue Gegenteil, damit die Kaufkraft wieder zunimmt. mehr...",
-   "link": "https://taz.de/Ende-der-35h-Woche-bei-Mercedes-Das-soll-die-Krise-der-Wirtschaft-loesen/!6236277/",
-   "published": "2026-12-19T20:17:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Rollenspielhit aus Deutschland: Wie Minecraft, nur besser",
-   "summary": "In „Enshrouded“ kämpft und baut man sich durch eine Fantasywelt. Unser Autor hat darin Stunden versenkt. Sein Ziel: der Berliner Fernsehturm. mehr...",
-   "link": "https://taz.de/Rollenspielhit-aus-Deutschland/!6236244/",
-   "published": "2026-12-19T20:16:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Genoss*innen, lest!: Ein grünes Sofa für alle",
-   "summary": "Rotenburgs älteste Buchhandlung stand vor dem Aus. Jetzt gehört sie ihrer Kundschaft: 185 Genoss*innen, eine Stimme pro Kopf. mehr...",
-   "link": "https://taz.de/Genossinnen-lest/!6236231/",
-   "published": "2026-12-19T20:16:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Anschlag am Breitscheidplatz: Zehn Jahre nach Terroranschlag: Berlin gedenkt der Opfer",
-   "summary": "„Mein Glück entglitt“, sagt eine Hinterbliebene bei einer Andacht. Zehn Jahre nach dem Weihnachtsmarkt-Anschlag herrscht in Berlin wieder erhöhte Alarmbereitschaft. Ein Gefährder wird festgenommen.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/anschlag-am-breitscheidplatz-zehn-jahre-nach-terroranschlag-berlin-gedenkt-der-opfer/100279155.html",
-   "published": "2026-12-19T20:10:12+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Sozialproteste in Frankreich: Riesen-Polizeiaufgebot in Frankreich – Proteste kleiner",
-   "summary": "Mit 70.000 Polizisten sichert Frankreich angekündigte Proteste ab. Die Beteiligung blieb unter früheren Hochständen. Innenminister Nuñez spricht am Abend von 662 Festnahmen.",
-   "link": "https://www.handelsblatt.com/politik/international/sozialproteste-in-frankreich-riesen-polizeiaufgebot-in-frankreich-proteste-kleiner/100279166.html",
-   "published": "2026-12-19T19:33:39+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Wasserstoff statt Diesel im Bus - rechnet sich das?",
-   "summary": "Die hohen Spritpreise treiben auch die Kosten im Nahverkehr in die Höhe. Ein Brandenburger Landkreis hofft auf neue, klimafreundliche Wasserstoff-Busse. Doch lohnt sich der Umstieg wirklich? Von Tom Garus und Phillip Manske.",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/oepnv-wasserstoff-100.html",
-   "published": "2026-12-19T19:27:47+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "BVB verliert und krönt Leverkusen zum Wintermeister",
-   "summary": "Im letzten Pflichtspiel des Jahres verliert Borussia Dortmund in doppelter Unterzahl bei RB Leipzig - und beschert Leverkusen über die Feiertage den Platz an der Tabellenspitze.",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-rb-leipzig-borussia-dortmund-tore-ergebnis-100.html",
-   "published": "2026-12-19T19:25:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "\"Politisch motivierte Verzögerung\": Scharfe Kritik an Dobrindt",
-   "summary": "Innenminister Dobrindt will sich offenbar weigern, eine Bund-Länder-Gruppe zur Prüfung eines AfD-Verbotsverfahrens einzusetzen. Das sorgt aus mehreren Richtungen für Kritik.",
-   "link": "https://www.zdfheute.de/politik/deutschland/dobrindt-kritik-afd-verbot-pruefung-100.html",
-   "published": "2026-12-19T19:15:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Kombiniererin Armbruster feiert ersten Sieg nach 22 Monaten",
-   "summary": "Happy End eines schwierigen Jahres: Kombiniererin Nathalie Armbruster ist im letzten Rennen vor Weihnachten zu ihrem ersten Weltcupsieg nach 22 Monaten gestürmt.",
-   "link": "https://www.zdfheute.de/sport/wintersport/nordische-kombination-armbruster-weltcupsieg-ramsau-100.html",
-   "published": "2026-12-19T18:49:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Gastronomie: „Jeden Tag neu beweisen, dass wir nicht nur Töchter sind\" - So gelingt der Generationenwechsel",
-   "summary": "Ralf Bos war Koch, Tourmanager, Anrufbeantworterverkäufer – und Lieferant der Spitzengastronomie. Heute hält er keinen Anteil mehr an Bos Food. Fünf Regeln, wie eine Übergabe gelingt.",
-   "link": "https://www.handelsblatt.com/unternehmen/mittelstand/familienunternehmen-diese-familie-beliefert-die-deutsche-gastronomie/100275586.html",
-   "published": "2026-12-19T18:30:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Thomas Müller sammelt weiter Meister-Titel",
-   "summary": "Thomas Müller hat mit den Vancouver Whitecaps erstmals den Titel in der Major League Soccer gewonnen. Die kanadische Franchise gewann mit 1:0 (0:0) gegen New England Revolution.",
-   "link": "https://www.zdfheute.de/sport/fussball-mls-vancouver-whitecaps-thomas-mueller-meister-100.html",
-   "published": "2026-12-19T18:18:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "This or that? \"Sportler des Jahres\"-Edition",
-   "summary": "Roter Teppich oder Siegerehrung? Gala-Outfit oder Trainingsanzug? Wir haben das Moderatoren-Duo Lena Kesting und Sven Voss vor der \"Sportler des Jahres\"-Gala vor die Wahl gestellt.",
-   "link": "https://www.zdfheute.de/sport/video/sportler-des-jahres-this-or-that-100.html",
-   "published": "2026-12-19T18:08:53+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Steinmeier: Staat war \"nicht ausreichend\" auf Terror vorbereitet",
-   "summary": "Zehn Jahre nach dem Anschlag auf den Berliner Weihnachtsmarkt hat Bundespräsident Steinmeier der Opfer gedacht. Der Staat habe sein Sicherheitsversprechen nicht einlösen können.",
-   "link": "https://www.zdfheute.de/politik/deutschland/breitscheidplatz-steinmeier-gedenken-berlin-100.html",
-   "published": "2026-12-19T18:00:00+00:00",
-   "first_seen": "2026-12-19T20:55:26.116412+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Sozialproteste in Frankreich: Riesen-Polizeiaufgebot in Frankreich – wenige Demonstranten",
-   "summary": "Mit 70.000 Polizisten sichert Frankreich angekündigte Proteste ab. Die Beteiligung blieb landesweit jedoch zunächst gering. Bis zum späten Nachmittag wurden 370 Festnahmen gemeldet.",
-   "link": "https://www.handelsblatt.com/politik/international/sozialproteste-in-frankreich-riesen-polizeiaufgebot-in-frankreich-wenige-demonstranten/100279166.html",
-   "published": "2026-12-19T17:50:43+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Berufliche Neuerfindung: Fahrplan für die Umorientierung nach der Abfindung – so sieht er aus",
-   "summary": "In der Autobranche sieht es für viele Beschäftigte düster aus, Abfindungen bieten ihnen eine Chance zum Neustart. Manche nutzen sie – und finden eine ganz neue Bestimmung.",
-   "link": "https://www.wiwo.de/erfolg/beruf/nach-der-abfindung-fahrplan-fuer-die-umorientierung-so-sieht-er-aus/100278007.html",
-   "published": "2026-12-19T17:30:00+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Reisch top bei Tournee-Generalprobe, DSV-Männer abgeschlagen",
-   "summary": "Kurz vor der 1. Vierschanzentournee für Frauen setzt Agnes Reisch in Engelberg ein Ausrufezeichen. Nicht am Start war Selina Freitag nach einem Sturz. Die DSV-Männer blieben blass.",
-   "link": "https://www.zdfheute.de/sport/wintersport/skispringen-weltcup-agnes-reisch-100.html",
-   "published": "2026-12-19T17:26:00+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nach Tod Aiwangers - Freie Wähler in Bayern wählen Mehring und Rahm zu neuen Landesvorsitzenden",
-   "summary": "Die Freien Wähler in Bayern haben den Landesdigitalminister Mehring und die Landrätin von Rhön-Grabfeld, Rahm, als künftige Ko-Vorsitzende bestimmt.",
-   "link": "https://www.deutschlandfunk.de/freie-waehler-in-bayern-waehlen-mehring-und-rahm-zu-neuen-landesvorsitzenden-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Prüfung eines AfD-Verbotsverfahrens - Innenminister Dobrindt hat offenbar Bedenken, vom Bundesrat beschlossene Arbeitsgruppe einzurichten",
-   "summary": "Ob und wie ein mögliches Verbotsverfahren gegen die AfD geprüft wird, ist unklar.",
-   "link": "https://www.deutschlandfunk.de/innenminister-dobrindt-hat-offenbar-bedenken-vom-bundesrat-beschlossene-arbeitsgruppe-einzurichten-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nach Regierungswechsel - Zehntausende zu neuen Protesten gegen Eisenkots Regierung erwartet",
-   "summary": "Die Polizei in Israel bereitet sich mit einem Großaufgebot auf neue Proteste des rechten Lagers vor.",
-   "link": "https://www.deutschlandfunk.de/zehntausende-zu-neuen-protesten-gegen-eisenkots-regierung-erwartet-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Zusammenstoß von ICE und Pkw - Streckenabschnitt bei Potsdam weiter gesperrt - Einschränkungen bei Bielefeld nach Schwelbrand in ICE",
-   "summary": "Nach dem Zusammenstoß eines ICE-Zuges mit einem Auto an einem Bahnübergang in Brandenburg bleibt der Streckenabschnitt bei Potsdam bis auf Weiteres gesperrt.",
-   "link": "https://www.deutschlandfunk.de/streckenabschnitt-bei-potsdam-weiter-gesperrt-einschraenkungen-bei-bielefeld-nach-schwelbrand-in-ice-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Fußball-Bundesliga - Leverkusen schlägt Frankfurt und übernimmt Tabellenführung",
-   "summary": "In der Fußball-Bundesliga hat Bayer Leverkusen vorläufig die Tabellenführung erobert. Die Leverkusener gewannen gegen Eintracht Frankfurt mit 4:1 und haben jetzt einen Punkt mehr als Borussia Dortmund. Der BVB spielt am Abend in Leipzig.",
-   "link": "https://www.deutschlandfunk.de/leverkusen-schlaegt-frankfurt-und-uebernimmt-tabellenfuehrung-102.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Ukraine-Krieg - 66-jähriger Russe soll für Anschlag im Zentrums Kiews mit vier Toten verantwortlich sein",
-   "summary": "Rund eine Woche nach einem Bombenanschlag im Zentrum Kiews hat der ukrainische Geheimdienst einen Tatverdächtigen identifiziert.",
-   "link": "https://www.deutschlandfunk.de/66-jaehriger-russe-soll-fuer-anschlag-im-zentrums-kiews-mit-vier-toten-verantwortlich-sein-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nahost - Syrien und Nepal drängen auf UNO-Untersuchung nach Tod von Blauhelmsoldaten",
-   "summary": "Nach dem Tod von vier Blauhelmsoldaten in Syrien durch israelischen Beschuss fordern Syrien und Nepal eine Untersuchung unter Führung der UNO.",
-   "link": "https://www.deutschlandfunk.de/syrien-und-nepal-draengen-auf-uno-untersuchung-nach-tod-von-blauhelmsoldaten-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Paris - Proteste gegen hohe Lebenshaltungskosten in Frankreich - Großes Polizeiaufgebot",
-   "summary": "Begleitet von einem massiven Polizeiaufgebot haben in Frankreich neue Proteste gegen die hohen Lebenshaltungskosten begonnen.",
-   "link": "https://www.deutschlandfunk.de/proteste-gegen-hohe-lebenshaltungskosten-in-frankreich-grosses-polizeiaufgebot-102.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Schwarzes Meer - Rumänien macht Russland für Drohnenangriffe auf Handelsschiffe verantwortlich",
-   "summary": "Rumänien hat Russland für Drohnenangriffe auf drei Handelsschiffe im Schwarzen Meer verantwortlich gemacht.",
-   "link": "https://www.deutschlandfunk.de/rumaenien-macht-russland-fuer-drohnenangriffe-auf-handelsschiffe-verantwortlich-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Kongo - WHO-Chef Tedros ruft zu Waffenruhe auf, um Ebola besser bekämpfen zu können",
-   "summary": "Der Chef der Weltgesundheitsorganisation, Tedros, hat sich für eine Waffenruhe im Ostkongo eingesetzt, um den Ebola-Ausbruch dort besser bekämpfen zu können.",
-   "link": "https://www.deutschlandfunk.de/who-chef-tedros-ruft-zu-waffenruhe-auf-um-ebola-besser-bekaempfen-zu-koennen-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Mittelmeer - Zahl der Toten nach Untergang von Flüchtlingsboot weiter unklar",
-   "summary": "Nach dem Untergang eines Flüchtlingsboots vor der italienischen Mittelmeerinsel Lampedusa ist noch immer nicht klar, wie viele Menschen dabei ums Leben gekommen sind.",
-   "link": "https://www.deutschlandfunk.de/zahl-der-toten-nach-untergang-von-fluechtlingsboot-weiter-unklar-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Folge des Erstarkens der AfD - Verfassungsschutz beobachtet Aufstieg neuer kommunistischer Jugendgruppen",
-   "summary": "Das Bundesamt für Verfassungsschutz beobachtet einem Medienbericht zufolge mit Sorge ein rasches Wachstum neuer kommunistischer Kadergruppen. Wie \"Welt am Sonntag\" unter Verweis auf die Behörde berichtet, ziehen diese Gruppen vor allem…",
-   "link": "https://www.deutschlandfunk.de/verfassungsschutz-beobachtet-aufstieg-neuer-kommunistischer-jugendgruppen-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Brandenburgs Sozialminister - Wilke (SPD): Gute Regierungsarbeit allein reicht gegen AfD-\"Welle\" nicht aus",
-   "summary": "Nach Einschätzung von Brandenburgs Sozialminister Wilke reicht die oft geforderte \"gute Regierungsarbeit\" allein als Reaktion auf die AfD-Erfolge nicht mehr aus. Die \"Welle, der man gegenüberstehe\", sei größer als Fragen praktischer…",
-   "link": "https://www.deutschlandfunk.de/wilke-spd-gute-regierungsarbeit-allein-reicht-gegen-afd-welle-nicht-aus-100.html",
-   "published": "2026-12-19T17:17:13+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Chinas Rechenzentren-Boom",
-   "summary": "Mit dem KI-Boom wächst der Bedarf an Datenzentren. Während der Westen über Strompreise und Datenschutz streitet, nutzt China günstige, grüne Energie und duldet keinen Widerstand.",
-   "link": "https://www.zdfheute.de/politik/ausland/ki-china-usa-rechenzentrum-wettlauf-100.html",
-   "published": "2026-12-19T17:09:00+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Parteitag in München: Mehring und Rahm – Bayerns Freie Wähler haben Führungsduo",
-   "summary": "Seit gut sechs Wochen ist Hubert Aiwanger jetzt tot. Die Freien Wähler suchen seither den Weg zurück in den Alltag – und stellen nun die bayerische Parteispitze neu auf.",
-   "link": "https://www.handelsblatt.com/politik/international/parteitag-mehring-und-rahm-bayerns-freie-waehler-haben-fuehrungsduo/100279169.html",
-   "published": "2026-12-19T17:01:40+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Ergebnisse, Kalender, Weltcupstände",
-   "summary": "Ski Alpin, Biathlon, Skispringen, Langlauf und Nordische Kombination im Liveticker mit Ergebnissen, Weltcupständen und dem Kalender.",
-   "link": "https://www.zdfheute.de/sport/wintersport-news-ergebnisse-liveticker-zeitplan-aktuell-100.html",
-   "published": "2026-12-19T16:49:00+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "SPD: SPD-Gremien nominieren Team um Schwesig und Heil",
-   "summary": "Nach der Entscheidung für Manuela Schwesig und Hubertus Heil als Doppelspitze sind nun auch sechs Stellvertreterinnen und Stellvertreter nominiert. Eine Position im Präsidium ist ganz neu.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/spd-spd-gremien-nominieren-team-um-schwesig-und-heil/100279173.html",
-   "published": "2026-12-19T16:43:41+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Jahresendspurt: Leverkusen legt gegen Dortmund vor",
-   "summary": "Bayer Leverkusen hat sich vor Weihnachten vorerst an die Tabellenspitze geschoben. Die Werkself gewann am Ende deutlich gegen Frankfurt. Der BVB kann am Abend wieder vorbeiziehen.",
-   "link": "https://www.zdfheute.de/sport/fussball-bundesliga/bundesliga-leverkusen-heimsieg-frankfurt-100.html",
-   "published": "2026-12-19T16:36:00+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Ski-Ass Dominik Paris wird im Sommer zum Metal-Sänger",
-   "summary": "Olympia-Bronzesieger Dominik Paris hat eine ganz besondere Leidenschaft: Der Skirennläufer ist im Sommer Frontman der Metal-Band \"Rise of Voltage\".",
-   "link": "https://www.zdfheute.de/sport/video/wintersport-dominik-paris-skirennlauf-metal-100.html",
-   "published": "2026-12-19T16:35:00+00:00",
-   "first_seen": "2026-12-19T17:58:39.770430+00:00",
    "paywall": false
   }
  ]
