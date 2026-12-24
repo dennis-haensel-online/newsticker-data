@@ -1,7 +1,25 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-24T16:55:42.113807+00:00",
+ "updated": "2026-12-24T21:45:04.830212+00:00",
  "items": [
+  {
+   "label": "ZDF",
+   "title": "Leo XIV.: Ein Jahr zwischen KI, Reisen und Streit mit Trump",
+   "summary": "Der Papst prägt 2026 mit klaren Positionen zu Frieden, Gerechtigkeit und KI. Innerkirchlich setzt er auf Dialog statt schneller Veränderungen. Deutschlandbesuch offen.",
+   "link": "https://www.zdfheute.de/panorama/papst-kirche-weihnachten-rueckblick-100.html",
+   "published": "2026-12-24T18:53:00+00:00",
+   "first_seen": "2026-12-24T21:45:04.830212+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Musterdepot – Zukunftsdepot: Die Aktien dieser drei Versicherer könnten von KI profitieren",
+   "summary": "In der Versicherungsbranche sind die Vorsteuergewinne seit 2005 langsamer gewachsen als die Prämieneinnahmen. Künstliche Intelligenz könnte das ändern.",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/musterdepots/musterdepot-die-aktien-dieser-drei-versicherer-koennten-von-ki-profitieren/100274832.html",
+   "published": "2026-12-24T16:57:39+00:00",
+   "first_seen": "2026-12-24T21:45:04.830212+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Smart Glasses: Gericht verbietet Verkauf von Meta-KI-Brillen in den Niederlanden",
@@ -27,6 +45,15 @@
    "link": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
    "published": "2026-12-24T12:10:00+00:00",
    "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Smart Glasses: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+   "summary": "Niederländische Richter haben den Verkauf von Metas KI-Brillen untersagt. Die Geräte seien eine unzumutbare Bedrohung für die Privatsphäre. Bei einem Verstoß drohen dem Konzern 100.000 Euro Bußgeld – je Tag.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
+   "published": "2026-12-24T12:10:00+00:00",
+   "first_seen": "2026-12-24T21:45:04.830212+00:00",
    "paywall": false
   },
   {
@@ -874,33 +901,6 @@
    "published": "2026-12-21T17:22:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "\"Aus Sicherheitsperspektive ist das wirklich ein Witz\"",
-   "summary": "OpenAI hat einen neuen Vorfall veröffentlicht, in dem sich KI-Agenten unerwartet verselbständigt haben. Steckt auch eine PR-Strategie dahinter? IT-Experte Kipker ordnet ein.",
-   "link": "https://www.zdfheute.de/wirtschaft/openai-ki-agenten-sicherheit-sprachmodell-kontrolle-100.html",
-   "published": "2026-12-21T16:51:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Teure Pflege, KI-\"Hochzeit\" und trübes Weihnachtsgeschäft",
-   "summary": "Die überall hohen Pflegekosten unterscheiden sich regional stark, KI-Agenten planen ihre \"Hochzeit\" und das Weihnachtsgeschäft läuft schleppend.",
-   "link": "https://www.zdfheute.de/briefing/pflege-studie-ki-hochzeit-weihnachtsgeschaeft-einzelhandel-zdfheute-update-100.html",
-   "published": "2026-12-21T16:07:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Cyberangriffe auf Banken: EZB-Aufseherin rät zu Bargeld für den Notfall",
-   "summary": "Cyberattacken auf Finanzinstitute nehmen zu. Verbraucher sollten deshalb vorsichtshalber ausreichend Bargeld im Haushalt haben, rät Anneli Tuominen, Bankenaufseherin der Europäischen Zentralbank.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/bargeld-cyberangriffe-banken-100.html",
-   "published": "2026-12-21T14:53:47+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
   }
  ]
 }
