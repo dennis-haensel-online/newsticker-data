@@ -1,6 +1,6 @@
 {
  "id": "wg12iw-bpe10",
- "updated": "2026-12-24T09:39:11.142046+00:00",
+ "updated": "2026-12-24T16:55:42.113807+00:00",
  "items": [
   {
    "label": "Handelsblatt",
@@ -10,6 +10,15 @@
    "published": "2026-12-24T21:16:00+00:00",
    "first_seen": "2026-12-23T21:43:14.242329+00:00",
    "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "London - Großbritannien verhängt Drohnen-Flugverbot über 155 Militäreinrichtungen",
+   "summary": "Nach mehreren Zwischenfällen mit Drohnen an Militärstützpunkten hat Großbritannien die Sicherheitsmaßnahmen erweitert.",
+   "link": "https://www.deutschlandfunk.de/grossbritannien-verhaengt-drohnen-flugverbot-ueber-155-militaereinrichtungen-100.html",
+   "published": "2026-12-24T16:52:24+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
   },
   {
    "label": "Handelsblatt",
@@ -190,15 +199,6 @@
    "published": "2026-12-20T13:47:44+00:00",
    "first_seen": "2026-12-20T14:58:09.346386+00:00",
    "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Russischer Angriffskrieg - Tote und Verletzte bei gegenseitigen Drohnenangriffen Russlands und der Ukraine",
-   "summary": "Bei gegenseitigen Luftangriffen Russlands und der Ukraine hat es wieder mehrere Todesopfer gegeben.",
-   "link": "https://www.deutschlandfunk.de/tote-und-verletzte-bei-gegenseitigen-drohnenangriffen-russlands-und-der-ukraine-102.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
   }
  ]
 }

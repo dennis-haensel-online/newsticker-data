@@ -1,7 +1,70 @@
 {
  "id": "wg12iw-bpe07",
- "updated": "2026-12-24T09:39:11.142046+00:00",
+ "updated": "2026-12-24T16:55:42.113807+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Urteil - Amsterdamer Gericht verbietet Verkauf von Meta-Kamerabrille in den Niederlanden",
+   "summary": "Ein Gericht in Amsterdam hat den Verkauf der Kamerabrille des US-Konzerns Meta verboten.",
+   "link": "https://www.deutschlandfunk.de/amsterdamer-gericht-verbietet-verkauf-von-meta-kamerabrille-in-den-niederlanden-104.html",
+   "published": "2026-12-24T16:52:24+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Datenschutz: Gericht verbietet Meta Verkauf von smarten Brillen in den Niederlanden",
+   "summary": "Der Konzern argumentiert, Nutzer seien verantwortlich für den Missbrauch der filmenden Brillen. Das sehen die Richter in Amsterdam anders und schaffen möglicherweise ein Präzedenzfall für andere Länder.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/meta-smart-glasses-niederlande-datenschutz-ray-ban-li.3601022",
+   "published": "2026-12-24T12:14:40+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Smart Glasses: Niederlande verbieten Verkauf von Metas KI-Brillen aus Datenschutzgründen",
+   "summary": "Niederländische Richter haben den Verkauf von Metas KI-Brillen untersagt. Die Geräte seien eine unzumutbare Bedrohung für die Privatsphäre. Bei einem Verstoß drohen dem Konzern 100.000 Euro Bußgeld – je Tag.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
+   "published": "2026-12-24T12:10:00+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Telekommunikation: Eine Italienerin und ein Franzose krempeln den britischen Vodafone-Konzern um",
+   "summary": "Konzernchefin Margherita Della Valle hat den Turnaround geschafft. Der neue Großaktionär Xavier Niel dürfte den Erfolgsdruck weiter erhöhen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/vodafone-eine-italienerin-und-ein-franzose-krempeln-den-britischen-konzern-um/100268514.html",
+   "published": "2026-12-24T11:52:16+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Ford in Köln: NRW spricht offenbar mit Rüstungskonzernen über Ansiedlung auf Ford-Gelände",
+   "summary": "Ford zieht sich aus Köln zurück. Das Gelände könnte laut der Landesregierung künftig für die Rüstungsproduktion genutzt werden – die IG Metall bleibt zurückhaltend.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/autobauer-nrw-spricht-offenbar-mit-ruestungskonzernen-ueber-ford-gelaende/100280135.html",
+   "published": "2026-12-24T10:25:21+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Ford in Köln: NRW spricht offenbar mit Rüstungskonzernen über Ansiedlung auf Ford-Gelände",
+   "summary": "Ford zieht sich aus Köln zurück. Das Gelände könnte laut der Landesregierung künftig für die Rüstungsproduktion genutzt werden – die IG Metall bleibt zurückhaltend.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/ford-in-koeln-nrw-spricht-offenbar-mit-ruestungskonzernen-ueber-ansiedlung-auf-ford-gelaende/100280129.html",
+   "published": "2026-12-24T09:42:15+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "DIHK: Hohe Energiekosten sorgen für Produktionsverlagerungen",
+   "summary": "Zum Ende des Jahres scheint es in der Wirtschaft keinen Stimmungsumschwung zu geben. Der Handelskammerpräsident warnt vor einer „schleichenden Deindustrialisierung“.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/dihk-hohe-energiekosten-sorgen-fuer-produktionsverlagerungen/100280128.html",
+   "published": "2026-12-24T09:30:47+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Energiekosten: DIHK: Hohe Energiekosten sorgen für Produktionsverlagerungen",
@@ -567,15 +630,6 @@
    "link": "https://www.sueddeutsche.de/wirtschaft/mtu-aero-engines-melrose-industries-uebernahme-li.3599141",
    "published": "2026-12-20T11:00:57+00:00",
    "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "+++ Bundespolitik +++: „Lieferketten lassen zu wünschen übrig“ – Rüstungsdirektor kritisiert Industrie scharf",
-   "summary": "CDU Sachsen-Anhalt will in Kommission über neuen Kurs beraten +++ MDR-Intendant: „Wir sind kein Regierungsfunk“ +++ Merz: „Wir tun alles, damit Weihnachtsmärkte sicher bleiben“ +++ Der Newsblog.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-ruestungsdirektor-kritisiert-industrie-scharf/100137034.html",
-   "published": "2026-12-20T07:41:59+00:00",
-   "first_seen": "2026-12-20T08:52:47.990567+00:00",
    "paywall": true
   }
  ]

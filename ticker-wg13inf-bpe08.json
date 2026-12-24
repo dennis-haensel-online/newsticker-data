@@ -1,7 +1,43 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-24T09:39:11.142046+00:00",
+ "updated": "2026-12-24T16:55:42.113807+00:00",
  "items": [
+  {
+   "label": "WiWo",
+   "title": "Smart Glasses: Gericht verbietet Verkauf von Meta-KI-Brillen in den Niederlanden",
+   "summary": "Die Smart Glasses von Meta sehen gewöhnlichen Brillen zum Verwechseln ähnlich und können unauffällig filmen. Ein Gericht sieht darin eine Gefahr für die Privatsphäre.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/smart-glasses-gericht-verbietet-verkauf-von-meta-ki-brillen-in-den-niederlanden/100280144.html",
+   "published": "2026-12-24T12:53:00+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Datenschutz: Gericht verbietet Meta Verkauf von smarten Brillen in den Niederlanden",
+   "summary": "Der Konzern argumentiert, Nutzer seien verantwortlich für den Missbrauch der filmenden Brillen. Das sehen die Richter in Amsterdam anders und schaffen möglicherweise ein Präzedenzfall für andere Länder.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/meta-smart-glasses-niederlande-datenschutz-ray-ban-li.3601022",
+   "published": "2026-12-24T12:14:40+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Smart Glasses: Niederlande verbieten Verkauf von Metas KI-Brillen aus Datenschutzgründen",
+   "summary": "Niederländische Richter haben den Verkauf von Metas KI-Brillen untersagt. Die Geräte seien eine unzumutbare Bedrohung für die Privatsphäre. Bei einem Verstoß drohen dem Konzern 100.000 Euro Bußgeld – je Tag.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
+   "published": "2026-12-24T12:10:00+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Datenschutz: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+   "summary": "Die Brillen ermöglichen laut Gericht heimliche Aufnahmen und gefährden die Privatsphäre. Meta drohen Bußgelder. Das Urteil könnte über die Niederlande hinaus Signalwirkung haben.",
+   "link": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html",
+   "published": "2026-12-24T11:50:03+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Gehaltsreport 2026: In diesen Branchen verdienen Informatiker am meisten",
@@ -10,6 +46,33 @@
    "published": "2026-12-24T11:00:00+00:00",
    "first_seen": "2026-12-22T01:05:50.318444+00:00",
    "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Arbeitsmarkt und KI: Chattie, gibt es wirklich noch Jobs?",
+   "summary": "Alle reden darüber, dass KI die Menschen überflüssig macht, dabei sitzt diese bisher vor allem in den Köpfen. Das meint nicht nur unsere Autorin. mehr...",
+   "link": "https://taz.de/Arbeitsmarkt-und-KI/!6236258/",
+   "published": "2026-12-24T10:54:00+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Umgang mit Künstlicher Intelligenz: Schäden für Rekordgewinne",
+   "summary": "KI-Agenten planen lieber Hochzeit, statt Computerchip zu verbessern. Das ist nicht witzig, sondern zeigt einmal mehr gefährliche Grenzverletzungen. mehr...",
+   "link": "https://taz.de/Umgang-mit-Kuenstlicher-Intelligenz/!6235340/",
+   "published": "2026-12-24T10:50:00+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Handelsstreit: USA pausieren Strafzölle gegen China um weitere sechs Monate",
+   "summary": "Der Zollkonflikt zwischen den zwei größten Volkswirtschaften scheint sich vorerst zu entspannen. Doch der Zwist um den Export von KI-Chips geht weiter. mehr...",
+   "link": "https://taz.de/Handelsstreit/!6240940/",
+   "published": "2026-12-24T09:51:00+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
   },
   {
    "label": "WiWo",
@@ -838,69 +901,6 @@
    "published": "2026-12-21T14:53:47+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Schwedischer Möbelriese: Datenleck bei Ikea-Dienstleister - Umfang unklar",
-   "summary": "Nach einem Sicherheitsvorfall bei einem externen Dienstleister könnten Daten von Ikea-Kunden betroffen sein. Der Möbelriese hat in mehreren Ländern informiert.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/schwedischer-moebelriese-datenleck-bei-ikea-dienstleister-umfang-unklar/100279526.html",
-   "published": "2026-12-21T14:53:21+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Telekom plant riesiges KI-Rechenzentrum in Deutschland",
-   "summary": "Bei Schweinfurt soll eine KI-Gigafabrik entstehen - es könnte eine von nur sieben in Europa werden. Was macht den Standort geeignet - und kann die Region wirklich profitieren?",
-   "link": "https://www.zdfheute.de/wirtschaft/telekom-kuenstliche-intelligenz-gigafactory-schweinfurt-100.html",
-   "published": "2026-12-21T14:30:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Digitalisierung: Bericht: Emiratische Firma plant Rechenzentrum in Berlin",
-   "summary": "Ein Grundstück für 310 Millionen Euro, eine mögliche Leistung von 500 Megawatt: Khazna aus den Vereinigten Arabischen Emiraten will in Berlin laut „Handelsblatt“ ein Rechenzentrum bauen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/digitalisierung-bericht-emiratische-firma-plant-rechenzentrum-in-berlin/100279445.html",
-   "published": "2026-12-21T14:19:14+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
-   "summary": "Nie floss mehr Kapital ins Silicon Valley. Mittendrin: junge Deutsche, die Doktortitel oder Konzernkarriere aufgeben, um im KI-Boom reich zu werden. Dabei würden sie es sich anders wünschen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/technologie-ki-goldrausch-lockt-junge-deutsche-in-die-usa/100260233.html",
-   "published": "2026-12-21T14:19:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Personalberatung: Diese sechs Headhunter vermitteln Deutschlands Topmanager",
-   "summary": "Krise und KI treffen die Branche der Headhunter hart. Doch diese sechs Personalberater platzieren weiter Vorstände und Aufsichtsräte. Wer sind sie, wie ticken sie, für wen arbeiten sie?",
-   "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-diese-sechs-headhunter-vergeben-deutschlands-chefposten/100256456.html",
-   "published": "2026-12-21T14:18:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Luxusuhren: Rolex meldet Angriff auf Kundendaten",
-   "summary": "Auch deutsche Kunden sind von einem Hackerangriff auf Rolex betroffen. Das hat das Unternehmen per E-Mail an Betroffene geschrieben.",
-   "link": "https://www.wiwo.de/leben/hackerangriff-rolex-meldet-angriff-auf-kundendaten/100279493.html",
-   "published": "2026-12-21T14:09:58+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Gigafactory: Telekom plant großes KI-Rechenzentrum in Bayern",
-   "summary": "Die Telekom will eine „KI-Gigafactory“ in Schweinfurt bauen. Eine erste kleinere Ausbaustufe soll bereits 2027 in Betrieb genommen werden.",
-   "link": "https://www.wiwo.de/unternehmen/it/gigafactory-telekom-plant-grosses-ki-rechenzentrum-in-bayern/100279376.html",
-   "published": "2026-12-21T14:04:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
   }
  ]
 }

@@ -1,6 +1,6 @@
 {
  "id": "wg13iw-bpe12",
- "updated": "2026-12-24T09:39:11.142046+00:00",
+ "updated": "2026-12-24T16:55:42.113807+00:00",
  "items": [
   {
    "label": "Handelsblatt",
@@ -9,6 +9,24 @@
    "link": "https://www.handelsblatt.com/politik/international/ukraine-erste-von-drei-waffenruhen-im-ukraine-krieg-in-kraft/27982126.html",
    "published": "2026-12-24T21:16:00+00:00",
    "first_seen": "2026-12-23T21:43:14.242329+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "London - Großbritannien verhängt Drohnen-Flugverbot über 155 Militäreinrichtungen",
+   "summary": "Nach mehreren Zwischenfällen mit Drohnen an Militärstützpunkten hat Großbritannien die Sicherheitsmaßnahmen erweitert.",
+   "link": "https://www.deutschlandfunk.de/grossbritannien-verhaengt-drohnen-flugverbot-ueber-155-militaereinrichtungen-100.html",
+   "published": "2026-12-24T16:52:24+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Mutbürger des Jahres: Ein Mann gegen eine ganze Bewegung – So stellt dieser junge Influencer den Rechtsextremismus",
+   "summary": "Der 24-jährige Politik-Influencer erreicht ein Millionenpublikum. Seine Videos nehmen im Netz denselben Weg wie die rechten Parolen, denen er widerspricht.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/marcant-so-tritt-man-der-afd-entschlossen-entgegen/100275618.html",
+   "published": "2026-12-24T10:00:00+00:00",
+   "first_seen": "2026-12-24T16:55:42.113807+00:00",
    "paywall": true
   },
   {
@@ -226,33 +244,6 @@
    "published": "2026-12-20T13:47:44+00:00",
    "first_seen": "2026-12-20T14:58:09.346386+00:00",
    "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Videospiel - \"Gewalt, Nacktheit und Drogenkonsum\": Iran verbietet GTA 6",
-   "summary": "Justizbeamte im Iran haben das neue Videospiel GTA 6 unter anderem wegen Gewalt und Nacktheit verboten. Die Veröffentlichung und der Vertrieb des neuesten GTA-Spiels auf Webseiten sowie durch den Einzelhandel sei wegen \"der Art der…",
-   "link": "https://www.deutschlandfunk.de/gewalt-nacktheit-und-drogenkonsum-iran-verbietet-gta-102.html",
-   "published": "2026-12-20T08:51:23+00:00",
-   "first_seen": "2026-12-20T08:52:47.990567+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Fotos und Musik auf Social Media: Was erlaubt ist",
-   "summary": "Das Foto vom Weihnachtsmarkt oder der Bescherung - die passende Musik verleiht jedem Post die besondere Note. Doch was sagt das Urheberrecht zum Einsatz von Musik unter Videos?",
-   "link": "https://www.zdfheute.de/ratgeber/instagram-musik-social-media-urheberrecht-gema-100.html",
-   "published": "2026-12-20T05:22:00+00:00",
-   "first_seen": "2026-12-20T08:52:47.990567+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Russischer Angriffskrieg - Tote und Verletzte bei gegenseitigen Drohnenangriffen Russlands und der Ukraine",
-   "summary": "Bei gegenseitigen Luftangriffen Russlands und der Ukraine hat es wieder mehrere Todesopfer gegeben.",
-   "link": "https://www.deutschlandfunk.de/tote-und-verletzte-bei-gegenseitigen-drohnenangriffen-russlands-und-der-ukraine-102.html",
-   "published": "2026-12-19T22:33:17+00:00",
-   "first_seen": "2026-12-19T23:39:32.434720+00:00",
-   "paywall": false
   }
  ]
 }
