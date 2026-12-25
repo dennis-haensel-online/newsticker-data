@@ -1,7 +1,70 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-25T08:41:44.672194+00:00",
+ "updated": "2026-12-25T16:06:40.503240+00:00",
  "items": [
+  {
+   "label": "ZDF",
+   "title": "KI-Agenten: Diese drei Wirtschaftsbranchen profitieren",
+   "summary": "Mehr Effizienz, weniger Aufwand für die Mitarbeitenden - so die Hoffnung der Unternehmen, die KI-Agenten einsetzen. Drei Branchen zeigen, was agentische KI schon kann.",
+   "link": "https://www.zdfheute.de/wirtschaft/ki-agenten-arbeitsmarkt-unternehmen-profitierende-branchen-100.html",
+   "published": "2026-12-25T15:56:00+00:00",
+   "first_seen": "2026-12-25T16:06:40.503240+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Kupfer 2027: Erst Rekorde, dann Crash – was folgt 2027 für den Kupferpreis?",
+   "summary": "Der KI-Hype trieb den Kupferpreis in neue Höhen, doch Ende des Jahres ließ die Euphorie nach. Warum die Preisschwäche ein guter Einstiegspunkt sein könnte. Ein Ausblick.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/devisen-rohstoffe/kupfer-2027-erst-rekorde-dann-crash-was-folgt-2027-fuer-den-kupferpreis/100273679.html",
+   "published": "2026-12-25T15:00:24+00:00",
+   "first_seen": "2026-12-25T16:06:40.503240+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Wirtschaft von oben: 38-Millionen-Palast oder Texas-Hütte – so wohnen die KI-Milliardäre",
+   "summary": "Tech-Bros wie Jensen Huang, Sam Altman, Dario Amodei und Elon Musk sind die Könige des KI-Booms. Satellitenbilder zeigen, ob sie auch wie Monarchen wohnen. Wirtschaft von oben ist eine Kooperation mit LiveEO.",
+   "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/so-wohnen-sam-altman-elon-musk-co.-die-haeuser-der-ki-milliardaere-von-oben/100279031.html",
+   "published": "2026-12-25T13:46:00+00:00",
+   "first_seen": "2026-12-25T16:06:40.503240+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Weihnachtsbotschaft des Papstes: Leo XIV. appelliert an Menschlichkeit und warnt vor KI",
+   "summary": "Leo XIV. hat am Freitag den traditionellen Segen „Urbi et Orbi“ gespendet. In seiner Ansprache auf dem Petersplatz in Rom verwies er auf Leid, Hunger und Kälte in Konfliktgebieten weltweit. mehr...",
+   "link": "https://taz.de/Weihnachtsbotschaft-des-Papstes/!6240955/",
+   "published": "2026-12-25T13:42:00+00:00",
+   "first_seen": "2026-12-25T16:06:40.503240+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Studie: KI-Chatbots knicken bei medizinischen Notfällen ein",
+   "summary": "Dass Künstliche Intelligenz bei Widerworten einknickt, ist wahrscheinlich jedem User passiert. Doch wie sieht es bei einem medizinischen Notfall aus? Die Ergebnisse einer Studie.",
+   "link": "https://www.zdfheute.de/wissen/ki-notfaelle-schwaechelt-100.html",
+   "published": "2026-12-25T11:24:00+00:00",
+   "first_seen": "2026-12-25T16:06:40.503240+00:00",
+   "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Business-Ticker: China setzt Touchscreens im Auto Grenzen",
+   "summary": "Niederländisches Gericht verbietet Meta Verkauf von KI-Brillen +++ Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++alle Neuigkeiten im Unternehmen-Liveblog",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-china-setzt-touchscreens-im-auto-grenzen-faz-200452404.html",
+   "published": "2026-12-25T09:38:45+00:00",
+   "first_seen": "2026-12-25T16:06:40.503240+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Live-Entertainment-Riese: Der Milliardenplan von Eventim",
+   "summary": "Europas größter Ticketing- und Livekonzern will noch viel größer werden. Was das für Kartenkäufer bedeutet, wie Eventim-Chef Schulenberg die geplante Zweitmarktregulierung bewertet und warum er große Hoffnungen auf KI setzt.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cts-eventim-klaus-peter-schulenbergs-plan-fuer-eine-milliarde-euro-ebitda-bis-2030-accg-201787701.html",
+   "published": "2026-12-25T09:28:33+00:00",
+   "first_seen": "2026-12-25T16:06:40.503240+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Wirtschaft von oben: 38-Millionen-Palast gegen Texas-Hütte – so wohnen die KI-Milliardäre",
@@ -838,69 +901,6 @@
    "published": "2026-12-22T08:05:15+00:00",
    "first_seen": "2026-12-22T08:12:35.104989+00:00",
    "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Nach Nvidia-Affäre: US-Kongress erschwert Chiplieferungen nach China",
-   "summary": "Die Kontroverse um Nvidia-Chef Jensen Huang rückte den Zugang Chinas zu KI-Chips aus den USA in den Fokus. Der US-Kongress greift nun durch. mehr...",
-   "link": "https://taz.de/Nach-Nvidia-Affaere/!6240521/",
-   "published": "2026-12-22T08:05:00+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Management: Warum sollte Science-Fiction ins Strategiepapier von Unternehmen gehören?",
-   "summary": "KI, Raketenautos, Hirn-Chips: Technologie entwickelt sich schneller, als Unternehmen planen können. Manager können fiktive Szenarien nutzen, um sich und ihre Firma dafür zu rüsten.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-warum-wird-science-fiction-fuer-unternehmen-zunehmend-interessant/100271549.html",
-   "published": "2026-12-22T08:02:00+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Intel sichert sich in China offenbar Milliarden-Zusagen für KI-Chips",
-   "summary": "Zu den Kunden gehörten einem Insider zufolge die Technologiekonzerne ByteDance, Alibaba und Tencent. Das potenzielle Ordervolumen soll sich auf 16 bis 22 Milliarden Dollar belaufen.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-intel-sichert-sich-in-china-offenbar-milliarden-zusagen-fuer-ki-chips/100279665.html",
-   "published": "2026-12-22T07:55:17+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Gehaltsreport: Mehr als 120.000 Euro! In diesen Branchen verdienen Personaler am besten",
-   "summary": "Abfindungsprogramme, KI‑Schulungen, Kündigungsschutzklagen – der Job von Personalern ist gerade anspruchsvoll. Wo zeigt sich das auch im Gehalt?",
-   "link": "https://www.wiwo.de/erfolg/beruf/gehalt-personaler-in-diesen-branchen-verdienen-sie-am-meisten/100268436.html",
-   "published": "2026-12-22T07:40:00+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: Anthropic verschärft Sicherheitsregeln für KI-Modelle",
-   "summary": "Anthropic testet Wartezeiten für KI-Modelle und schärft die Regeln für Claude. So soll die menschliche Kontrolle über KI gesichert werden.",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/wartezeiten-fuer-ki-anthropic-verschaerft-sicherheitsregeln-fuer-claude/100279647.html",
-   "published": "2026-12-22T07:25:00+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
-   "summary": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-   "published": "2026-12-22T06:59:31+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Tausende Pflegekräfte in Kalifornien streiken wegen KI-Einsatzes",
-   "summary": "„Vertraut den Pflegekräften, nicht der KI“ steht auf den Schildern der Streikenden. Ihre Gewerkschaft fordert, dass Beschäftigte KI-Anwendungen ablehnen dürfen, die sie für unsicher halten.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-tausende-pflegekraefte-in-kalifornien-streiken-wegen-ki-einsatzes/100279651.html",
-   "published": "2026-12-22T06:26:38+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": true
   }
  ]
 }
