@@ -1,6 +1,6 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-24T21:45:04.830212+00:00",
+ "updated": "2026-12-25T01:59:17.126708+00:00",
  "items": [
   {
    "label": "SZ",
@@ -46,6 +46,15 @@
    "published": "2026-12-23T21:37:09+00:00",
    "first_seen": "2026-12-23T21:43:14.242329+00:00",
    "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Branchenweite Attacke: Cyberangriff auf Finanzdienstleister Paycenter",
+   "summary": "Das Unternehmen räumt eine „Betriebsunterbrechung“ ein und arbeite „mit Hochdruck“ an einer Lösung. Doch dahinter verbirgt sich mehr.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html",
+   "published": "2026-12-23T17:18:44+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": true
   },
   {
    "label": "SPIEGEL",
@@ -298,24 +307,6 @@
    "published": "2026-12-20T17:53:27+00:00",
    "first_seen": "2026-12-21T08:06:10.974576+00:00",
    "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Frankreich: Cyberangriff auf Crédit Mutuel Arkéa – 220 Millionen Euro Beute",
-   "summary": "Bei einem Cyberangriff auf das französische Geldhaus Crédit Mutuel Arkéa sind offenbar 220 Millionen Euro gestohlen worden – mehr als doppelt so viel wie zunächst angenommen. Gegen neun Verdächtige wird ermittelt.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/frankreich-cyberangriff-auf-credit-mutuel-arkea-220-millionen-euro-beute-a-dfbf9c30-54f7-4c05-bcb5-f320243d8568#ref=rss",
-   "published": "2026-12-20T13:14:00+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Neues Gesetz zur Vorratsdatenspeicherung: Es riecht nach Überwachungsstaat",
-   "summary": "Ein neues Gesetz verpflichtet Internet-Provider, IP-Adressen drei Monate lang zu speichern. Es gibt kaum Widerstand. mehr...",
-   "link": "https://taz.de/Neues-Gesetz-zur-Vorratsdatenspeicherung/!6240009/",
-   "published": "2026-12-20T13:09:00+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": false
   }
  ]
 }

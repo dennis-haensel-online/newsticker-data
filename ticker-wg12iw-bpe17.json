@@ -1,6 +1,6 @@
 {
  "id": "wg12iw-bpe17",
- "updated": "2026-12-24T21:45:04.830212+00:00",
+ "updated": "2026-12-25T01:59:17.126708+00:00",
  "items": [
   {
    "label": "Handelsblatt",
@@ -210,6 +210,15 @@
    "paywall": true
   },
   {
+   "label": "FAZ",
+   "title": "Energiewende: So könnte Strom günstiger werden",
+   "summary": "Der Strompreis hat sich seit Jahresbeginn mehr als verdoppelt. Wie wird er dauerhaft wettbewerbsfähig, ohne dass der Staat immer größere Summen zuschießen muss?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/so-koennte-strom-guenstiger-werden-accg-201727586.html",
+   "published": "2026-12-22T09:54:25+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": true
+  },
+  {
    "label": "WiWo",
    "title": "Neuzulassungen: E-Auto-Nachfrage in der EU legt zu – BYD und Tesla profitieren",
    "summary": "Hohe Spritpreise sorgen dafür, dass der Marktanteil von E-Autos in Europa wächst. Manche deutschen Hersteller wachsen – zwei ausländische Konkurrenten aber noch wesentlich stärker.",
@@ -280,33 +289,6 @@
    "published": "2026-12-21T02:59:28+00:00",
    "first_seen": "2026-12-21T08:06:10.974576+00:00",
    "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Technologie: Wie Anthropic die Konkurrenz bremst",
-   "summary": "Der US-Konzern blockiert die KI-Forschung von Wettbewerbern mit seinen Modellen – für die eigene gilt die Sperre nicht.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-ki-forschung-wettbewerber-modelle-regulatory-capture-li.3599129",
-   "published": "2026-12-20T13:59:32+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Russland-Sanktionen: Schiffsdaten zeigen Europas Torschlusspanik bei russischem LNG",
-   "summary": "Ab Januar kauft die EU kein russisches Flüssiggas mehr. Eine Analyse von Bewegungsdaten der russischen LNG-Flotte zeigt: Folgen für den Kreml – und unseren Gaspreis.",
-   "link": "https://www.wiwo.de/unternehmen/energie/russland-sanktionen-schiffsdaten-zeigen-europas-torschlusspanik-bei-russischem-fluessigerdgas/100278078.html",
-   "published": "2026-12-20T11:12:00+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Wie wirtschaftlich sind Weihnachtsmärkte noch?",
-   "summary": "Glühwein, Lebkuchen und Bratwurst lassen auf Weihnachtsmärkten die Kassen klingeln. Doch die Gewinnmargen schrumpfen. Wie rentabel ist das Geschäft noch? Von Oliver Bemelmann und Christoph Mautes.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/weihnachtsmarkt-wirtschaftlichkeit-100.html",
-   "published": "2026-12-20T10:42:44+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": false
   }
  ]
 }

@@ -1,7 +1,16 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-24T21:45:04.830212+00:00",
+ "updated": "2026-12-25T01:59:17.126708+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Handelsstreit: Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
+   "summary": "Der US-Kongress hat den Entwurf einstimmig gebilligt und will bei der Ausfuhr von Hochleistungschips stärker mitreden. Peking erwägt laut Reuters Exportbeschränkungen für Seltene Erden.",
+   "link": "https://www.handelsblatt.com/politik/international/handelsstreit-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen/100280168.html",
+   "published": "2026-12-24T23:19:16+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": true
+  },
   {
    "label": "ZDF",
    "title": "Leo XIV.: Ein Jahr zwischen KI, Reisen und Streit mit Trump",
@@ -57,6 +66,15 @@
    "paywall": false
   },
   {
+   "label": "FAZ",
+   "title": "Business-Ticker: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
+   "summary": "Botschafter: USA planen LNG-Lieferungen für 45 Milliarden Dollar nach Europa +++ Rüstungsunternehmen Quantum Systems bekommt neuen Chef +++ alle Neuigkeiten im Unternehmen-Liveblog",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/business-liveticker-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden-faz-200452404.html",
+   "published": "2026-12-24T12:07:02+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": true
+  },
+  {
    "label": "Handelsblatt",
    "title": "Datenschutz: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
    "summary": "Die Brillen ermöglichen laut Gericht heimliche Aufnahmen und gefährden die Privatsphäre. Meta drohen Bußgelder. Das Urteil könnte über die Niederlande hinaus Signalwirkung haben.",
@@ -100,6 +118,15 @@
    "published": "2026-12-24T09:51:00+00:00",
    "first_seen": "2026-12-24T16:55:42.113807+00:00",
    "paywall": false
+  },
+  {
+   "label": "FAZ",
+   "title": "Infineon-Chef Hanebeck: „Wir sind nicht von der deutschen Autoindustrie abhängig“",
+   "summary": "Infineon-Chef Hanebeck leitet den größten deutschen Chiphersteller. Ein Interview über das bewegte Jahr 2026, Europas Eigenheiten – und die schwierige Digitalisierung eines Chipkonzerns.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/infineon-chef-jochen-hanebeck-wir-sind-nicht-von-der-deutschen-autoindustrie-abhaengig-accg-201799786.html",
+   "published": "2026-12-24T09:19:07+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": true
   },
   {
    "label": "WiWo",
@@ -156,6 +183,15 @@
    "paywall": false
   },
   {
+   "label": "FAZ",
+   "title": "Sam Altman: Seine KI revolutionierte die Welt – nun will er eine Behörde zur Regulierung",
+   "summary": "Der Chef des KI-Riesen OpenAI schlägt eine Behörde vor, die auch seinen ChatGPT-Entwicklern Grenzen setzt. Doch die US-Regierung schenkt Warnungen, die Technologie könne außer Kontrolle geraten, bislang wenig Gehör.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/openai-sam-altman-fordert-behoerde-zur-ki-regulierung-accg-201803687.html",
+   "published": "2026-12-24T00:42:59+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": true
+  },
+  {
    "label": "Handelsblatt",
    "title": "Künstliche Intelligenz: OpenAI-Chef will US-Behörde zur KI-Regulierung",
    "summary": "Aus der KI-Branche gibt es regelmäßig Warnungen, die Technologie könne außer Kontrolle geraten. Sam Altman, der Chef von OpenAI, hätte gern eine Behörde, die den Entwicklern Grenzen setzt.",
@@ -207,6 +243,15 @@
    "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-dow-jones-steigt-ueber-50.000-punkte-seltene-erden-aktien-legen-zu/100279949.html",
    "published": "2026-12-23T19:09:00+00:00",
    "first_seen": "2026-12-23T21:43:14.242329+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Branchenweite Attacke: Cyberangriff auf Finanzdienstleister Paycenter",
+   "summary": "Das Unternehmen räumt eine „Betriebsunterbrechung“ ein und arbeite „mit Hochdruck“ an einer Lösung. Doch dahinter verbirgt sich mehr.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html",
+   "published": "2026-12-23T17:18:44+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
    "paywall": true
   },
   {
@@ -856,51 +901,6 @@
    "published": "2026-12-21T18:07:38+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "BKA - Jugendlicher baut Darknet-Drogenplattform mit KI",
-   "summary": "Ein Jugendlicher soll mit Hilfe künstlicher Intelligenz einen Drogenmarktplatz im Darknet aufgebaut und betrieben haben.",
-   "link": "https://www.deutschlandfunk.de/jugendlicher-baut-darknet-drogenplattform-mit-ki-100.html",
-   "published": "2026-12-21T18:07:38+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Telekom - Bau eines KI-Rechenzentrums in Schweinfurt geplant",
-   "summary": "Die Deutsche Telekom will ein großes KI-Rechenzentrum in Unterfranken bauen.",
-   "link": "https://www.deutschlandfunk.de/bau-eines-ki-rechenzentrums-in-schweinfurt-geplant-102.html",
-   "published": "2026-12-21T18:07:38+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Social Media - Journalistin filmt Influencerin während Sterilisations-OP heimlich mit Smartglasses",
-   "summary": "Eine Nachwuchsjournalistin und damalige Praktikantin der Wochenzeitung \"Die Zeit\" hat eingeräumt, eine junge Frau heimlich bei ihrer Sterilisations-OP gefilmt zu haben. Mit diesem Verhalten hat sie viel Kritik auf sich gezogen. Die…",
-   "link": "https://www.deutschlandfunk.de/journalistin-filmt-influencerin-waehrend-sterilisations-op-heimlich-mit-smartglasses-100.html",
-   "published": "2026-12-21T18:07:38+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Künstliche Intelligenz - OpenAI schaltet KI-Modell nach ungewöhnlichem Verhalten ab",
-   "summary": "Der US-Konzern OpenAI hat die Nutzung eines experimentellen KI-Modells vorerst eingestellt. Wie das Unternehmen mitteilte, hatte ein Mitarbeiter mehrere Dutzend KI-Agenten eingesetzt, die sich mit der Optimierung von Computerchips befassen…",
-   "link": "https://www.deutschlandfunk.de/openai-schaltet-ki-modell-nach-ungewoehnlichem-verhalten-ab-102.html",
-   "published": "2026-12-21T18:07:38+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Impfstoffe, Ölprodukte, Staubsauger: Wer nur auf KI setzt, verpasst diese drei Börsenraketen",
-   "summary": "Auf der großen Börsenbühne standen auch in diesem Jahr vor allem KI‑Titel. Doch abseits dieser Branche gab es am US-Markt drei Überraschungssieger.",
-   "link": "https://www.wiwo.de/finanzen/boerse/aktien-ohne-ki-drei-kursgewinner-im-sp-500-abseits-des-hypes/100279371.html",
-   "published": "2026-12-21T17:22:00+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
   }
  ]
 }

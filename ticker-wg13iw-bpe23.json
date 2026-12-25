@@ -1,6 +1,6 @@
 {
  "id": "wg13iw-bpe23",
- "updated": "2026-12-24T21:45:04.830212+00:00",
+ "updated": "2026-12-25T01:59:17.126708+00:00",
  "items": [
   {
    "label": "WiWo",
@@ -84,6 +84,15 @@
    "paywall": true
   },
   {
+   "label": "FAZ",
+   "title": "Energiewende: So könnte Strom günstiger werden",
+   "summary": "Der Strompreis hat sich seit Jahresbeginn mehr als verdoppelt. Wie wird er dauerhaft wettbewerbsfähig, ohne dass der Staat immer größere Summen zuschießen muss?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/so-koennte-strom-guenstiger-werden-accg-201727586.html",
+   "published": "2026-12-22T09:54:25+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": true
+  },
+  {
    "label": "Handelsblatt",
    "title": "Transformation: Thinktank fordert Neustart der Energiewende",
    "summary": "Ein Autorenteam um den Unternehmer Axel Pieper hält den Kurs für ineffizient und teuer. Fachleute halten die Bedenken für nachvollziehbar – doch auch ein Kurswechsel hätte seinen Preis.",
@@ -109,24 +118,6 @@
    "published": "2026-12-21T09:00:00+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": false
-  },
-  {
-   "label": "taz",
-   "title": "Natürliche CO₂-Speicherung: Gegen Klimawandel ist ein Moos gewachsen",
-   "summary": "Zur Klimaschutzstrategie Schleswig-Holsteins gehört die Wiedervernässung von Mooren. Es ist eine günstige Methode zur CO₂-Bindung und schützt die Natur. mehr...",
-   "link": "https://taz.de/Natuerliche-CO2-Speicherung/!6237604/",
-   "published": "2026-12-20T12:07:00+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Ressourcen: Tech für ein paar Euro? Der Preis der kurzen Lebensdauer",
-   "summary": "Kleine LED-Leselampen, elektrische Handwärmer oder blinkende Leuchtdeko: Auch in diesem Jahr dürften sich viele solcher Gadgets unter dem Baum finden – mit einem unsichtbaren Preis.",
-   "link": "https://www.wiwo.de/unternehmen/handel/ressourcen-tech-fuer-ein-paar-euro-der-preis-der-kurzen-lebensdauer/100279246.html",
-   "published": "2026-12-20T10:30:35+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": true
   }
  ]
 }

@@ -1,7 +1,16 @@
 {
  "id": "wg12iw-bpe18",
- "updated": "2026-12-24T21:45:04.830212+00:00",
+ "updated": "2026-12-25T01:59:17.126708+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Tabakbranche - 36-Milliarden-Übernahme: Macher von Marlboro und Camel wollen Gauloises-Hersteller schlucken",
+   "summary": "In der Tabakbranche bahnt sich eine Übernahme im Volumen von umgerechnet rund 36 Milliarden Euro an.",
+   "link": "https://www.deutschlandfunk.de/36-milliarden-uebernahme-macher-von-marlboro-und-camel-wollen-gauloises-hersteller-schlucken-104.html",
+   "published": "2026-12-25T01:43:41+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Tabakbranche - 36-Milliarden-Übernahme: Macher von Marlboro und Camel wollen Gauloises-Hersteller schlucken",
@@ -18,6 +27,15 @@
    "link": "https://www.wiwo.de/unternehmen/industrie/zim-aircraft-seating-wie-der-flugsitzbauer-die-pleite-ueberwand/100279404.html",
    "published": "2026-12-24T03:16:00+00:00",
    "first_seen": "2026-12-24T09:39:11.142046+00:00",
+   "paywall": true
+  },
+  {
+   "label": "FAZ",
+   "title": "Wachstumsphantasie: Übernahmefieber in der Rüstungsbranche",
+   "summary": "Der Staat erhöht den Verteidigungsetat, auch Unternehmen investieren verstärkt in Rüstung. Doch die Branche rund um Panzer und Satelliten fällt neuerdings auch in ganz anderer Hinsicht auf.",
+   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/wachsende-branche-uebernahmen-in-der-ruestung-nehmen-stark-zu-201797459.html",
+   "published": "2026-12-23T18:36:25+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
    "paywall": true
   },
   {
@@ -174,6 +192,15 @@
    "paywall": true
   },
   {
+   "label": "FAZ",
+   "title": "Energiewende: So könnte Strom günstiger werden",
+   "summary": "Der Strompreis hat sich seit Jahresbeginn mehr als verdoppelt. Wie wird er dauerhaft wettbewerbsfähig, ohne dass der Staat immer größere Summen zuschießen muss?",
+   "link": "https://www.faz.net/aktuell/wirtschaft/klima-nachhaltigkeit/so-koennte-strom-guenstiger-werden-accg-201727586.html",
+   "published": "2026-12-22T09:54:25+00:00",
+   "first_seen": "2026-12-25T01:59:17.126708+00:00",
+   "paywall": true
+  },
+  {
    "label": "tagesschau",
    "title": "Commerzbank-Übernahme: Vorstände bieten UniCredit Rücktritt an",
    "summary": "Im Übernahmekampf mit UniCredit haben vier Vorstände der Commerzbank die Unterzeichnung von Aufhebungsverträgen angeboten. Damit wurde eine weitere Eskalation auf der Hauptversammlung verhindert.",
@@ -270,33 +297,6 @@
    "link": "https://www.handelsblatt.com/wie-hoch-wird-die-inflationsrate-in-deutschland-2027-im-jahresdurchschnitt-liegen/100090976.html",
    "published": "2026-12-20T23:45:00+00:00",
    "first_seen": "2026-12-21T01:47:53.392048+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Senkt mehr Kooperation zwischen Stadtwerken die Stromkosten?",
-   "summary": "Mehr als 850 Netzbetreiber bringen in Deutschland den Strom in jeden Haushalt - historisch gewachsen und oft ineffizient. Kooperationen und Fusionen könnten die Kosten für Verbraucher senken. Doch es gibt auch Bedenken. Von Steffen Clement.",
-   "link": "https://www.tagesschau.de/wirtschaft/energie/stadtwerke-stromkosten-kooperationen-100.html",
-   "published": "2026-12-20T14:23:16+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Technologie: Wie Anthropic die Konkurrenz bremst",
-   "summary": "Der US-Konzern blockiert die KI-Forschung von Wettbewerbern mit seinen Modellen – für die eigene gilt die Sperre nicht.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/anthropic-ki-forschung-wettbewerber-modelle-regulatory-capture-li.3599129",
-   "published": "2026-12-20T13:59:32+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Luftfahrt: MTU will nicht länger nur Triebwerke bauen",
-   "summary": "Mehr als zehn Milliarden Euro für Melrose Industries: MTU prüft die größte Übernahme der Firmengeschichte.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/mtu-aero-engines-melrose-industries-uebernahme-li.3599141",
-   "published": "2026-12-20T11:00:57+00:00",
-   "first_seen": "2026-12-20T14:58:09.346386+00:00",
    "paywall": true
   }
  ]
