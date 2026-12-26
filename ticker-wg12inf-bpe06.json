@@ -1,7 +1,16 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-26T14:41:15.089706+00:00",
+ "updated": "2026-12-26T19:13:13.282250+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberangriff: Hackerangriff auf Chaos Computer Club – Tausende falsche Warnmails verschickt",
+   "summary": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten den Versand von Zehntausenden Nachrichten verhindern.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
+   "published": "2026-12-26T16:06:03+00:00",
+   "first_seen": "2026-12-26T19:13:13.282250+00:00",
+   "paywall": true
+  },
   {
    "label": "SZ",
    "title": "Datenschutz: Gericht verbietet Meta Verkauf von smarten Brillen in den Niederlanden",
@@ -242,15 +251,6 @@
    "summary": "Nach einem Sicherheitsvorfall bei einem externen Dienstleister könnten Daten von Ikea-Kunden betroffen sein. Der Möbelriese hat in mehreren Ländern informiert.",
    "link": "https://www.handelsblatt.com/politik/deutschland/schwedischer-moebelriese-datenleck-bei-ikea-dienstleister-umfang-unklar/100279526.html",
    "published": "2026-12-21T14:53:21+00:00",
-   "first_seen": "2026-12-21T18:24:38.815533+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Luxusuhren: Rolex meldet Angriff auf Kundendaten",
-   "summary": "Auch deutsche Kunden sind von einem Hackerangriff auf Rolex betroffen. Das hat das Unternehmen per E-Mail an Betroffene geschrieben.",
-   "link": "https://www.wiwo.de/leben/hackerangriff-rolex-meldet-angriff-auf-kundendaten/100279493.html",
-   "published": "2026-12-21T14:09:58+00:00",
    "first_seen": "2026-12-21T18:24:38.815533+00:00",
    "paywall": true
   }
