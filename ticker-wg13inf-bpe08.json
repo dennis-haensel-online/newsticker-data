@@ -1,7 +1,52 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-26T07:58:14.572007+00:00",
+ "updated": "2026-12-26T14:41:15.089706+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Kommentar: Die wichtigste Frage im KI-Rennen stellt kaum jemand",
+   "summary": "Unternehmen setzen Künstliche Intelligenz oftmals ein, weil es möglich ist, nicht weil es ein Problem löst. Warum der Jahreswechsel der richtige Moment zum Innehalten ist.",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-wichtigste-frage-im-ki-rennen-stellt-kaum-jemand/100278549.html",
+   "published": "2026-12-26T13:02:54+00:00",
+   "first_seen": "2026-12-26T14:41:15.089706+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Künstliche Intelligenz: Digitalminister Wildberger hält Handwerk für zukunftssicher",
+   "summary": "Künstliche Intelligenz wird den Arbeitsmarkt verändern. Digitalminister Karsten Wildberger hat für junge Menschen einen Rat. Zugleich warnt er davor, bei KI von den USA und China abhängig zu werden.",
+   "link": "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3#ref=rss",
+   "published": "2026-12-26T10:34:00+00:00",
+   "first_seen": "2026-12-26T14:41:15.089706+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Künstliche Intelligenz: Digitalminister sieht Jobs im Handwerk als zukunftssicher",
+   "summary": "Auch Berufe in der Pflege und im Kreativsektor seien recht sicher. Gleichzeitig fordert Minister Karsten Wildberger mehr Mut beim Umgang mit KI.",
+   "link": "https://www.wiwo.de/politik/deutschland/kuenstliche-intelligenz-digitalminister-sieht-jobs-im-handwerk-als-zukunftssicher/100280310.html",
+   "published": "2026-12-26T10:07:06+00:00",
+   "first_seen": "2026-12-26T14:41:15.089706+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Versicherung: Wie die aktuelle Angriffswelle den Markt für Cyberversicherungen verändert",
+   "summary": "KI-gestützte Angriffe treiben die Schadenzahlen in die Höhe. Das trifft die Cyberversicherer nach jahrelangen Preisrückgängen. Munich Re sieht dennoch „riesiges Wachstumspotenzial“.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
+   "published": "2026-12-26T09:01:36+00:00",
+   "first_seen": "2026-12-26T14:41:15.089706+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Interview: Metzler-Chef: „Ich sehe keine dystopische Zukunft, in der die KI Arbeitsplätze in großem Stil zerstört“",
+   "summary": "Der Chef der Frankfurter Privatbank hofft, dass die deutsche Wirtschaft 2026 den Durchbruch geschafft hat. Als größtes Risiko für die Börsen nennt er die ausufernde Staatsverschuldung.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/privatbank-metzler-chef-gerhard-wiesheu-ich-sehe-keine-apokalypse/100274007.html",
+   "published": "2026-12-26T08:01:34+00:00",
+   "first_seen": "2026-12-26T14:41:15.089706+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Wildberger - Digitalminister: Bei KI nicht von China und den USA abhängen lassen - Handwerk ist sichere Berufswahl",
@@ -854,51 +899,6 @@
    "summary": "Aufgrund einer Sicherheitsschwachstelle bei einem Dienstleister wurden Kundendaten vieler großer Unternehmen offengelegt. Die Liste betroffener Konzerne wird immer länger.",
    "link": "https://www.handelsblatt.com/technik/it-internet/cybersicherheit-datenleck-bei-dienstleister-kundendaten-betroffen/100279763.html",
    "published": "2026-12-22T13:15:48+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Software: Milliardendeal: SAP will französischen KI-Spezialisten Pigment übernehmen",
-   "summary": "Eine Prognose in Sekunden statt Tagen: SAP will mit einer Übernahme seine Planungssoftware fürs KI-Zeitalter rüsten. Es dürfte der größte Zukauf seit Jahren werden.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/software-sap-will-franzoesischen-ki-spezialisten-pigment-uebernehmen/100279705.html",
-   "published": "2026-12-22T12:43:44+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "SAP und Pigment: SAP will französisches KI-Start-up Pigment übernehmen",
-   "summary": "Pigment bietet KI-Simulationen zur Unternehmensplanung an. Zu seinen Kunden zählen große Firmen wie Anthropic. 2027 könnte SAP das französische Start-up übernehmen.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/sap-pigment-uebernahme-ki-unternehmensplanung",
-   "published": "2026-12-22T11:59:02+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: „Wer nur auf mehr Effizienz setzt, wird austauschbar“",
-   "summary": "Sie spart täglich drei Stunden Arbeitszeit mit KI, sagt die Multi-Aufsichtsrätin und Professorin Yasmin Weiß. Für den Arbeitsmarkt der Zukunft hat sie eine Erfolgsformel erfunden.",
-   "link": "https://www.handelsblatt.com/technik/ki/ki-wer-nur-auf-mehr-effizienz-setzt-wird-austauschbar/100250168.html",
-   "published": "2026-12-22T10:58:00+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: So verschaffen sich Führungskräfte im mittleren Management einen Wettbewerbsvorteil",
-   "summary": "Je höher der Posten, desto größer die Erwartung an KI-Kompetenz. Ein Top-Headhunter verrät exklusiv, mit welchen Fragen er sie prüft – und wann er Bewerber sofort aussortiert.",
-   "link": "https://www.handelsblatt.com/unternehmen/management/fuehrungskraefte-so-testen-headhunter-ihre-ki-kompetenz/100240522.html",
-   "published": "2026-12-22T10:57:00+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "USA: US-Kongress erschwert Chiplieferungen nach China",
-   "summary": "Die amerikanischen Gesetzgeber wollen leistungsstarke KI-Chips aus den USA von China fernhalten. Doch von den neuen Regeln könnten teilweise auch europäische Zulieferer betroffen sein.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/us-kongress-china-ki-chips-nvidia-asml-li.3600138",
-   "published": "2026-12-22T10:54:42+00:00",
    "first_seen": "2026-12-22T16:19:51.699672+00:00",
    "paywall": true
   }
