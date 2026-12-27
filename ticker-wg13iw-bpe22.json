@@ -1,7 +1,25 @@
 {
  "id": "wg13iw-bpe22",
- "updated": "2026-12-27T17:11:22.465891+00:00",
+ "updated": "2026-12-27T21:41:50.406944+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Illegale Feuerwerkskörper - Roßkopf (GdP): \"Bundespolizei verstärkt Grenzkontrollen vor Silvester\"",
+   "summary": "Die Bundespolizei und der Zoll verstärken vor dem Jahreswechsel ihre Kontrollen an den Grenzen, um die Einfuhr illegaler Feuerwerkskörper einzudämmen.",
+   "link": "https://www.deutschlandfunk.de/rosskopf-gdp-bundespolizei-verstaerkt-grenzkontrollen-vor-silvester-100.html",
+   "published": "2026-12-27T20:55:35+00:00",
+   "first_seen": "2026-12-27T21:41:50.406944+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Migration: Drei Migranten sterben bei Bootsunglück südlich von Kreta",
+   "summary": "45 Menschen überleben ein Bootsunglück südlich von Kreta, drei werden tot geborgen. Der Seeweg aus Libyen gilt als besonders gefährlich.",
+   "link": "https://www.handelsblatt.com/politik/international/migration-drei-migranten-sterben-bei-bootsunglueck-suedlich-von-kreta/100280469.html",
+   "published": "2026-12-27T20:29:47+00:00",
+   "first_seen": "2026-12-27T21:41:50.406944+00:00",
+   "paywall": true
+  },
   {
    "label": "ZDF",
    "title": "Gewinne von Chinas Autobauern brechen ein - trotz Exportboom",
@@ -469,15 +487,6 @@
    "published": "2026-12-22T12:32:07+00:00",
    "first_seen": "2026-12-25T01:59:17.126708+00:00",
    "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Marktbericht: Chip-Beschränkungen drücken Stimmung",
-   "summary": "Neue US-Exportkontrollen für KI-Chips bewegen China, Japan und die Tech-Welt - und drücken auf die Anlegerstimmung. Im Fokus stehen aber auch US-Konjunkturdaten und der erwartete Fed-Zinspfad.",
-   "link": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/boerse-dow-dax-100.html",
-   "published": "2026-12-22T06:59:31+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": false
   }
  ]
 }
