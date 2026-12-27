@@ -1,7 +1,52 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-27T10:49:53.980218+00:00",
+ "updated": "2026-12-27T17:11:22.465891+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberangriff: Vodafone vor Weihnachten von Cyberangriff getroffen",
+   "summary": "Der Telekommunikation-Anbieter ist Ziel eines Cyberangriffs geworden. Unbefugte verschafften sich Zugriff auf Kundeninformationen. Der Konzern informierte betroffene Kunden.",
+   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriff-vodafone-vor-weihnachten-von-cyberangriff-getroffen/100280458.html",
+   "published": "2026-12-27T16:50:29+00:00",
+   "first_seen": "2026-12-27T17:11:22.465891+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldanlage: Deutsche Investoren blenden US-Risiken aus",
+   "summary": "Weder Sorgen vor einem Ende des KI-Booms noch die hohe Staatsverschuldung schrecken Anleger ab, beobachtet Jakob Blume. Sie kaufen im großen Stil US-Wertpapiere – und stützen so den Dollar.",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html",
+   "published": "2026-12-27T15:16:22+00:00",
+   "first_seen": "2026-12-27T17:11:22.465891+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
+   "summary": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
+   "published": "2026-12-27T13:59:27+00:00",
+   "first_seen": "2026-12-27T17:11:22.465891+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelskonflikt: China hält Ergebnisse zu US-Handelshemmnissen vorerst zurück",
+   "summary": "Im Streit um KI-Chips tickt die Uhr. Trump dürfte schon in wenigen Tagen schärfere Exportkontrollen besiegeln. Peking droht mit Gegenmaßnahmen, lässt sich aber nicht in die Karten schauen.",
+   "link": "https://www.handelsblatt.com/politik/international/handelskonflikt-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck/100280435.html",
+   "published": "2026-12-27T12:41:40+00:00",
+   "first_seen": "2026-12-27T17:11:22.465891+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelskonflikt: China hält Ergebnisse zu US-Handelshemmnissen vorerst zurück",
+   "summary": "Im Streit um KI-Chips tickt die Uhr. Trump dürfte schon in wenigen Tagen schärfere Exportkontrollen besiegeln. Peking droht mit Gegenmaßnahmen, lässt sich aber nicht in die Karten schauen.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/handelskonflikt-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck/100280434.html",
+   "published": "2026-12-27T12:16:37+00:00",
+   "first_seen": "2026-12-27T17:11:22.465891+00:00",
+   "paywall": true
+  },
   {
    "label": "WiWo",
    "title": "Christoph Werner: KI ist bloß ein Scheinriese",
@@ -854,51 +899,6 @@
    "summary": "Wer bei Washingtons Vorhaben nicht mitzieht, riskiert Handelssperren. Chip-Experte Martin Geißler erklärt, welche Folgen das für ASML, Zeiss und Trumpf hat.",
    "link": "https://www.handelsblatt.com/audio/today/today-usa-beschraenken-chip-exporte-was-das-fuer-europa-heisst/100279800.html",
    "published": "2026-12-22T16:16:46+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Ifo Institut warnt: Deutschland fällt bei der Digitalisierung weiter zurück",
-   "summary": "Es mangelt an digitalen Kompetenzen, einem starken IT-Sektor und einer modernen Verwaltung, sagt das ifo Institut. Der Bund sieht dennoch Fortschritte.",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/ifo-institut-warnt-deutschland-faellt-bei-der-digitalisierung-weiter-zurueck/100279798.html",
-   "published": "2026-12-22T16:12:49+00:00",
-   "first_seen": "2026-12-22T21:44:21.723684+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Hongkong, Mexiko, Pakistan - Unser Blick in Medien weltweit am 22.12.2026",
-   "summary": "In Hongkong müssen wegen drohender Hackerangriffe viele IT-Mitarbeiter von Finanzfirmen auf Urlaub während der Feiertage verzichten. In Mexiko sind die Überreste von 13 mutmaßlichen Drogenkartell-Opfern gefunden worden. In Pakistan warnt…",
-   "link": "https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-22-12-100.html",
-   "published": "2026-12-22T16:11:20+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Nach OpenAI-Versuch - Experten fordern stärkere Regulierung der KI-Branche",
-   "summary": "KI-Agenten von OpenAI sollen sich bei einem Versuch erneut selbstständig gemacht und eigene Ziele verfolgt haben. Seitdem wird wieder über die Frage debattiert, ob der Mensch die Kontrolle verliert. Experten sehen die aktuellen Probleme…",
-   "link": "https://www.deutschlandfunk.de/experten-fordern-staerkere-regulierung-der-ki-branche-100.html",
-   "published": "2026-12-22T16:11:20+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Wall Street: Chip-Schock aus Washington – Nvidia, AMD und Micron unter Druck",
-   "summary": "Eine politische Entscheidung lässt die Wall Street kurz vor Weihnachten nicht zur Ruhe kommen. Warum jetzt schon wieder KI-Aktien im Fokus stehen, erläutert Börsenexperte Markus Koch.",
-   "link": "https://www.handelsblatt.com/audio/wall-street/wall-street-chip-schock-aus-washington-nvidia-amd-und-micron-unter-druck/100279801.html",
-   "published": "2026-12-22T15:58:00+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Industrie-Roboter: Das planen die drei deutschen Robotik-Einhörner für 2027",
-   "summary": "Mehr Auslieferungen, mehr Kunden, mehr USA: Agile Robots, Neura Robotics und Robco wollen sich im Markt bewähren. Das Potenzial ist einer neuen Umfrage zufolge riesig.",
-   "link": "https://www.handelsblatt.com/technik/ki/roboter-das-planen-die-drei-deutschen-robotik-einhoerner-fuer-2027/100274881.html",
-   "published": "2026-12-22T15:29:22+00:00",
    "first_seen": "2026-12-22T16:19:51.699672+00:00",
    "paywall": true
   }
