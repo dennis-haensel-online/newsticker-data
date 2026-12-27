@@ -1,7 +1,25 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-27T03:29:29.241536+00:00",
+ "updated": "2026-12-27T10:49:53.980218+00:00",
  "items": [
+  {
+   "label": "WiWo",
+   "title": "Christoph Werner: KI ist bloß ein Scheinriese",
+   "summary": "Warum Künstliche Intelligenz ihren Schrecken verliert, wenn wir wissen, was wir wollen. Eine Kolumne.",
+   "link": "https://www.wiwo.de/erfolg/management/dm-chef-christoph-werner-wie-ki-ihren-schrecken-verliert/100279974.html",
+   "published": "2026-12-27T10:25:00+00:00",
+   "first_seen": "2026-12-27T10:49:53.980218+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Forschung - KI verändert Einschätzung nach Widerstand - selbst bei medizinischen Notfällen",
+   "summary": "Gängige KI-Sprachmodelle sind einer aktuellen Studie zufolge keine zuverlässigen Ratgeber in medizinischen Belangen – obwohl sie mittlerweile millionenfach dazu befragt werden. Viele Modelle gäben auf medizinische Fragen zunächst…",
+   "link": "https://www.deutschlandfunk.de/ki-veraendert-einschaetzung-nach-widerstand-selbst-bei-medizinischen-notfaellen-102.html",
+   "published": "2026-12-27T10:05:20+00:00",
+   "first_seen": "2026-12-27T10:49:53.980218+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Gastkommentar: KI-Erträge dürfen nicht nur den Unternehmen zugutekommen",
@@ -19,6 +37,15 @@
    "published": "2026-12-26T16:06:03+00:00",
    "first_seen": "2026-12-26T19:13:13.282250+00:00",
    "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Jahresendabrechnung: Nazis, Papierfischchen und ein schlechter KI-Witz",
+   "summary": "Viel ist passiert, wenig hat sich bewegt. Gut, dass es gegen Weltbildfrust duftendes Holz, gute Ärzte und Willis liebevolle Wohngruppe gibt. mehr...",
+   "link": "https://taz.de/Jahresendabrechnung/!6239222/",
+   "published": "2026-12-26T15:46:00+00:00",
+   "first_seen": "2026-12-27T10:49:53.980218+00:00",
+   "paywall": false
   },
   {
    "label": "Handelsblatt",
@@ -872,33 +899,6 @@
    "summary": "Mehr Auslieferungen, mehr Kunden, mehr USA: Agile Robots, Neura Robotics und Robco wollen sich im Markt bewähren. Das Potenzial ist einer neuen Umfrage zufolge riesig.",
    "link": "https://www.handelsblatt.com/technik/ki/roboter-das-planen-die-drei-deutschen-robotik-einhoerner-fuer-2027/100274881.html",
    "published": "2026-12-22T15:29:22+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Sorge vor Hackern: IT-Dienste gehen über Feiertage vom Netz",
-   "summary": "KI-gestützte Cyberangriffe nehmen weiter rasant zu. Über die Feiertage sind IT-Abteilungen besonders verwundbar. Einige Organisationen kündigen deshalb radikale Schritte an.",
-   "link": "https://www.zdfheute.de/panorama/it-sicherheit-angriff-weihnachten-offline-100.html",
-   "published": "2026-12-22T15:08:00+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-Taskforce: Trumps KI‑Taskforce verspricht, Amerikaner zu schützen",
-   "summary": "Der Druck auf die US-Regierung wächst, KI stärker zu regulieren. Donald Trumps KI-Taskforce verspricht mehr Schutz vor KI-Risiken, warnt aber zugleich vor zu strengen Regeln.",
-   "link": "https://www.wiwo.de/politik/ausland/ki-taskforce-wie-donald-trumps-kitaskforce-amerikaner-schuetzen-will/100279787.html",
-   "published": "2026-12-22T15:02:48+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-Spezialist Pigment: Diese Milliardenwette soll verhindern, dass SAP wichtige Budgets verliert",
-   "summary": "SAP greift nach der KI-Planungssoftware von Pigment. Der Zukauf wäre die größte Übernahme seit 2019. Er soll eine Lücke schließen – und birgt Reibungspotenzial.",
-   "link": "https://www.wiwo.de/unternehmen/it/sap-will-pigment-kaufen-was-steckt-hinter-dem-milliarden-deal/100279743.html",
-   "published": "2026-12-22T14:27:57+00:00",
    "first_seen": "2026-12-22T16:19:51.699672+00:00",
    "paywall": true
   }
