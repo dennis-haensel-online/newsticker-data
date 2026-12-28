@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-28T01:50:13.495691+00:00",
+ "updated": "2026-12-28T09:01:42.275978+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Mutmaßlicher Schmuggel von Nvidia-Chips - Singapur klagt Cloud-Anbieter Megaspeed an",
+   "summary": "Im Zusammenhang mit der Spionage-Affäre beim US-Konzern Nvidia ist in Singapur Anklage gegen sieben Unternehmen erhoben worden.",
+   "link": "https://www.deutschlandfunk.de/singapur-klagt-cloud-anbieter-megaspeed-an-100.html",
+   "published": "2026-12-28T08:30:01+00:00",
+   "first_seen": "2026-12-28T09:01:42.275978+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Cyberkriminalität: Südkorea: Datenleck bei Samsung nach Hackerangriff auf Zulieferer",
+   "summary": "Über einen Drittanbieter gelangen Hacker in die Cloud-Systeme von Samsung Electronics. Südkorea will sich künftig besser gegen solche Cyberangriffe wappnen.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/samsung-hacker-suedkorea-datenleck-li.3601715",
+   "published": "2026-12-28T02:44:45+00:00",
+   "first_seen": "2026-12-28T09:01:42.275978+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Cyberangriff: Vodafone vor Weihnachten von Cyberangriff getroffen",
@@ -190,33 +208,6 @@
    "published": "2026-12-22T14:09:01+00:00",
    "first_seen": "2026-12-22T16:19:51.699672+00:00",
    "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Der Fall Megaspeed: Singapurs Nvidia-Dilemma",
-   "summary": "Die Cloud-Firma Megaspeed stand im Mittelpunkt des Huang-Skandals. Ihre Heimat Singapur wehrt sich gegen den Verdacht, Chip-Schmuggel zu begünstigen. Es wird dauern, bis der makellose Ruf des Tigerstaats wiederhergestellt ist.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/singapur-nvidia-megaspeed-chip-schmuggel-jensen-huang-li.3599515",
-   "published": "2026-12-22T13:24:30+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cybersicherheit: Ikea, Flaconi, Patagonia: Datenleck bei Dienstleister legt Kundendaten offen",
-   "summary": "Aufgrund einer Sicherheitsschwachstelle bei einem Dienstleister wurden Kundendaten vieler großer Unternehmen offengelegt. Die Liste betroffener Konzerne wird immer länger.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/cybersicherheit-datenleck-bei-dienstleister-kundendaten-betroffen/100279763.html",
-   "published": "2026-12-22T13:15:48+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - Daten abgeflossen",
-   "summary": "Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.",
-   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-daten-abgeflossen-100.html",
-   "published": "2026-12-22T08:05:15+00:00",
-   "first_seen": "2026-12-22T08:12:35.104989+00:00",
-   "paywall": false
   }
  ]
 }
