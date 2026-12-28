@@ -1,7 +1,43 @@
 {
  "id": "wg12iw-bpe07",
- "updated": "2026-12-28T09:01:42.275978+00:00",
+ "updated": "2026-12-28T20:28:31.867618+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Digitales - Verbraucherzentrale mahnt Meta wegen KI-Assistent \"Muse\" ab",
+   "summary": "Verbraucherschützer kritisieren den KI-Agenten \"Muse\" des Meta-Konzerns.",
+   "link": "https://www.deutschlandfunk.de/verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab-100.html",
+   "published": "2026-12-28T20:08:01+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-Assistent: Verbraucherzentrale mahnt Meta wegen ‚Muse‘ ab",
+   "summary": "Unklare Datenschutzregeln und mögliche rückwirkende Gebühren? Die Verbraucherzentrale Niedersachsen kritisiert Metas Nutzungsbedingungen und mahnt den Konzern ab.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/ki-assistent-verbraucherzentrale-mahnt-meta-wegen-muse-ab/100280695.html",
+   "published": "2026-12-28T18:05:11+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Übernahme: Commerzbank-Aufsichtsräte wehren sich gegen Abwahl bei Unicredit-Hauptversammlung",
+   "summary": "Im Machtkampf mit Unicredit wehrt sich der Commerzbank-Aufsichtsrat gegen seine geplante Ablösung. Er fürchtet einen zu großen Einfluss der italienischen Großbank.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/uebernahme-commerzbank-aufsichtsraete-wehren-sich-gegen-abwahl/100280677.html",
+   "published": "2026-12-28T15:21:22+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Konzernchefs: Diese Sätze sorgten 2026 für Aufsehen",
+   "summary": "Der Nvidia-Chef verspricht, „ein besserer CEO“ zu sein, der Audi-Boss wittert in den USA „eine fantastische Chance“, die Trumpf-Chefin urteilt über die derzeitige Wirtschaftslage: „Corona war nichts dagegen.“ Das sind die Zitate des Jahres.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/konzernchefs-2026-zitate-li.3590791",
+   "published": "2026-12-28T11:07:00+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Mutmaßlicher Schmuggel von Nvidia-Chips - Singapur klagt Cloud-Anbieter Megaspeed an",
@@ -477,51 +513,6 @@
    "link": "https://www.deutschlandfunk.de/litauen-schraenkt-immobilienkauf-fuer-russen-und-belarussen-weiter-ein-104.html",
    "published": "2026-12-23T01:49:00+00:00",
    "first_seen": "2026-12-23T01:52:28.128224+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Baltikum - Litauen schränkt Immobilienkauf für Russen und Belarussen weiter ein",
-   "summary": "Litauen verbietet allen Russen und Belarussen den Erwerb von Immobilien in der Nähe von strategisch wichtigen Standorten und militärischer Einrichtungen.",
-   "link": "https://www.deutschlandfunk.de/litauen-schraenkt-immobilienkauf-fuer-russen-und-belarussen-weiter-ein-100.html",
-   "published": "2026-12-22T20:59:40+00:00",
-   "first_seen": "2026-12-22T21:44:21.723684+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Nachfolge: Nvidia-Chef Huang legt Plan für plötzlichen Ausfall vor",
-   "summary": "Nvidia-Chef Jensen Huang hat ein Übergangsteam und einen Nachfolgeplan vorgestellt. Zudem will der Konzern mit neuen Kontrollen Exportregeln besser einhalten.",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
-   "published": "2026-12-22T20:51:40+00:00",
-   "first_seen": "2026-12-22T21:44:21.723684+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Regierungsbildung in Berlin: Frische Unterstützung für rot-grün-rote Koalition in Berlin",
-   "summary": "Ver­hand­le­r:in­nen von Linken, Grünen und SPD wollen bald den Koalitionsvertrag vorstellen. Nun kommt Rückenwind von Ge­werk­schaft­le­r:in­nen. mehr...",
-   "link": "https://taz.de/Regierungsbildung-in-Berlin/!6240685/",
-   "published": "2026-12-22T15:52:00+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-Spezialist Pigment: Diese Milliardenwette soll verhindern, dass SAP wichtige Budgets verliert",
-   "summary": "SAP greift nach der KI-Planungssoftware von Pigment. Der Zukauf wäre die größte Übernahme seit 2019. Er soll eine Lücke schließen – und birgt Reibungspotenzial.",
-   "link": "https://www.wiwo.de/unternehmen/it/sap-will-pigment-kaufen-was-steckt-hinter-dem-milliarden-deal/100279743.html",
-   "published": "2026-12-22T14:27:57+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Abgaben für Spotify und Google: Italien bittet Big Tech zur Kasse",
-   "summary": "Zählen Daten als Einnahmen? Ja, sagen die italienischen Behörden. Sie fordern von den großen Tech-Konzernen Umsatzsteuer in Millionenhöhe nach. mehr...",
-   "link": "https://taz.de/Abgaben-fuer-Spotify-und-Google/!6240693/",
-   "published": "2026-12-22T14:19:00+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
    "paywall": false
   }
  ]

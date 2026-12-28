@@ -1,7 +1,52 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-28T09:01:42.275978+00:00",
+ "updated": "2026-12-28T20:28:31.867618+00:00",
  "items": [
+  {
+   "label": "WiWo",
+   "title": "Hackerangriff: Hackerangriff auf Coinbase – Kryptowerte stehen unter Druck",
+   "summary": "Ein Fehler bei der Einzahlungsabwicklung ermöglichte den Diebstahl von Unternehmensgeldern und verunsichert Anleger. Die Coinbase-Aktie gibt nach.",
+   "link": "https://www.wiwo.de/finanzen/boerse/hackerangriff-auf-coinbase-kryptowerte-stehen-unter-druck-aktie-faellt/100280654.html",
+   "published": "2026-12-28T18:58:00+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "KI-Assistent: Verbraucherzentrale mahnt Meta wegen ‚Muse‘ ab",
+   "summary": "Unklare Datenschutzregeln und mögliche rückwirkende Gebühren? Die Verbraucherzentrale Niedersachsen kritisiert Metas Nutzungsbedingungen und mahnt den Konzern ab.",
+   "link": "https://www.wiwo.de/technologie/digitale-welt/ki-assistent-verbraucherzentrale-mahnt-meta-wegen-muse-ab/100280695.html",
+   "published": "2026-12-28T18:05:11+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Soziale Medien: Verbraucherzentrale mahnt Meta wegen KI-Assistent „Muse“ ab",
+   "summary": "Die Verbraucherschützer bemängeln fehlenden Datenschutz sowie Transparenz. Dabei geht es neben einem fehlenden Impressum auch um weitreichende Rechte der Nutzer, die sie an Meta abgeben.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/soziale-medien-verbraucherzentrale-mahnt-meta-wegen-ki-assistent-muse-ab/100280696.html",
+   "published": "2026-12-28T17:53:11+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cybersicherheit: Karten und Online-Zugänge teils gesperrt: Hackerangriffe auf Finanzfirmen sorgen weiter für Störungen",
+   "summary": "Mehrere Banken und Finanzdienstleister sind um die Weihnachtsfeiertage Opfer von Cyberkriminellen geworden. In einigen Fällen dauern die Störungen auch nach den Feiertagen noch an.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-hackerangriffe-auf-finanzfirmen-sorgen-weiter-fuer-stoerungen/100280638.html",
+   "published": "2026-12-28T16:35:58+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "IT-Sicherheit: Zahl der Cyberangriffe steigt in vielen Ländern Europas rasant",
+   "summary": "In Spanien, Frankreich und Deutschland häufen sich Hackerangriffe. Behörden machen dafür neue KI-Werkzeuge verantwortlich.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/cyberangriffe-europa-ki-hacker-datenschutz-li.3601865",
+   "published": "2026-12-28T13:55:27+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Mutmaßlicher Schmuggel von Nvidia-Chips - Singapur klagt Cloud-Anbieter Megaspeed an",
@@ -153,60 +198,6 @@
    "link": "https://www.handelsblatt.com/technik/it-internet/fingerprinting-co-so-analysieren-webseiten-ihr-surfverhalten/100279884.html",
    "published": "2026-12-23T04:16:04+00:00",
    "first_seen": "2026-12-23T08:02:28.029446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - offenbar KI für Attacke genutzt",
-   "summary": "Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.",
-   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-offenbar-ki-fuer-attacke-genutzt-104.html",
-   "published": "2026-12-23T01:49:00+00:00",
-   "first_seen": "2026-12-23T01:52:28.128224+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Bonn - Cyberangriff auf Deutschen Akademischen Austauschdienst - offenbar KI für Attacke genutzt",
-   "summary": "Der Deutsche Akademische Austauschdienst ist nach eigenen Angaben zum Ziel eines Cyberangriffs geworden.",
-   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-deutschen-akademischen-austauschdienst-offenbar-ki-fuer-attacke-genutzt-100.html",
-   "published": "2026-12-22T20:59:40+00:00",
-   "first_seen": "2026-12-22T21:44:21.723684+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyber-Kriminalität: „d-you“-App vor dem Start: Hackerangriffe auf digitale Brieftasche des Bundes erwartet",
-   "summary": "Das BSI hat für den geplanten Start der App am 2. Januar 2027 strikte Auflagen erlassen. Sowohl die Cyberbehörde als auch das Digitalministerium rechnen von Beginn an mit Attacken.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/d-you-app-cyberattacken-auf-digitale-brieftasche-des-bundes-erwartet/100279769.html",
-   "published": "2026-12-22T17:00:04+00:00",
-   "first_seen": "2026-12-22T21:44:21.723684+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Hongkong, Mexiko, Pakistan - Unser Blick in Medien weltweit am 22.12.2026",
-   "summary": "In Hongkong müssen wegen drohender Hackerangriffe viele IT-Mitarbeiter von Finanzfirmen auf Urlaub während der Feiertage verzichten. In Mexiko sind die Überreste von 13 mutmaßlichen Drogenkartell-Opfern gefunden worden. In Pakistan warnt…",
-   "link": "https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-22-12-100.html",
-   "published": "2026-12-22T16:11:20+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Sorge vor Hackern: IT-Dienste gehen über Feiertage vom Netz",
-   "summary": "KI-gestützte Cyberangriffe nehmen weiter rasant zu. Über die Feiertage sind IT-Abteilungen besonders verwundbar. Einige Organisationen kündigen deshalb radikale Schritte an.",
-   "link": "https://www.zdfheute.de/panorama/it-sicherheit-angriff-weihnachten-offline-100.html",
-   "published": "2026-12-22T15:08:00+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "USA: Einwanderungsbehörde ICE setzt verstärkt auf Überwachung",
-   "summary": "Laut einer Reuters-Auswertung gibt die US-Einwanderungsbehörde ICE Hunderte Millionen Dollar für Daten, Überwachungswerkzeuge und Ermittlungsanalysten aus. Was das in der Praxis bedeuten kann, schildert Investigativreporterin Cooke an…",
-   "link": "https://www.handelsblatt.com/video/politik/usa-einwanderungsbehoerde-ice-setzt-verstaerkt-auf-ueberwachung/100279784.html",
-   "published": "2026-12-22T14:09:01+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
    "paywall": true
   }
  ]

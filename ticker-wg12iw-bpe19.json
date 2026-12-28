@@ -1,7 +1,43 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-28T09:01:42.275978+00:00",
+ "updated": "2026-12-28T20:28:31.867618+00:00",
  "items": [
+  {
+   "label": "tagesschau",
+   "title": "Deutschland schafft etwas Wachstum - und wo bleibt die Aufbruchsstimmung?",
+   "summary": "Die deutsche Wirtschaft ist nach Jahren der Stagnation zuletzt wieder etwas gewachsen. Trotzdem stellt sich ein Gefühl von Aufbruch und Zuversicht bislang nicht ein. Dabei gäbe es hierfür genug Gründe. Von Anne-Catherine Petry Beck",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/wirtschaftswachstum-optimismus-100.html",
+   "published": "2026-12-28T14:13:30+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SZ",
+   "title": "Wirtschaftskrise: „Europa verfügt über viele Technologien, mit denen wir auf den Weltmärkten punkten können“",
+   "summary": "Deutschland ist bei entscheidenden Indikatoren zurückgefallen, kritisiert der Ökonom Andreas Pinkwart – und macht Vorschläge für mehr Wachstum.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/andreas-pinkwart-europa-wirtschaftskrise-kuenstliche-intelligenz-china-usa-trump-li.3594029",
+   "published": "2026-12-28T12:43:15+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Konzernchefs: Diese Sätze sorgten 2026 für Aufsehen",
+   "summary": "Der Nvidia-Chef verspricht, „ein besserer CEO“ zu sein, der Audi-Boss wittert in den USA „eine fantastische Chance“, die Trumpf-Chefin urteilt über die derzeitige Wirtschaftslage: „Corona war nichts dagegen.“ Das sind die Zitate des Jahres.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/konzernchefs-2026-zitate-li.3590791",
+   "published": "2026-12-28T11:07:00+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "BA-Chefin Nahles: Arbeitsmarkt bleibt 2027 angespannt",
+   "summary": "Der Arbeitsmarkt bleibt wohl auch 2027 angespannt. Das liegt am Stellenabbau der Industrie und zu wenig Ausbildungsplätzen. Mit drei Millionen Arbeitssuchenden rechnet die Bundesagentur für Arbeit.",
+   "link": "https://www.tagesschau.de/wirtschaft/konjunktur/arbeitsmarkt-2027-angespannt-nahles-100.html",
+   "published": "2026-12-28T10:09:19+00:00",
+   "first_seen": "2026-12-28T20:28:31.867618+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Konjunktur - Hüther: Wirtschaft angesichts der Energiepreise robuster als erwartet",
@@ -496,33 +532,6 @@
    "published": "2026-12-23T04:05:04+00:00",
    "first_seen": "2026-12-23T08:02:28.029446+00:00",
    "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Ifo Institut warnt: Deutschland fällt bei der Digitalisierung weiter zurück",
-   "summary": "Es mangelt an digitalen Kompetenzen, einem starken IT-Sektor und einer modernen Verwaltung, sagt das ifo Institut. Der Bund sieht dennoch Fortschritte.",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/ifo-institut-warnt-deutschland-faellt-bei-der-digitalisierung-weiter-zurueck/100279798.html",
-   "published": "2026-12-22T16:12:49+00:00",
-   "first_seen": "2026-12-22T21:44:21.723684+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Brandenburg - Beschäftigungsgarantie für PCK-Raffinerie in Schwedt verlängert",
-   "summary": "Die Bundesregierung hat die Beschäftigungsgarantie für die PCK-Raffinerie im brandenburgischen Schwedt erneut verlängert.",
-   "link": "https://www.deutschlandfunk.de/beschaeftigungsgarantie-fuer-pck-raffinerie-in-schwedt-verlaengert-100.html",
-   "published": "2026-12-22T16:11:20+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Arbeitsmarkt - Aktivrente führt zu zehntausenden Beschäftigungsverhältnissen",
-   "summary": "Die zu Jahresbeginn eingeführte Aktivrente hat bereits nach wenigen Monaten zu 40.000 zusätzlichen Beschäftigungsverhältnissen geführt.",
-   "link": "https://www.deutschlandfunk.de/aktivrente-fuehrt-zu-zehntausenden-beschaeftigungsverhaeltnissen-100.html",
-   "published": "2026-12-22T16:11:20+00:00",
-   "first_seen": "2026-12-22T16:19:51.699672+00:00",
-   "paywall": false
   }
  ]
 }
