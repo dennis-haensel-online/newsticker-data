@@ -1,7 +1,70 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-29T03:18:57.577489+00:00",
+ "updated": "2026-12-29T11:50:44.077915+00:00",
  "items": [
+  {
+   "label": "WiWo",
+   "title": "Transport: Logistikbranche schlägt Alarm wegen Personalmangel",
+   "summary": "Den deutschen Transportunternehmen fehlen laut einem Branchenverband Lkw-Fahrer. Das könnte zum Problem für die Konjunktur werden.",
+   "link": "https://www.wiwo.de/unternehmen/industrie/transport-logistikbranche-schlaegt-alarm-wegen-personalmangel-01/100187374.html",
+   "published": "2026-12-29T10:38:00+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Neuen Sinn im Job finden: „Unternehmen brauchen dringend Leute, die nerven“",
+   "summary": "Genervt vom Job? Dann verändern Sie ihn doch einfach! So sehen das Befürworter von Job-Crafting. Aber ist das angesichts der Arbeitsmarktlage wirklich so leicht?",
+   "link": "https://www.wiwo.de/erfolg/beruf/job-crafting-warum-sie-im-job-dringend-unbequemer-werden-muessen/100275544.html",
+   "published": "2026-12-29T10:13:00+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Handelsbilanz: Deutschlands Defizit mit China erreicht Rekordwert",
+   "summary": "Das Handelsbilanzdefizit mit China hat sich binnen zehn Jahren fast verdoppelt. Der chinesische Exportrekord ist allerdings nicht nur ein Zeichen der Stärke.",
+   "link": "https://www.spiegel.de/wirtschaft/handelsbilanz-deutschlands-defizit-mit-china-erreicht-rekordwert-a-66e70c2b-1937-415a-b014-13d19ba07899#ref=rss",
+   "published": "2026-12-29T09:12:00+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Güterverkehr: 120.000 Lkw-Fahrer fehlen – Warum der Transportmarkt die Konjunktur ausbremsen könnte",
+   "summary": "Weil die Wirtschaft in Osteuropas stärker wächst, zieht es ausländische Fahrer dort hin. Der BGL warnt vor Engpässen, sollte die Konjunktur anspringen.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/gueterverkehr-mehr-als-120.000-lkw-fahrer-fehlen-logistikverband-warnt/100280798.html",
+   "published": "2026-12-29T09:00:16+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Jobsuche: Angst um Ihren Job? So wird die Lage am Arbeitsmarkt 2027",
+   "summary": "Die deutsche Wirtschaft berappelte sich zuletzt leicht, doch die Arbeitslosigkeit bleibt bislang hoch. Und im neuen Jahr? Eine Analyse.",
+   "link": "https://www.wiwo.de/politik/deutschland/arbeitsmarkt-2027-kommt-im-neuen-jahr-der-aufschwung-am-jobmarkt/100277590.html",
+   "published": "2026-12-29T08:53:00+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Börsen: Wo dürften die Zinsen 2027 weiter steigen – und wo nicht?",
+   "summary": "An den Märkten rechnen viele Experten auch im neuen Jahr mit entschlossenen Notenbanken. Gehen EZB, Fed und Co. im Gleichschritt vor oder driftet das globale Zinsgefüge auseinander?",
+   "link": "https://www.handelsblatt.com/finanzen/geldpolitik/boersen-wo-duerften-die-zinsen-2027-weiter-steigen-und-wo-nicht-01/100274415.html",
+   "published": "2026-12-29T08:22:00+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Güterverkehr: In Deutschland fehlen laut Logistikverband mehr als 100.000 Lkw-Fahrer",
+   "summary": "Wenn die Konjunktur läuft, ist der Lkw-Fahrermangel in Deutschland besonders gravierend. Ausländische Fahrer zieht es laut Verband eher nach Osteuropa.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/lkw-fahrermangel-logistik-bgl-dirks-engelhardt-gxe",
+   "published": "2026-12-29T08:14:41+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Börsen: Wo dürften die Zinsen 2027 weiter steigen – und wo nicht?",
@@ -504,42 +567,6 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/minijob-wie-viele-stunden-geringfuegig-beschaeftigte-arbeiten-duerfen/100127725.html",
    "published": "2026-12-23T11:05:00+00:00",
    "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Arbeitsmarkt: Was sollten junge Menschen im KI-Zeitalter studieren?",
-   "summary": "Weniger Stellen, viel Frust: Junge Akademiker in den USA und Deutschland müssen sich auf einem unsicheren Jobmarkt behaupten. Mit welchen Fächern sich ihnen die größten Chancen bieten.",
-   "link": "https://www.handelsblatt.com/karriere/karriere-welche-faecher-koennen-junge-menschen-angesichts-des-ki-booms-studieren/100235558.html",
-   "published": "2026-12-23T11:03:00+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: „Wer nur auf mehr Effizienz setzt, wird austauschbar“",
-   "summary": "Sie spart täglich drei Stunden Arbeitszeit mit KI, sagt die Multi-Aufsichtsrätin und Professorin Yasmin Weiß. Für den Arbeitsmarkt der Zukunft hat sie eine Erfolgsformel erfunden.",
-   "link": "https://www.handelsblatt.com/technik/ki/technologie-die-konsequenz-der-ki-nutzung-ist-noch-gar-nicht-geklaert/100250168.html",
-   "published": "2026-12-23T07:31:00+00:00",
-   "first_seen": "2026-12-23T08:02:28.029446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Konjunktur: Ifo: Chemiebranche sieht bessere Lage, aber trübe Aussichten",
-   "summary": "Die Nachfrage nach Chemieprodukten erholt sich, doch teure Energie und Rohstoffe drücken auf die Aussichten.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konjunktur-ifo-chemiebranche-sieht-bessere-lage-aber-truebe-aussichten/100279909.html",
-   "published": "2026-12-23T06:47:36+00:00",
-   "first_seen": "2026-12-23T08:02:28.029446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Arbeitsmarkt: Bröckelnde Branche: Soll ich gehen oder bleiben?",
-   "summary": "Stellenabbau droht, die Zukunft der Branche ist ungewiss: Wer jetzt über einen Wechsel nachdenkt, muss nicht bei null anfangen. Welche Fähigkeiten Türen in andere Bereiche öffnen können.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/arbeitsmarkt-broeckelnde-branche-soll-ich-gehen-oder-bleiben/100279877.html",
-   "published": "2026-12-23T04:05:04+00:00",
-   "first_seen": "2026-12-23T08:02:28.029446+00:00",
    "paywall": true
   }
  ]

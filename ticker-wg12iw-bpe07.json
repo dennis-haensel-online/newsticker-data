@@ -1,7 +1,34 @@
 {
  "id": "wg12iw-bpe07",
- "updated": "2026-12-29T03:18:57.577489+00:00",
+ "updated": "2026-12-29T11:50:44.077915+00:00",
  "items": [
+  {
+   "label": "Handelsblatt",
+   "title": "Übernahmekampf: Commerzbank-Aufsichtsrat warnt vor Unicredit-Übermacht",
+   "summary": "Die Unicredit will fast die Hälfte des Commerzbank-Aufsichtsrates vorzeitig austauschen. Die Kontrolleure wehren sich. Und haben Zweifel, dass die Vorschläge der Italiener ausgewogen sind.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/uebernahmekampf-commerzbank-aufsichtsrat-warnt-vor-unicredit-uebermacht/100280808.html",
+   "published": "2026-12-29T09:54:04+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Weltweiter Börsen-Vergleich: Deutsche Konzerne sacken ab",
+   "summary": "Apple steht wieder an der Spitze einer weltweiten Börsen-Rangliste, Nvidia rutscht vom Podest. Deutsche Unternehmen verlieren im internationalen Vergleich immer mehr an Boden.",
+   "link": "https://www.zdfheute.de/wirtschaft/unternehmen/boerse-deutsche-konzerne-ranking-weltweit-100.html",
+   "published": "2026-12-29T09:34:00+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": false
+  },
+  {
+   "label": "SPIEGEL",
+   "title": "Apple ist der wertvollste Konzern – deutsche Unternehmen fallen zurück",
+   "summary": "Wenn man die Bewertung an den Börsen als Maßstab nimmt, war es kein gutes Jahr für die deutsche Wirtschaft. Im Ranking der wertvollsten Konzerne verlieren heimische Unternehmen deutlich.",
+   "link": "https://www.spiegel.de/wirtschaft/apple-ist-der-wertvollste-konzern-deutsche-unternehmen-fallen-zurueck-a-94ed8451-d362-469a-bf73-9eaf7d19c8e5#ref=rss",
+   "published": "2026-12-29T06:25:00+00:00",
+   "first_seen": "2026-12-29T11:50:44.077915+00:00",
+   "paywall": false
+  },
   {
    "label": "DLF",
    "title": "Digitales - Verbraucherzentrale mahnt Meta wegen KI-Assistent \"Muse\" ab",
@@ -432,78 +459,6 @@
    "link": "https://www.zeit.de/wirtschaft/unternehmen/2026-12/tesla-emag-maschinenbau-bundeskartellamt-robotik-gxe",
    "published": "2026-12-23T11:05:29+00:00",
    "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Tech-Szene: 500.000 Dollar aufwärts im Jahr: Was junge Deutsche in San Francisco erwartet",
-   "summary": "Nie floss mehr Kapital ins Silicon Valley. Mittendrin: junge Deutsche, die Doktortitel oder Konzernkarriere aufgeben, um im KI-Boom reich zu werden. Dabei würden sie es sich anders wünschen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/technologie-wie-die-usa-junge-deutsche-mit-dem-ki-goldrausch-anlockt/100260233.html",
-   "published": "2026-12-23T11:02:00+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Übernahme: Tesla darf schwäbischen Maschinenbauer Emag kaufen",
-   "summary": "Elon Musk erhält vom Bundeskartellamt grünes Licht für die Übernahme des Robotik-Spezialisten in Baden-Württemberg. Es ist nicht der erste Mittelständler, bei dem er zuschlägt.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/tesla-emag-elon-musk-baden-wuerttemberg-bundeskartellamt-li.3600627",
-   "published": "2026-12-23T10:23:37+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "New York Times - Nvidia-Chips in iranischen Drohnen gefunden",
-   "summary": "Einem Medienbericht zufolge sind hochmoderne Chips des Nvidia-Konzerns in iranischen Drohnen gefunden worden.",
-   "link": "https://www.deutschlandfunk.de/nvidia-chips-in-iranischen-drohnen-gefunden-102.html",
-   "published": "2026-12-23T07:56:20+00:00",
-   "first_seen": "2026-12-23T08:02:28.029446+00:00",
-   "paywall": false
-  },
-  {
-   "label": "tagesschau",
-   "title": "Spionageskandal bei Nvidia: Übergangsteam für Nachfolge von Huang",
-   "summary": "Nach dem kurzzeitigen Rücktritt von Konzernchef Huang will der US-Chiphersteller Nvidia auf einen erneuten Ausfall der Geschäftsführung vorbereitet sein. Ein Übergangsteam soll nun für so einen Fall bereitstehen.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/nvidia-uebergangsteam-100.html",
-   "published": "2026-12-23T07:36:12+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-Chips: Washington greift China an – und verprellt seine engsten Verbündeten",
-   "summary": "Der US-Kongress will China bei KI-Chips ausbremsen. Peking droht mit Vergeltung. Auf dem Spiel steht auch das Milliardengeschäft europäischer Konzerne.",
-   "link": "https://www.wiwo.de/politik/ausland/us-chipsanktionen-gegen-china-warum-asml-und-verbuendete-um-ihre-geschaefte-bangen/100279893.html",
-   "published": "2026-12-23T07:26:33+00:00",
-   "first_seen": "2026-12-23T08:02:28.029446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Nvidia-Chef: Jensen Huang plant seine Nachfolge und bildet ein Übergangsteam",
-   "summary": "Nvidia baut für den Fall eines plötzlichen Ausfalls von Jensen Huang vor: Der Konzernchef hat einen schriftlichen Nachfolgeplan vorgelegt.",
-   "link": "https://www.wiwo.de/unternehmen/it/nvidia-chef-jensen-huang-plant-nachfolge-und-bildet-ein-uebergangsteam/100279908.html",
-   "published": "2026-12-23T06:54:33+00:00",
-   "first_seen": "2026-12-23T08:02:28.029446+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Nvidia: Jensen Huang legt Plan für seine Nachfolge vor",
-   "summary": "Als Nvidia-Gründer Jensen Huang zuletzt wegen einer Affäre zeitweilig abtreten musste, erschien der Konzern kopflos. In Zukunft will der Chiphersteller besser vorbereitet sein.",
-   "link": "https://www.spiegel.de/wirtschaft/nvidia-jensen-huang-legt-plan-fuer-seine-nachfolge-vor-a-03aed883-43a7-4b16-aaf5-83b85d97e9a4#ref=rss",
-   "published": "2026-12-23T06:27:00+00:00",
-   "first_seen": "2026-12-23T08:02:28.029446+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Chiphersteller: Nach Kritik an Führungskultur: Nvidia-Chef Huang legt Plan für plötzlichen Ausfall vor",
-   "summary": "Die Ratingagentur S P stuft den Konzern wegen Mängeln in der Unternehmensführung herab. Mit Reformen will Nvidia das ändern und auch Exportkontrollen besser einhalten.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/nachfolge-nvidia-chef-huang-legt-plan-fuer-ploetzlichen-ausfall-vor/100279834.html",
-   "published": "2026-12-23T06:23:09+00:00",
-   "first_seen": "2026-12-23T08:02:28.029446+00:00",
    "paywall": true
   }
  ]
