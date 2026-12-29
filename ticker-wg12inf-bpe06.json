@@ -1,7 +1,43 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-29T11:50:44.077915+00:00",
+ "updated": "2026-12-29T19:24:19.962694+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Rumänien, Simbabwe, Japan - Unser Blick in Medien weltweit am 29. Dezember 2026",
+   "summary": "Heute mit diesen Themen: In Rumänien hat die Zahl der Cyberangriffe in diesem Jahr deutlich zugenommen. Simbabwe verstärkt seine Maßnahmen gegen die durch das Wetterphänomen \"El Niño\" verschärfte Dürre. Und: Japan setzt künftig auch Frauen…",
+   "link": "https://www.deutschlandfunk.de/unser-blick-in-medien-weltweit-am-29-dezember-100.html",
+   "published": "2026-12-29T19:11:28+00:00",
+   "first_seen": "2026-12-29T19:24:19.962694+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Hackerangriff: „Unbekannte Sicherheitslücke ausgenutzt“: Cyberangriff trifft auch Umweltministerium",
+   "summary": "Angreifer haben eine Sicherheitslücke bei einem Newsletter-Dienstleister ausgenutzt und sich Zugriff auf personenbezogene Daten verschafft. Nicht nur die Bundesregierung ist betroffen.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/hackerangriff-cyberangriff-trifft-auch-bundesumweltministerium/100280912.html",
+   "published": "2026-12-29T17:56:19+00:00",
+   "first_seen": "2026-12-29T19:24:19.962694+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Podcast: „Auf den Punkt“: Feiertage sind Hochsaison für Cyberkriminelle",
+   "summary": "Derzeit häufen sich Hackerangriffe, auch auf deutsche Firmen. Was das mit KI zu tun hat – und wo gerade besondere Vorsicht geboten ist.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/podcast-nachrichten-auf-den-punkt-cybersicherheit-it-sicherheit-hackerangriffe-li.3602427",
+   "published": "2026-12-29T15:52:20+00:00",
+   "first_seen": "2026-12-29T19:24:19.962694+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldhäuser: Drei niederländische Banken sperren Online-Dienste wegen Sorge vor Cyberangriffen",
+   "summary": "Wegen der Gefahr, die von Hackerangriffen ausgeht, sperren die niederländischen Banken NIBC, Ayvens und BNG ihre Plattformen. Die EZB rät Bürgerinnen und Bürgern Bargeld zu Hause zu haben.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/banken-drei-niederlaendische-banken-sperren-dienste-nach-cyber-bedrohungen/100280867.html",
+   "published": "2026-12-29T13:29:51+00:00",
+   "first_seen": "2026-12-29T19:24:19.962694+00:00",
+   "paywall": true
+  },
   {
    "label": "tagesschau",
    "title": "Nvidia-Skandal: Singapur erhebt Anklage gegen Cloud-Anbieter Megaspeed",
@@ -136,60 +172,6 @@
    "published": "2026-12-23T21:37:09+00:00",
    "first_seen": "2026-12-23T21:43:14.242329+00:00",
    "paywall": false
-  },
-  {
-   "label": "FAZ",
-   "title": "Branchenweite Attacke: Cyberangriff auf Finanzdienstleister Paycenter",
-   "summary": "Das Unternehmen räumt eine „Betriebsunterbrechung“ ein und arbeite „mit Hochdruck“ an einer Lösung. Doch dahinter verbirgt sich mehr.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/unternehmen/cyberangriff-auf-finanzdienstleister-paycenter-201803355.html",
-   "published": "2026-12-23T17:18:44+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Netto: Hackerangriff bei dänischem Mutterkonzern von Netto (mit dem Hund)",
-   "summary": "Wegen einer IT-Sicherheitslücke konnten Hacker auf personenbezogene Daten des dänischen Mutterkonzerns von Netto (mit dem Hund) zugreifen. In welchem Umfang auch deutsche Beschäftigte betroffen sind, ist nicht bekannt.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/netto-hackerangriff-bei-daenischem-mutterkonzern-von-netto-mit-dem-hund-a-505a36ab-a45f-48e7-a31c-c405936de3c6#ref=rss",
-   "published": "2026-12-23T14:23:00+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyberangriff: Was Kontist-Kunden jetzt tun können, um an ihr Geld zu kommen",
-   "summary": "Mehrere Wochen nach einem Cyberangriff haben viele Kontist-Kunden noch immer keinen vollen Zugriff auf ihr Konto. Der Support taucht ab – Kunden haben jetzt drei Möglichkeiten.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/cyberangriff-was-kontist-kunden-jetzt-tun-koennen-um-an-ihr-geld-zu-kommen/100278917.html",
-   "published": "2026-12-23T12:19:29+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyberkriminalität: Hackerangriff bei dänischem Mutterkonzern von Netto",
-   "summary": "Beim dänischen Netto-Mutterkonzern Salling Group gelangten Unbefugte an persönliche Daten von Mitarbeitern. Auch Personen in Deutschland sind betroffen.",
-   "link": "https://www.handelsblatt.com/unternehmen/handel-konsumgueter/cyberkriminalitaet-hackerangriff-bei-daenischem-mutterkonzern-von-netto/100279981.html",
-   "published": "2026-12-23T12:04:36+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Salling Group: Hackerangriff bei dänischem Mutterkonzern von Netto",
-   "summary": "Beim dänischen Netto-Mutterkonzern Salling Group gelangten Unbefugte an persönliche Daten von Mitarbeitern. Auch Personen in Deutschland sind betroffen.",
-   "link": "https://www.wiwo.de/technologie/digitale-welt/cyberkriminalitaet-hackerangriff-bei-daenischem-mutterkonzern-von-netto/100279978.html",
-   "published": "2026-12-23T12:01:00+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyberkriminalität: Hackerangriff bei dänischem Mutterkonzern von Netto",
-   "summary": "Beim dänischen Netto-Mutterkonzern Salling Group gelangten Unbefugte an persönliche Daten von Mitarbeitern. Auch Personen in Deutschland sind betroffen.",
-   "link": "https://www.handelsblatt.com/technik/it-internet/cyberkriminalitaet-hackerangriff-bei-daenischem-mutterkonzern-von-netto/100279977.html",
-   "published": "2026-12-23T11:43:49+00:00",
-   "first_seen": "2026-12-23T16:07:23.727586+00:00",
-   "paywall": true
   }
  ]
 }
