@@ -1,6 +1,465 @@
 {
- "updated": "2026-12-30T16:41:22.711995+00:00",
+ "updated": "2026-12-30T22:34:33.436289+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "KI-gestützte Cyberattacken - Welle von Hackerangriffen in Frankreich und Italien",
+   "summary": "In Frankreich haben Unbekannte die Webseiten der Nationalversammlung und der Parlamentswahlen gehackt. Premier Lecornu sprach von einem \"beispiellosen Ausmaß\". Auch in Italien gab es zahlreiche Fälle von Cyberattacken.",
+   "link": "https://www.deutschlandfunk.de/welle-von-hackerangriffen-in-frankreich-und-italien-100.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Vor Silvester - Polizei beschlagnahmt vielerorts illegale Böller und Feuerwerkskörper",
+   "summary": "Vor Silvester hat die Polizei in Deutschland an zahlreichen Orten illegales Feuerwerk beschlagnahmt.",
+   "link": "https://www.deutschlandfunk.de/polizei-beschlagnahmt-vielerorts-illegale-boeller-und-feuerwerkskoerper-102.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Erneuerbare Energien - Solarbranche zieht Rekordbilanz für 2026 bei Stromerzeugung",
+   "summary": "Die Solarbranche in Deutschland meldet für dieses Jahr Rekordwerte.",
+   "link": "https://www.deutschlandfunk.de/solarbranche-zieht-rekordbilanz-fuer-2026-bei-stromerzeugung-100.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Ukraine-Krieg - NATO-General: Russland will bis zu 4.000 weitere Soldaten nach Kaliningrad entsenden",
+   "summary": "Russland will in seiner Exklave Kaliningrad nach Informationen eines NATO-Generals tausende zusätzliche Soldaten stationieren.",
+   "link": "https://www.deutschlandfunk.de/nato-general-russland-will-bis-zu-4-000-weitere-soldaten-nach-kaliningrad-entsenden-102.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Ukraine-Krieg - Auch baltische Sender boykottieren Wiener Neujahrskonzert wegen russischem Dirigenten",
+   "summary": "Nach der Ukraine haben nun auch Lettland, Estland und Litauen angekündigt, das Wiener Neujahrskonzert nicht über ihre Rundfunkanstalten zu übertragen.",
+   "link": "https://www.deutschlandfunk.de/auch-baltische-sender-boykottieren-wiener-neujahrskonzert-wegen-russischem-dirigenten-102.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Israel - Präsident Herzog bezeichnet Angriffe auf Bürger der arabischen Minderheit als abstoßend",
+   "summary": "Der israelische Präsident Herzog hat Gewalt gegen die arabische Minderheit im Land verurteilt.",
+   "link": "https://www.deutschlandfunk.de/praesident-herzog-bezeichnet-angriffe-auf-buerger-der-arabischen-minderheit-als-abstossend-100.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Nahost - Israelische Armee greift Bus im Libanon an",
+   "summary": "Die israelische Armee hat in der Nähe von Tripoli im Norden des Libanon einen Bus angegriffen.",
+   "link": "https://www.deutschlandfunk.de/israelische-armee-greift-bus-im-libanon-an-102.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Telefonat - Trump spricht mit Putin über Ukraine-Krieg - Kreml: neue Beratungen in Abu Dhabi im Januar möglich",
+   "summary": "‌US-Präsident ⁠Trump hat mit Kremlchef Putin über den Krieg Russlands gegen die Ukraine gesprochen.",
+   "link": "https://www.deutschlandfunk.de/trump-spricht-mit-putin-ueber-ukraine-krieg-kreml-neue-beratungen-in-abu-dhabi-im-januar-moeglich-100.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Wettbewerb - VW-Manager sieht China bei Innovationen führend und will mehr Kooperationen",
+   "summary": "China hat nach Einschätzung von VW-Vorstandsmitglied Brandstätter eine Führungsrolle bei Innovationen eingenommen.",
+   "link": "https://www.deutschlandfunk.de/vw-manager-sieht-china-bei-innovationen-fuehrend-und-will-mehr-kooperationen-100.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "USA - Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
+   "summary": "Der KI-Chef des Facebook-Mutterkonzerns Meta, Wang, hat sich für eine abfällige Äußerung über die menschliche Intelligenz entschuldigt.",
+   "link": "https://www.deutschlandfunk.de/metas-ki-chef-wang-entschuldigt-sich-fuer-abfaellige-aeusserung-ueber-menschliche-intelligenz-100.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "USA - Schauplatz des rassistischen Tulsa-Massakers zum Nationaldenkmal erklärt",
+   "summary": "In den USA ist der Schauplatz des rassistischen Massakers in der Stadt Tulsa im Jahr 1921 zum nationalen Monument erklärt worden.",
+   "link": "https://www.deutschlandfunk.de/schauplatz-des-rassistischen-tulsa-massakers-zum-nationaldenkmal-erklaert-102.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Staatsanwaltschaft - Hauseinsturz in Leverkusen: Haftbefehl gegen beschuldigten Bewohner erlassen",
+   "summary": "Nach dem Hauseinsturz in Leverkusen hat die Staatsanwaltschaft einen Haftbefehl gegen den 56-jährigen Beschuldigten erlassen. Dieser laute unter anderem auf dringenden Verdacht des achtfachen Mordes sowie der Herbeiführung einer…",
+   "link": "https://www.deutschlandfunk.de/hauseinsturz-in-leverkusen-haftbefehl-gegen-beschuldigten-bewohner-erlassen-100.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Demographische Entwicklung - 8,34 Milliarden Menschen auf der Erde zum Jahreswechsel",
+   "summary": "Zum Jahreswechsel werden rund 8,34 Milliarden Menschen auf der Erde leben.",
+   "link": "https://www.deutschlandfunk.de/8-34-milliarden-menschen-auf-der-erde-zum-jahreswechsel-104.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "USA - Jugendschutz: Betreiber von Snappchat zahlt hunderte Millionen Dollar und überarbeitet Messenger-App",
+   "summary": "Der Betreiber der Messenger-App Snapchat hat im Streit mit mehreren US-Bundesstaaten einen Vergleich geschlossen, um Klagen wegen einer möglichen Gefährdung Jugendlicher durch die Plattform beizulegen.",
+   "link": "https://www.deutschlandfunk.de/jugendschutz-betreiber-von-snappchat-zahlt-hunderte-millionen-dollar-und-ueberarbeitet-messenger-app-102.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Starker Schneefall - 28 Tote in Nordindien durch Lawinen und Erdrutsche",
+   "summary": "Im Norden Indiens sind aufgrund tagelanger starker Schneefälle mindestens 28 Menschen ums Leben gekommen.",
+   "link": "https://www.deutschlandfunk.de/28-tote-in-nordindien-durch-lawinen-und-erdrutsche-100.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Frankreich - Neue Polizeieinheit soll Migrantenboote an der nordfranzösischen Küste abfangen",
+   "summary": "An der nordfranzösischen Küste soll eine neue Polizeieinheit gegen Migrantenboote vorgehen.",
+   "link": "https://www.deutschlandfunk.de/neue-polizeieinheit-soll-migrantenboote-an-der-nordfranzoesischen-kueste-abfangen-102.html",
+   "published": "2026-12-30T21:53:02+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Ukraine-Krieg: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
+   "summary": "Wenige Tage nach einer ersten Feuerpause um den Jahreswechsel sollen die Waffen im Ukraine-Krieg erneut schweigen. Die Zeit läuft.",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/100280974.html",
+   "published": "2026-12-30T21:17:01+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Iran-Krieg und Nahost-Konflikt: Alle Nachrichten im Liveblog",
+   "summary": "Die Lage in Nahost ist weiter angespannt: Es kommt immer wieder zu Angriffen. Die israelische Armee ist weiter in Gaza präsent - alle Entwicklungen im Liveblog.",
+   "link": "https://www.zdfheute.de/politik/ausland/iran-israel-usa-angriff-liveblog-100.html",
+   "published": "2026-12-30T21:17:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Dow, S&P 500, Nasdaq: US-Börsen schließen im Minus – Fed stellt weitere Zinserhöhungen in Aussicht",
+   "summary": "Fed-Protokolle, KI-Regulierung, Kuba – die Börsen rutschen kurz vor Jahresende weiter ins Minus. Der Ausblick für 2027 bleibt damit volatil.",
+   "link": "https://www.handelsblatt.com/finanzen/maerkte/marktberichte/dow-sp-500-nasdaq-us-boersen-schliessen-im-minus/100281136.html",
+   "published": "2026-12-30T21:10:33+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Vizeaußenminister: Kuba: Es gibt keinen formellen Dialog mit Washington",
+   "summary": "Nach dem US-Angriff auf Einrichtungen am Hafen von Havanna spricht Donald Trump von „äußerst guten Gesprächen“ mit Kuba. Havanna hat eine andere Sicht.",
+   "link": "https://www.handelsblatt.com/politik/international/vizeaussenminister-kuba-es-gibt-keinen-formellen-dialog-mit-washington/100280586.html",
+   "published": "2026-12-30T21:08:14+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Was sich bei ARD und ZDF ab 2027 ändert",
+   "summary": "ARD und ZDF stellen ihr Angebot ab 2027 neu auf. Drei Kanäle werden abgeschaltet, andere bekommen neue Namen. Die Änderungen im Überblick.",
+   "link": "https://www.zdfheute.de/panorama/ard-zdf-sender-programme-abschaltung-reform-100.html",
+   "published": "2026-12-30T20:51:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Bali Time Chamber: Wehe, du kommst als Alphamann zurück!",
+   "summary": "Keine Frauen, aber ein Kilogramm Fleisch am Tag: Die Bali Time Chamber verspricht reinste Männlichkeit. Wer sucht die? Neben unserem Autor (letztes Steak vor 15 Jahren)?",
+   "link": "https://www.zeit.de/2027/01/bali-time-chamber-maennlichkeit-retreat-manosphere-frauen",
+   "published": "2026-12-30T19:39:41+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "So massiv steckt die russische Invasion fest",
+   "summary": "Die Kreml-Bilanz im Ukraine-Krieg ist 2026 desaströs: Kiew hält nicht nur den Festungsgürtel im Donbass, sondern trifft Moskau auch an strategisch wichtigen Orten. Ein Rückblick.",
+   "link": "https://www.zdfheute.de/politik/ausland/ukraine-krieg-russland-jahresrueckblick-2026-verluste-100.html",
+   "published": "2026-12-30T19:15:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "„Melken wie Kühe“: Gucci-Chef Luca de Meo beleidigt seine besten Kunden – und verärgert Anleger",
+   "summary": "Nach abfälligen Äußerungen von Konzernchef Luca de Meo über Gucci-Kunden gerät die Kering-Aktie unter Druck. Jetzt entschuldigt sich de Meo.",
+   "link": "https://www.wiwo.de/unternehmen/dienstleister/kering-aktie-unter-druck-eklat-um-gucci-kunden-belastet-kurs/100281159.html",
+   "published": "2026-12-30T19:07:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Luxus-Artikel: Über Premium-Kunden gelästert - Gucci-Chef entschuldigt sich",
+   "summary": "Modemarken wie Gucci sind darauf angewiesen, dass Kundinnen und Kunden tief für ihre Artikel in die Tasche greifen. Da passen abfällige Äußerungen des Firmenchefs nicht ins Bild.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/luxus-artikel-ueber-premium-kunden-gelaestert-gucci-chef-entschuldigt-sich/100281169.html",
+   "published": "2026-12-30T19:03:34+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Deutsche Medienlandschaft: Gute Nachrichten",
+   "summary": "Nicht alles ist schlecht 2026. Die deutsche Medienlandschaft hat sich an einigen Stellen ins Positive entwickelt. Ein optimistischer Jahresrückblick. mehr...",
+   "link": "https://taz.de/Deutsche-Medienlandschaft/!6241940/",
+   "published": "2026-12-30T18:53:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Hauseinsturz in Leverkusen: Verdacht auf Femizid",
+   "summary": "In Leverkusen ist ein Haus nach einer Explosion eingestürzt, acht Menschen starben. Beschuldigt wird ein 56-jähriger Mann, dessen Ex-Partnerin im selben Haus lebte. mehr...",
+   "link": "https://taz.de/Hauseinsturz-in-Leverkusen/!6241956/",
+   "published": "2026-12-30T18:51:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Klimabilanz 2026: Bitte mal das Momentum nutzen",
+   "summary": "Ja, die Klimabilanz des Jahres ist desaströs. Doch 2026 hat auch gezeigt, dass Veränderung auf verschiedenen Ebenen möglich ist. mehr...",
+   "link": "https://taz.de/Klimabilanz-2026/!6235591/",
+   "published": "2026-12-30T18:50:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Geheimdienstreform tritt in Kraft: Verfassungsschutz darf in die Irre führen",
+   "summary": "Der Inlandsgeheimdienst hat jetzt neue Befugnisse und kann auch „falsche Informationen“ unterjubeln. Persönliche Diskreditierung ist aber verboten. mehr...",
+   "link": "https://taz.de/Geheimdienstreform-tritt-in-Kraft/!6242008/",
+   "published": "2026-12-30T18:50:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Böllerverbot in den Niederlanden: Sich warm böllern war gestern",
+   "summary": "Erstmals gilt zum Jahreswechsel ein Feuerwerksverbot für Privatpersonen. Bislang war die Lage ruhig. Doch Versuche, das Verbot zu umgehen, gibt es viele. mehr...",
+   "link": "https://taz.de/Boellerverbot-in-den-Niederlanden/!6241950/",
+   "published": "2026-12-30T18:49:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "US-Angriff auf Kuba: Kubas Krabbe macht Karriere",
+   "summary": "Bisher stand Rodríguez Castro im Hintergrund. Jetzt verhandelt Raúl Castros Enkel mit den USA über Kubas Zukunft. Wer ist der Mann, den sie „die Krabbe“ nennen? mehr...",
+   "link": "https://taz.de/US-Angriff-auf-Kuba/!6241955/",
+   "published": "2026-12-30T18:49:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "taz",
+   "title": "Repräsentation in deutschen Serien: Queer verliert",
+   "summary": "Queerness und LGBTQ-Repräsentation spielen kaum eine Rolle mehr. Unter queeren Filmschaffenden herrscht Verunsicherung, zum Teil auch Wut. Ein Lagebericht mehr...",
+   "link": "https://taz.de/Repraesentation-in-deutschen-Serien/!6241747/",
+   "published": "2026-12-30T18:48:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Wirtschaft von oben: Wichtige Route nach Europa – zwei LNG-Tanker drehen vor Kuba ab",
+   "summary": "Europa ist abhängig von einer einzigen LNG-Exportnation: den USA. Doch Trumps Angriff auf Kuba könnte den Verkehr durch die Floridastraße beeinträchtigen.",
+   "link": "https://www.wiwo.de/technologie/wirtschaft-von-oben/us-lng-fuer-europa-bedroht-trumps-kuba-schlag-die-gasroute/100278063.html",
+   "published": "2026-12-30T18:47:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Online-Plattform: Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen",
+   "summary": "Snapchat führt in den USA nach einer Einigung mit Dutzenden Bundesstaaten zusätzliche Maßnahmen zum Schutz von Kindern in der App ein. Zudem sollen hunderte Millionen Dollar fließen.",
+   "link": "https://www.handelsblatt.com/unternehmen/it-medien/online-plattform-snapchat-zahlt-bis-zu-500-millionen-dollar-nach-ermittlungen/100281167.html",
+   "published": "2026-12-30T18:43:06+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Asylverfahren im Flughafen: Karlsruhe gibt Beschwerden statt",
+   "summary": "Das Verwaltungsgericht Frankfurt lehnte die Eilanträge zweier Frauen ab, denen die Einreise verweigert worden war. Zu Unrecht - befand das Bundesverfassungsgericht.",
+   "link": "https://www.zdfheute.de/politik/deutschland/asylverfahren-flughafen-bundesverfassungsgericht-geas-100.html",
+   "published": "2026-12-30T18:38:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "Börsenjahr 2026: Ölpreise und KI geben die Richtung vor",
+   "summary": "2026 war ein wechselhaftes Jahr an der Börse. Rekordhochs trafen auf geopolitische Schocks, Inflations- und Zinsängste. Die KI-Branche erlebte ein Wechselbad der Gefühle. Von Till Bücker.",
+   "link": "https://www.tagesschau.de/wirtschaft/finanzen/boerse-jahresrueckblick-2026-100.html",
+   "published": "2026-12-30T18:37:32+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "Snap schließt Vergleich im Jugendschutz-Streit in den USA",
+   "summary": "Der App Snapchat wird vorgeworfen, junge Nutzer süchtig zu machen. Jetzt will der Betreiber Snap bis zu eine halbe Milliarde Dollar zahlen, um Klagen in den USA beizulegen. Zudem soll es neue Regeln für die Nutzung der App geben.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/snap-vergleich-100.html",
+   "published": "2026-12-30T18:35:56+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Online-Plattform: Snapchat zahlt bis zu 500 Millionen Dollar nach Ermittlungen",
+   "summary": "Snapchat führt in den USA nach einer Einigung mit Dutzenden Bundesstaaten zusätzliche Maßnahmen zum Schutz von Kindern in der App ein. Zudem sollen hunderte Millionen Dollar fließen.",
+   "link": "https://www.handelsblatt.com/technik/it-internet/online-plattform-snapchat-zahlt-bis-zu-500-millionen-dollar-nach-ermittlungen/100281165.html",
+   "published": "2026-12-30T18:33:45+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Geldanlage: Wann ein- und wann aussteigen? Was Anleger aus dem Nvidia-Skandal lernen können",
+   "summary": "Die Affären des Nvidia-Chefs haben den Aktienkurs des Konzerns stark bewegt. Ein Blick in die Daten früherer Eklats zeigt, worauf Anleger bei Investments in Skandalkonzerne achten sollten.",
+   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/trends/geldanlage-das-lehrt-nvidias-fall-ueber-investmentchancen-nach-skandalen/100278927.html",
+   "published": "2026-12-30T18:28:13+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Wirtschaft vor acht vom 29.12.2026",
+   "summary": "Wirtschaft vor acht vom 29.12.2026",
+   "link": "https://www.tagesschau.de/video/video-1708848.html",
+   "published": "2026-12-30T18:22:01+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "tagesschau",
+   "title": "Gucci-Chefs sprechen abfällig über Kundschaft",
+   "summary": "\"Verrückte Leute\", die man melken könne \"wie Kühe\": Intern ziehen Gucci-Unternehmensspitzen über ihre reiche Kundschaft her. Ein geleaktes Video kursiert im Internet, und auch die Börse reagiert.",
+   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/gucci-lucademeo-100.html",
+   "published": "2026-12-30T18:21:58+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "Trump hat das \"Gefühl, dass Putin Frieden sehen möchte\"",
+   "summary": "Der US-Präsident und Russlands Staatschef haben zum Ukraine-Krieg gesprochen. Dabei kündigte Trump noch weiteren Gefangenenaustausch an.",
+   "link": "https://www.zdfheute.de/politik/ausland/trump-putin-telefonat-ukraine-gefangenenaustausch-100.html",
+   "published": "2026-12-30T17:50:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Spritpreise: Tankrabatt endet an Silvester – und jetzt?",
+   "summary": "Mit dem Aus des Tankrabatts an Silvester droht ein Preissprung bei Benzin und Diesel um bis zu 30 Cent. Warum Autofahrer vor 12 Uhr tanken sollten.",
+   "link": "https://www.wiwo.de/politik/deutschland/tankrabatt-endet-an-silvester-wann-autofahrer-tanken-sollten/100281161.html",
+   "published": "2026-12-30T17:41:29+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Italienische Armee sprengt illegale Pyrotechnik",
+   "summary": "Die italienische Armee hat mehrere Tonnen illegaler Feuerwerkskörper im Hafen Gioia Tauro kontrolliert gesprengt. Beschlagnahmt wurde die Pyrotechnik zuvor von der Grenzpolizei.",
+   "link": "https://www.zdfheute.de/video/italien-armee-sprengt-illegale-pyrotechnik-video-100.html",
+   "published": "2026-12-30T17:23:42+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZDF",
+   "title": "DSV-Frauen wollen in Garmisch nachlegen",
+   "summary": "Vier deutsche Springerinnen unter den Top 20 in Oberstdorf: Nach dem gelungenen Auftakt geht es in Garmisch-Partenkirchen weiter. Knüpfen die DSV-Frauen um Freitag an ihre starken Leistungen an?",
+   "link": "https://www.zdf.de/video/livestreams/wintersport-biathlon-ski-alpin-skispringen-liveticker-ergebnisse-zeitplan-livestream-100/skispringerinnen-vierschanzentournee-vor-zweitem-springen-100",
+   "published": "2026-12-30T17:21:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Dax-Aktien im Check IV: Neun Dax-Werte für Anleger, die Spezialfälle nicht scheuen",
+   "summary": "Abgestürzte Dax-Aktien loten ihre Tiefen aus, Wackelkandidaten kämpfen ums Überleben. Doch auch unter solchen Aktien gibt es Anlagekandidaten.",
+   "link": "https://www.wiwo.de/finanzen/boerse/dax-aktien-die-chancen-bei-sondersituationen-und-tiefs-im-check/100278083.html",
+   "published": "2026-12-30T17:13:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Newsblog USA +++: Kubas Präsident: Werden nicht „vor dem Imperium in die Knie gehen“",
+   "summary": "Trump: Kubas Waffentechnologie könnte teils aus dem Iran stammen +++ Rubio: „Wir wollen keine Herrschaft“ +++ Russland und China verurteilen Angriff auf Kuba bei UN +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/usa-kubas-praesident-werden-nicht-vor-dem-imperium-in-die-knie-gehen/29669594.html",
+   "published": "2026-12-30T17:11:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Energiewende: Solarausbau steigt auf neuen Höchststand",
+   "summary": "In diesem Jahr hat die Erzeugung von Solarstrom erstmals die Marke von 100 Terawattstunden überschritten. Die installierte Leistung ist um 15 Prozent gestiegen.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/solarenergie-photovoltaik-deutschland-rekord-pv-anlagen-2026",
+   "published": "2026-12-30T17:08:54+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Warum man bestimmte Dinge erst im Weltall versteht",
+   "summary": "Der Traum vom Weltall lebt - doch es gibt auch Schlagzeilen über dortige Gefahren. Was man zum All wissen muss, erklären die Astronauten Gerst und Maurer im heute journal-Podcast.",
+   "link": "https://www.zdfheute.de/panorama/weltall-alexander-gerst-matthias-maurer-esa-100.html",
+   "published": "2026-12-30T16:55:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Ukraine-Krieg: Trump sieht bei Putin Friedenswillen",
+   "summary": "Moskau und Kiew tauschen so viele Gefangene aus wie bislang noch nie. US-Präsident Trump will nach einem Gespräch mit Kremlchef Putin eine Tendenz erkennen.",
+   "link": "https://www.wiwo.de/politik/ausland/telefonat-mit-putin-trump-sieht-friedenswillen-im-ukraine-krieg/100281158.html",
+   "published": "2026-12-30T16:49:17+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Versicherung: Branchenexperten erwarten mehr Zukäufe bei Versicherern – und sehen drei Trends in Deutschland",
+   "summary": "Nach einem „verhaltenen“ Jahr 2026 rechnen Beobachter mit mehr Deals im neuen Jahr. Vor allem die Banken spielen eine wichtige Rolle, aber auch Finanzinvestoren zeigen sich interessiert.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-branchenexperten-erwarten-2027-mehr-zukaeufe-bei-versicherern/100276826.html",
+   "published": "2026-12-30T16:43:33+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Rüstungsfirma: Bundesanwaltschaft vermutet Russland hinter geplantem Anschlag auf Rüstungsunternehmen",
@@ -8,6 +467,15 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag-auf-ruestungsunternehmen/100281156.html",
    "published": "2026-12-30T16:38:10+00:00",
    "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Ermittlungen: Bundesanwaltschaft vermutet Russland hinter geplantem Anschlag auf Rüstungsunternehmen",
+   "summary": "Zwei Männer sollen in Südbaden einen Anschlag auf einen Drohnenzulieferer geplant haben. Die Bundesanwaltschaft ermittelt – und auch die Bundesregierung äußert sich.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/ruestungsfirma-bundesanwaltschaft-vermutet-russland-hinter-geplantem-anschlag/100281156.html",
+   "published": "2026-12-30T16:38:10+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
    "paywall": true
   },
   {
@@ -344,6 +812,15 @@
    "paywall": false
   },
   {
+   "label": "ZDF",
+   "title": "Buddha-Statuen für Neujahr auf Hochglanz gebracht",
+   "summary": "Im Yakushija-Tempel in der japanischen Stadt Nara werden zum Jahreswechsel die Buddha-Statuen gewienert. Freiwillige und 40 Mönche bringen die Figuren wieder zum glänzen.",
+   "link": "https://www.zdfheute.de/video/japan-buddha-staturen-neujahr-hochglanz-video-100.html",
+   "published": "2026-12-30T15:48:41+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
+  },
+  {
    "label": "Handelsblatt",
    "title": "Dow, S&P 500, Nasdaq: Wall Street findet keine positiven Impulse – US-Börsen leicht im Minus",
    "summary": "Fed-Protokolle, KI-Regulierung, Kuba – die Börsen reagieren kurz vor Jahresende kaum auf die bewegenden Themen. Der Ausblick für 2027 bleibt damit jedoch volatil.",
@@ -359,6 +836,15 @@
    "link": "https://www.handelsblatt.com/politik/international/ukraine-trump-spricht-mit-putin-ueber-ukraine-krieg/27982126.html",
    "published": "2026-12-30T15:45:00+00:00",
    "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Ukraine-Krieg +++: Zweite von drei kurzen Feuerpausen im Ukraine-Krieg beginnt",
+   "summary": "Trump spricht mit Putin +++ Ukraine: Weiterer Gefangenenaustausch für Anfang geplant +++ Selenskyj: Russland setzt bei Angriff nordkoreanische Raketen ein +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/international/ukraine-zweite-von-drei-kurzen-feuerpausen-im-ukraine-krieg-beginnt/27982126.html",
+   "published": "2026-12-30T15:45:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
    "paywall": true
   },
   {
@@ -836,6 +1322,15 @@
    "link": "https://www.handelsblatt.com/technik/ki/robotik-so-schaffte-neura-gruender-david-reger-den-aufstieg/100275613.html",
    "published": "2026-12-30T12:54:00+00:00",
    "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Die Welt in Bildern: Blickfang",
+   "summary": "Sie beeindrucken. Sie wühlen auf. Sie faszinieren. Sie erschrecken. Sie dokumentieren den großen Moment. Sie zeigen kleine Wunder. Oder sie erzählen eine Geschichte. Die Welt – ein Blickfang.",
+   "link": "https://www.handelsblatt.com/die-welt-in-bildern-blickfang/8906950.html",
+   "published": "2026-12-30T12:52:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
    "paywall": true
   },
   {
@@ -1350,6 +1845,15 @@
    "published": "2026-12-30T10:03:34+00:00",
    "first_seen": "2026-12-30T16:41:22.711995+00:00",
    "paywall": true
+  },
+  {
+   "label": "ZDF",
+   "title": "Arnie stellt klar: Ein Wiener Schnitzel geht immer",
+   "summary": "Arnie liebt Wiener Schnitzel, Neymar ist wieder Papa geworden, Thomas Anders hält nichts von Neujahrs-Vorsätzen und Spiderman führt die Kino-Hitliste an: die Prominews in Bildern.",
+   "link": "https://www.zdfheute.de/panorama/prominente/stars-promi-news-dezember-2026-100.html",
+   "published": "2026-12-30T10:02:00+00:00",
+   "first_seen": "2026-12-30T22:34:33.436289+00:00",
+   "paywall": false
   },
   {
    "label": "ZEIT",
@@ -12995,510 +13499,6 @@
    "link": "https://www.zdfheute.de/panorama/usa-stromausfaelle-weihnachten-wintersturm-100.html",
    "published": "2026-12-25T07:51:00+00:00",
    "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Was wünschten sich Kinder 1967 zu Weihnachten?",
-   "summary": "Vom Mäppchen bis zum eigenen Pferd: Was Kinder in Hessen sich 1967 zu Weihnachten auf ihre Wunschzettel geschrieben haben, haben sie damals dem ZDF erzählt.",
-   "link": "https://www.zdfheute.de/video/panorama-kinderwuensche-weihnachten-video-100.html",
-   "published": "2026-12-25T07:46:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "FAZ",
-   "title": "Exportkontrollgesetz: Trump will Gesetz zu KI-Chips unterschreiben – China reagiert empört",
-   "summary": "US-Präsident Donald Trump will den Export von KI-Chips nach China strenger regulieren. Nun droht China mit „entschlossenen Gegenmaßnahmen“.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/eskalation-im-handelsstreit-mit-china-trump-will-exportgesetz-unterschreiben-accg-201805062.html",
-   "published": "2026-12-25T07:38:10+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Sachsen-Anhalt - AfD-geführtes Justizministerium: Kein politischer Druck auf Justiz - Kritik von Richterbund",
-   "summary": "Das AfD-geführte Justizministerium in Sachsen-Anhalt hat Befürchtungen einer politischen Einflussnahme auf die Justiz zurückgewiesen.",
-   "link": "https://www.deutschlandfunk.de/afd-gefuehrtes-justizministerium-kein-politischer-druck-auf-justiz-kritik-von-richterbund-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "USA - Winterstürme behindern Reiseverkehr an Weihnachten",
-   "summary": "Schwere Unwetter beeinträchtigen den Reiseverkehr in den USA an den Weihnachtstagen.",
-   "link": "https://www.deutschlandfunk.de/winterstuerme-behindern-reiseverkehr-an-weihnachten-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Vereinbarte Feuerpause - Vereinzelt Luftalarm in der Ukraine, Waffenruhe wird weitgehend eingehalten",
-   "summary": "Trotz der zweitägigen Waffenruhe hat es in der Ukraine in der Nacht vereinzelt Luftalarm gegeben. Betroffen waren laut der offiziellen Warn-App mehrere Regionen im Süden und Osten, darunter Mykolajiw, Teile von Dnipropetrowsk, Charkiw und…",
-   "link": "https://www.deutschlandfunk.de/vereinzelt-luftalarm-in-der-ukraine-waffenruhe-wird-weitgehend-eingehalten-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Türkei - Deutsche-Welle-Journalistin Tekerek aus U-Haft entlassen",
-   "summary": "In der Türkei hat ein Gericht die Journalistin Tuğba Tekerek aus der Untersuchungshaft entlassen.",
-   "link": "https://www.deutschlandfunk.de/deutsche-welle-journalistin-tekerek-aus-u-haft-entlassen-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Koalition - Hessens Ministerpräsident Rhein fordert bessere Kommunikation von Union und SPD",
-   "summary": "Hessens Ministerpräsident Rhein sieht bei der Kommunikation der Bundesregierung Nachbesserungsbedarf. Der CDU-Politiker sagte der Deutschen Presse-Agentur, es müsse anders werden im Umgang miteinander, das gelinge anderen Koalitionen ja…",
-   "link": "https://www.deutschlandfunk.de/hessens-ministerpraesident-rhein-fordert-bessere-kommunikation-von-union-und-spd-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wirtschaft - Arbeitsagentur: Osten weiter auf Zuwanderung angewiesen",
-   "summary": "Die Bundesagentur für Arbeit hält Zuwanderung in Sachsen-Anhalt und Thüringen weiter für unverzichtbar. Die beiden Länder hätten die deutschlandweit größten demografischen Herausforderungen zu bewältigen, sagte der Vorsitzende der…",
-   "link": "https://www.deutschlandfunk.de/arbeitsagentur-osten-weiter-auf-zuwanderung-angewiesen-104.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Warnung an Havanna - Trump erhöht Druck auf Kuba",
-   "summary": "​US-Präsident Trump schließt ein militärisches Eingreifen der Vereinigten Staaten in Kuba nicht explizit ⁠aus. Auf die Frage von Reportern, ob ein Sturz der Regierung in Havanna das Ziel seiner Politik sei, sagte Trump lediglich, man werde…",
-   "link": "https://www.deutschlandfunk.de/trump-erhoeht-druck-auf-kuba-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "El Niño - Zahl der Toten nach Erdrutsch in Peru gestiegen - Hochwasserlage in Südamerika weiter angespannt",
-   "summary": "Die Zahl der Toten nach dem Erdrutsch in den peruanischen Anden ist auf 64 gestiegen.",
-   "link": "https://www.deutschlandfunk.de/zahl-der-toten-nach-erdrutsch-in-peru-gestiegen-hochwasserlage-in-suedamerika-weiter-angespannt-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Tabakbranche - Macher von Marlboro und Camel wollen Gauloises-Hersteller übernehmen",
-   "summary": "In der Tabakbranche bahnt sich eine Übernahme im Volumen von umgerechnet rund 36 Milliarden Euro an.",
-   "link": "https://www.deutschlandfunk.de/macher-von-marlboro-und-camel-wollen-gauloises-hersteller-uebernehmen-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wetter - Bedeckt, teilweise Regen, 7 bis 13 Grad",
-   "summary": "Das Wetter: Meist bedeckt mit leichtem Regen, später vermehrt trocken. In den Alpen in höheren Lagen Schnee. Höchsttemperaturen von 7 Grad im Südosten bis 13 Grad am Niederrhein.",
-   "link": "https://www.deutschlandfunk.de/bedeckt-teilweise-regen-7-bis-13-grad-100.html",
-   "published": "2026-12-25T07:34:34+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "\"Feminismus und Christentum passen total gut zusammen\"",
-   "summary": "Feministin und gleichzeitig Katholikin? Für Lisa ist das kein Widerspruch. Auch Vanessa und Elias leben Kirche neu. Wie glauben junge Christen heute an Gott - und warum?",
-   "link": "https://www.zdfheute.de/panorama/christentum-glaube-junge-christen-taize-pilgern-gemeinschaft-100.html",
-   "published": "2026-12-25T07:32:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "+++ Ukraine-Krieg +++: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
-   "summary": "Russland: Autoverkehr auf Krim-Brücke rollt wieder +++ Putin: Haben keinen Vorschlag für längere Waffenruhe erhalten +++ Merz für Ausweitung der Weihnachtswaffenruhe in der Ukraine +++ Der Newsblog.",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine/27982126.html",
-   "published": "2026-12-25T07:24:44+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Harry Potter kehrt zurück - diesmal als Serie",
-   "summary": "30 Jahre nach Erscheinen des ersten Harry-Potter-Buchs erzählt eine neue Serie die Geschichte vom Zauberschüler noch einmal. Heute startet sie - begleitet von der Kontroverse um Autorin J. K. Rowling. Von Mareike Aden.",
-   "link": "https://www.tagesschau.de/wirtschaft/harry-potter-serie-hbo-max-100.html",
-   "published": "2026-12-25T07:17:33+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "KI-Chips: China droht USA im Chipstreit erneut mit Gegenmaßnahmen",
-   "summary": "Gerade erst haben China und die USA ihre Zollpause verlängert. Doch Trumps Ankündigung, den Zugang Chinas zu modernen KI-Chips weiter einzuschränken, sorgt für Spannungen.",
-   "link": "https://www.wiwo.de/politik/ausland/technologiekonflikt-china-droht-den-usa-im-chipstreit-erneut-mit-gegenmassnahmen/100280212.html",
-   "published": "2026-12-25T07:12:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Steuern: So viel Geld haben Steuerzahler 2027 weniger in der Tasche",
-   "summary": "Die Steuerreform ist verschoben, doch die Sozialbeiträge steigen: Im neuen Jahr haben einige Steuerzahler netto erst einmal weniger. Berechnungen zeigen, um welche Summen es sich handelt.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/steuern-so-viel-geld-haben-steuerzahler-2027-weniger-in-der-tasche/100279003.html",
-   "published": "2026-12-25T07:03:13+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Trotz Bedenken: Trump will strengeres Chip-Gesetz absegnen",
-   "summary": "US-Präsident Trump will trotz Kritik ein Gesetz mit strengeren Kontrollen für Chip-Exporte unterzeichnen. Die Maßnahmen zielen vor allem auf KI-Chips.",
-   "link": "https://www.zdfheute.de/wirtschaft/usa-trump-ki-chip-export-gesetz-unterschrift-china-100.html",
-   "published": "2026-12-25T06:56:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "FAZ",
-   "title": "Reform: Das teure Hin und Her in der Pflege",
-   "summary": "Die Regierung wollte die Pflege billiger machen. Jetzt wird es womöglich sogar teurer. Woran das liegt, zeigt der Fall von Jürgen.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/mehr-wirtschaft/pflegereform-warum-das-hin-und-her-bei-pflegegraden-teuer-wird-accg-201753714.html",
-   "published": "2026-12-25T06:46:02+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "Einsamkeit: „Manche haben mich schon nachts um drei angerufen“",
-   "summary": "Sylvio Böhm ist Einsamkeitslotse einer Wohnungsbaugenossenschaft in Erfurt. Ein Gespräch über Scham und Verlust, die Rolle der Angehörigen und warum gerade im Alter zu viel Hilfe zum Problem werden kann.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/immobilien-wohnen/einsamkeit-ist-die-sehnsucht-nach-aufgaben-accg-201795062.html",
-   "published": "2026-12-25T06:28:52+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Donald Trump will Gesetz zu KI-Chips unterzeichnen – China droht mit Gegenmaßnahmen",
-   "summary": "Doch keine Waffenruhe im Handelsstreit? US-Präsident Trump will ein Gesetz für strengere Kontrollen von Chipexporten unterschreiben. China kritisiert die Entscheidung scharf und erwägt eigene Exportbeschränkungen.",
-   "link": "https://www.spiegel.de/wirtschaft/donald-trump-will-gesetz-zu-ki-chips-unterzeichnen-china-droht-mit-gegenmassnahmen-a-e6a9fa74-b795-43f6-ab8f-3dffe3045c30#ref=rss",
-   "published": "2026-12-25T06:25:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Regierungsbildung: Eralp zu Rot-Grün-Rot: Noch keine Einigung beim Haushalt",
-   "summary": "Die Koalitionsverhandlungen zwischen Linken, Grünen und SPD in Berlin gehen in die entscheidende Phase. Diese große Hürde sieht die mögliche neue Regierende Bürgermeisterin noch.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/regierungsbildung-eralp-zu-rot-gruen-rot-noch-keine-einigung-beim-haushalt/100280215.html",
-   "published": "2026-12-25T06:03:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "George Michael: Weitaus mehr als nur der \"Last Christmas\"-Hit",
-   "summary": "Ohne ihn hätten wir einen der beliebtesten Weihnachtsongs nicht zu Gehör bekommen: George Michael war aber weitaus mehr als \"Last Christmas\". Vor 10 Jahren ist er gestorben.",
-   "link": "https://www.zdfheute.de/panorama/prominente/george-michael-10-todestag-100.html",
-   "published": "2026-12-25T05:59:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Nika Prevc: Überfliegerin auf der Jagd nach dem Tournee-Sieg",
-   "summary": "Nika Prevc startet als Topfavoritin in die erste Vierschanzentournee der Frauen, die für sie am Montag beginnt. Wer könnte ihr den Titel streitig machen?",
-   "link": "https://www.zdfheute.de/sport/wintersport/skispringen-frauen-vierschanzentournee-nika-prevc-100.html",
-   "published": "2026-12-25T05:30:00+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Papst Leo XIV.: Friede soll sich in der Welt ausbreiten",
-   "summary": "Zu Weihnachten ruft Papst Leo bei der Christmette im Petersdom zu Frieden und Mitmenschlichkeit auf. Auch in schwierigen Zeiten gebe es Hoffnung auf eine bessere Zukunft.",
-   "link": "https://www.zdfheute.de/panorama/papst-leo-christmette-predigt-weihnachten-100.html",
-   "published": "2026-12-25T05:08:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "ZDF",
-   "title": "Fünf Tipps von Darts-Coaches für das eigene Spiel",
-   "summary": "Die Pfeile fliegen wieder: Bis zum 3. Januar 2027 kämpft die Darts-Elite in London um den WM-Titel. Mit diesen Tipps von Darts-Coaches klappt es auch an der eigenen Scheibe besser.",
-   "link": "https://www.zdfheute.de/ratgeber/darts-tipps-sport-bewegung-hand-arm-fuss-griff-100.html",
-   "published": "2026-12-25T05:08:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Schwarz-rote Koalition: Reiche zu Reformen: „Erwartung noch einmal gestiegen“",
-   "summary": "Die Bundeswirtschaftsministerin lobt die Exportstärke deutscher Unternehmen. Auch Gewerkschaften hätten sich bewegt. Jetzt sei die Politik in der Pflicht, sagt die CDU-Politikerin im dpa-Interview.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/schwarz-rote-koalition-reiche-zu-reformen-erwartung-noch-einmal-gestiegen/100280207.html",
-   "published": "2026-12-25T05:00:05+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Raumfahrt: China will 2027 neue Mondlandefähre testen",
-   "summary": "Noch vor 2030 will China erstmals Menschen auf den Mond bringen. Ob die dafür entwickelte Landefähre sicher auf dem Erdtrabanten arbeiten kann, soll sich schon im kommenden Jahr zeigen.",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/raumfahrt-china-will-2027-neue-mondlandefaehre-testen/100280206.html",
-   "published": "2026-12-25T04:58:54+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Ermüdung erkennbar?: Sekundenschlaf am Steuer: Kippt Gericht Führerscheinentzug?",
-   "summary": "Ein Autofahrer nickte auf der Autobahn kurz ein und stieß mit der Leitplanke und einem anderen Wagen zusammen. Gegen den vorläufigen Entzug seines Führerscheins setzte sich der Fahrer zur Wehr.",
-   "link": "https://www.handelsblatt.com/mobilitaet/motor/ermuedung-erkennbar-sekundenschlaf-am-steuer-kippt-gericht-fuehrerscheinentzug/100280205.html",
-   "published": "2026-12-25T04:57:04+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Gebrauchtwagen-Check: Gut und günstig: Der Audi Q8 E-tron als Gebrauchter",
-   "summary": "Solide mit einem Schönheitsfehler bei den Achsaufhängungen - das ist Audis großes E-SUV bei der HU. Das eher erfolglose, 2025 eingestellte Modell ist gebraucht weniger teuer als erwartet.",
-   "link": "https://www.handelsblatt.com/mobilitaet/motor/gebrauchtwagen-check-gut-und-guenstig-der-audi-q8-e-tron-als-gebrauchter/100280202.html",
-   "published": "2026-12-25T04:55:04+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "FAZ",
-   "title": "KÜnstliche IntelligenZ: Sogar bei Notfällen: KI knickt bei Widerworten schnell ein",
-   "summary": "Bekommt KI Kontra, ändert sie gern mal ihre Meinung: Dieses Muster lässt sich vielfach belegen – sogar, wenn es um Notfälle geht. Das kann gefährlich werden.",
-   "link": "https://www.faz.net/aktuell/wirtschaft/kuenstliche-intelligenz/ki-knickt-bei-widerspruch-ein-studie-warnt-vor-risiken-medizinischer-ratschlaege-accg-201804940.html",
-   "published": "2026-12-25T04:45:12+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Feuerwerk zum Jahreswechsel: Böller, Raketen und Co: Kennen Sie diese Silvesterregeln?",
-   "summary": "Feuerwerk darf nicht überall gezündet werden, und auch beim Kauf gelten strenge Vorgaben. Was für Pyro-Fans an Silvester gilt – von Kennzeichnung über Handhabung und Haftung bis zum Aufräumen danach.",
-   "link": "https://www.handelsblatt.com/finanzen/steuern-recht/feuerwerk-zum-jahreswechsel-boeller-raketen-und-co-kennen-sie-diese-silvesterregeln/100280200.html",
-   "published": "2026-12-25T04:44:06+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Sprachmodelle: Sogar bei Notfällen: KI knickt bei Widerworten schnell ein",
-   "summary": "Bekommt KI Kontra, ändert sie gern mal ihre Meinung: Dieses Muster lässt sich vielfach belegen – sogar, wenn es um Notfälle geht. Das kann gefährlich werden.",
-   "link": "https://www.handelsblatt.com/technik/forschung-innovation/sprachmodelle-sogar-bei-notfaellen-ki-knickt-bei-widerworten-schnell-ein/100280198.html",
-   "published": "2026-12-25T04:30:07+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Bouldern in Innsbruck: In dieser Kirche können Sie bouldern – während der Messe",
-   "summary": "Die Gotteshäuser werden leerer, ein österreichischer Pfarrer funktionierte daher seine Kirche zu einer Kletterhalle um. Auch nichtreligiöse Leute finden das interessant.",
-   "link": "https://www.zeit.de/2026/56/bouldern-innsbruck-kirche-messen-petrus-canisius",
-   "published": "2026-12-25T04:28:03+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZEIT",
-   "title": "Spendenbereitschaft: Die Vermögenden könnten noch mehr tun",
-   "summary": "Es ist eine schöne Nachricht zum Jahresende: Die Menschen spenden deutlich mehr als früher – und das trotz Krise. Aber ausgerechnet viele Wohlhabende halten sich zurück.",
-   "link": "https://www.zeit.de/wirtschaft/2026-12/spendenbereitschaft-deutschland-studie-inflation-arbeitsmarkt",
-   "published": "2026-12-25T04:25:45+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "ZDF",
-   "title": "Zahl der Opfer steigt nach Erdrutsch in Peru",
-   "summary": "Nach dem schweren Erdrutsch in den peruanischen Anden steigt die Zahl der Toten Medienberichten zufolge auf mindestens 64. Mehrere Dutzend Menschen werden noch vermisst.",
-   "link": "https://www.zdfheute.de/panorama/peru-opferzahl-erdrutsch-anden-100.html",
-   "published": "2026-12-25T04:23:00+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Konjunkturprognosen: Rocklänge oder High Heels als Anzeichen der Wirtschaftslage?",
-   "summary": "Männerunterwäsche, High Heels oder die Längen von Röcken: Einige eher ungewöhnliche Anzeichen sollen angeblich die Wirtschaftsentwicklung vorhersagen. Was Expertinnen und Experten dazu sagen.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/konjunkturprognosen-rocklaenge-oder-high-heels-als-anzeichen-der-wirtschaftslage/100280195.html",
-   "published": "2026-12-25T04:15:06+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Tages- und Festgeld: Steigende Zinsen – Gute Zeiten für Sparerinnen und Sparer",
-   "summary": "Sparer profitieren von den drei Zinserhöhungen der EZB im Jahr 2026. Der harte Wettbewerb um Kunden sorgt für immer neue Angebote. Experten warnen jedoch vor unseriösen Anbietern.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/tages-und-festgeld-steigende-zinsen-gute-zeiten-fuer-sparerinnen-und-sparer/100280193.html",
-   "published": "2026-12-25T04:00:23+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Ukraine-Krieg: Vereinzelt Luftalarm trotz Waffenruhe in der Ukraine",
-   "summary": "Putin und Selenskyj sprachen gestern von einer weitgehend ruhigen Lage. Einzelne Verstöße gegen die Feuerpause an Weihnachten habe es dennoch gegeben. Auch diese Nacht gibt es Warnungen.",
-   "link": "https://www.handelsblatt.com/politik/international/ukraine-krieg-vereinzelt-luftalarm-trotz-waffenruhe-in-der-ukraine/100280183.html",
-   "published": "2026-12-25T03:57:11+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Mobilität: Warum Menschen in Deutschland E-Autos kaufen - oder nicht",
-   "summary": "Eine Befragung im Auftrag von Deloitte zeigt die Beweggründe. Ganz vorne liegen ein aktuelles und ein zeitloses Argument. Die staatliche Förderung schafft es nicht aufs Treppchen.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/mobilitaet-warum-menschen-in-deutschland-e-autos-kaufen-oder-nicht/100280192.html",
-   "published": "2026-12-25T03:55:04+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Passt der Job noch?: Beruflich Bilanz ziehen: Mit sieben Fragen 2027 durchstarten",
-   "summary": "Noch zufrieden im Job – oder nur daran gewöhnt? Zum Jahreswechsel bietet es sich an, die eigene berufliche Entwicklung genauer zu prüfen. Diese Fragen bringen Klarheit für den nächsten Schritt.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/passt-der-job-noch-beruflich-bilanz-ziehen-mit-sieben-fragen-2027-durchstarten/100280184.html",
-   "published": "2026-12-25T03:12:05+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Nach Vorfall am Chiemsee: Geldstrafe für Tomatenwurf auf CSU-Chef Söder",
-   "summary": "Bei einem Fest in Oberbayern fliegt mindestens eine Tomate - auf Bayerns Ministerpräsidenten. Ein Mann wird überwältigt und festgenommen. Jetzt ist klar, welche Folgen der Treffer für den Mann hat.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/nach-vorfall-am-chiemsee-geldstrafe-fuer-tomatenwurf-auf-csu-chef-soeder/100280180.html",
-   "published": "2026-12-25T03:00:29+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "EY-Analyse: Deutsche Top-Konzerne wachsen - besonders eine Branche hemmt",
-   "summary": "Umsatzplus bei Deutschlands Top-Konzernen, doch beim Gewinn geht es leicht abwärts. Eine wichtige Industrie macht Sorgen. Und bleibt einem Experten zufolge auch die „größte Baustelle“ des Standorts.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/ey-analyse-deutsche-top-konzerne-wachsen-besonders-eine-branche-hemmt/100280179.html",
-   "published": "2026-12-25T03:00:16+00:00",
-   "first_seen": "2026-12-25T08:41:44.672194+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Vereinbarte Feuerpause - Lage im Ukraine-Krieg am ersten Tag der Waffenruhe weitgehend ruhig",
-   "summary": "Die zweitägige Waffenruhe im Ukraine-Krieg wird nach Angaben beider Seiten weitgehend eingehalten.",
-   "link": "https://www.deutschlandfunk.de/lage-im-ukraine-krieg-am-ersten-tag-der-waffenruhe-weitgehend-ruhig-100.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Weihnachten - Millionen Christen feiern weltweit Heiligabend",
-   "summary": "Christen auf der ganzen Welt haben Heiligabend gefeiert. In vielen Ländern erinnertern sie mit Gottesdiensten und Prozessionen an die Geburt Jesu Christi. In Bethlehem im Westjordanland kam eine traditionelle Prozession aus Jerusalem an.…",
-   "link": "https://www.deutschlandfunk.de/millionen-christen-feiern-weltweit-heiligabend-116.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Heiligabend - Weihnachtsfeiern für Wohnungslose und Bedürftige in mehreren Städten",
-   "summary": "In mehreren deutschen Städten haben zu Heiligabend Weihnachtsfeiern für wohnungslose, bedürftige oder einsame Menschen stattgefunden.",
-   "link": "https://www.deutschlandfunk.de/weihnachtsfeiern-fuer-wohnungslose-und-beduerftige-in-mehreren-staedten-102.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Spanien - König Felipe warnt in Weihnachtsansprache vor \"Konfrontation und Spaltung\"",
-   "summary": "Spaniens König Felipe hat vor einer weiteren politischen Spaltung seines Landes gewarnt.",
-   "link": "https://www.deutschlandfunk.de/koenig-felipe-warnt-in-weihnachtsansprache-vor-konfrontation-und-spaltung-102.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Handelspolitik - KfW-Chefvolkswirt Schumacher fordert mehr Härte gegenüber China",
-   "summary": "Der Chefvolkswirt der staatlichen Förderbank KfW, Schumacher, fordert ‌im Handelskonflikt ⁠mit China ⁠ein härteres Vorgehen Europas.",
-   "link": "https://www.deutschlandfunk.de/kfw-chefvolkswirt-schumacher-fordert-mehr-haerte-gegenueber-china-100.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Handel - Kritik aus der EU an neuem US-Agrargesetz",
-   "summary": "Europäische Agrarvertreter haben ein neues US-Gesetz kritisiert, das den Schutz europäischer Herkunftsbezeichnungen aufweicht.",
-   "link": "https://www.deutschlandfunk.de/kritik-aus-der-eu-an-neuem-us-agrargesetz-102.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Kurdin aus Syrien - Seit Wochen am Flughafen München gestrandet: UNO fordert Einreise für Mutter und Kind nach Deutschland",
-   "summary": "Der UNO-Kinderrechtsausschuss hat Deutschland aufgefordert, die Einreise einer kurdischen Frau aus Syrien und ihrem Kind zu ermöglichen.",
-   "link": "https://www.deutschlandfunk.de/seit-wochen-am-flughafen-muenchen-gestrandet-uno-fordert-einreise-fuer-mutter-und-kind-nach-deutschl-102.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Wirtschaft - Trump will Exportkontrollgesetz unterschreiben",
-   "summary": "US-Präsident Trump hat seine Unterschrift unter das von der EU kritisierte Exportkontrollgesetz für Hochleistungschips angekündigt.",
-   "link": "https://www.deutschlandfunk.de/trump-will-exportkontrollgesetz-unterschreiben-108.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Tabakbranche - 36-Milliarden-Übernahme: Macher von Marlboro und Camel wollen Gauloises-Hersteller schlucken",
-   "summary": "In der Tabakbranche bahnt sich eine Übernahme im Volumen von umgerechnet rund 36 Milliarden Euro an.",
-   "link": "https://www.deutschlandfunk.de/36-milliarden-uebernahme-macher-von-marlboro-und-camel-wollen-gauloises-hersteller-schlucken-104.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Raumfahrt - Astronauten absolvieren an Heiligabend Außeneinsatz zur Reparatur der ISS",
-   "summary": "Zwei Astronauten der Internationalen Raumstation haben an Heiligabend einen Außeneinsatz absolviert.",
-   "link": "https://www.deutschlandfunk.de/astronauten-absolvieren-an-heiligabend-ausseneinsatz-zur-reparatur-der-iss-104.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Alpen - Zweithöchste Lawinengefahr für Teile Bayerns, Österreichs und Südtirol ausgerufen",
-   "summary": "In den Alpen gilt erhöhte Lawinengefahr.",
-   "link": "https://www.deutschlandfunk.de/zweithoechste-lawinengefahr-fuer-teile-bayerns-oesterreichs-und-suedtirol-ausgerufen-104.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Familienstreit, Einsamkeit, psychische Krise - Weihnachten ist für viele eine sehr schwere Zeit: Hilfsangebote erwarten großen Zulauf",
-   "summary": "Einsamkeit oder Probleme mit der Familie beschäftigen viele Menschen rund um Weihnachten.",
-   "link": "https://www.deutschlandfunk.de/weihnachten-ist-fuer-viele-eine-sehr-schwere-zeit-hilfsangebote-erwarten-grossen-zulauf-102.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
-   "paywall": false
-  },
-  {
-   "label": "DLF",
-   "title": "Weihnachtsansprache - Bundespräsident Steinmeier würdigt gesellschaftliches Engagement",
-   "summary": "Bundespräsident Steinmeier hat in seiner Weihnachtsansprache den Wert gesellschaftlichen Engagements für die Demokratie gewürdigt. Es ist seine letzte Ansprache als Staatsoberhaupt. Steinmeiers Amtszeit endet im März.",
-   "link": "https://www.deutschlandfunk.de/bundespraesident-steinmeier-wuerdigt-gesellschaftliches-engagement-102.html",
-   "published": "2026-12-25T01:43:41+00:00",
-   "first_seen": "2026-12-25T01:59:17.126708+00:00",
    "paywall": false
   }
  ]
