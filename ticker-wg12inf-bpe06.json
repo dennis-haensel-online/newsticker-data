@@ -1,7 +1,79 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2026-12-30T08:48:48.128999+00:00",
+ "updated": "2026-12-30T16:41:22.711995+00:00",
  "items": [
+  {
+   "label": "ZEIT",
+   "title": "Hamburg: Hanseatic Bank meldet Cyberangriff",
+   "summary": "Ein Cyberangriff hat auch personenbezogene Daten von Kunden der Hanseatic Bank getroffen. Ein finanzieller Schaden sei aber nicht entstanden. Die Bank erstattete Anzeige.",
+   "link": "https://www.zeit.de/geld/2026-12/cyberangriff-hanseatic-bank-hamburg-online-banking-kundendaten",
+   "published": "2026-12-30T16:34:16+00:00",
+   "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Finanzwirtschaft - KI-gestützte Hackerangriffe: Bundesregierung sieht Banken bei Cybersicherheit in der Pflicht",
+   "summary": "Ungeachtet der KI-gestützten Hackerangriffe auf Banken sieht die Bundesregierung derzeit keine Notwendigkeit, ihre Sicherheitswarnungen ⁠zu verschärfen.",
+   "link": "https://www.deutschlandfunk.de/ki-gestuetzte-hackerangriffe-bundesregierung-sieht-banken-bei-cybersicherheit-in-der-pflicht-100.html",
+   "published": "2026-12-30T16:30:08+00:00",
+   "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": false
+  },
+  {
+   "label": "DLF",
+   "title": "Berufung zurückgezogen - Meta zahlt in Italien 25 Millionen Euro Bußgeld wegen Datenschutzverstößen",
+   "summary": "Der US-Technologiekonzern Meta hat seine Berufung gegen ein Bußgeld von 25 Millionen Euro in Italien zurückgezogen.",
+   "link": "https://www.deutschlandfunk.de/meta-zahlt-in-italien-25-millionen-euro-bussgeld-wegen-datenschutzverstoessen-100.html",
+   "published": "2026-12-30T16:30:08+00:00",
+   "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": false
+  },
+  {
+   "label": "ZEIT",
+   "title": "Cyberangriffe auf Banken: Banken in Belgien und den Niederlanden sperren Onlinezugänge",
+   "summary": "Wegen der Gefahr von Cyberattacken sehen sich Banken in Belgien und den Niederlanden zu Sicherheitschecks gezwungen. Verbraucher haben keinen Onlinezugriff auf Konten.",
+   "link": "https://www.zeit.de/geld/2026-12/cyberangriffe-banken-belgien-niederlande-online-banking-degroof-petercam-nibc-ayvens-bng-gxe",
+   "published": "2026-12-30T13:32:24+00:00",
+   "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Hackerangriffe: Belgische und niederländische Institute sperren Dienste weiter – auch chinesische Banken betroffen",
+   "summary": "Hackerangriffe auf Finanzinstitute haben in den vergangenen Wochen massiv zugenommen. In China werden deshalb Zahlungen von Firmenkunden teils wieder von Hand kontrolliert.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken-belgische-und-niederlaendische-institute-sperren-dienste-weiter/100281100.html",
+   "published": "2026-12-30T12:57:42+00:00",
+   "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Technologie: Hackerangriff auf Googles Kronjuwelen",
+   "summary": "Am Weihnachtsabend stehlen Hacker Google womöglich zwei seiner fortschrittlichsten Sprachmodelle. Besonders eines davon kann in falschen Händen viel Schaden anrichten.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/hackerangriff-google-gemini-ki-modelle-cybersicherheit-li.3602868",
+   "published": "2026-12-30T12:40:55+00:00",
+   "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Google: Hackerangriff auf Google alarmiert die KI-Branche –  Wie gefährlich kann dieser Diebstahl werden?",
+   "summary": "Kriminelle erbeuten den Softwarecode von zwei KI-Modellen von Google. Experten sind beunruhigt. Im Kern geht es um die Frage, ob die Täter das wertvollste Gut der KI-Branche stehlen konnten.",
+   "link": "https://www.handelsblatt.com/technik/ki/google-hackerangriff-auf-google-alarmiert-die-ki-branche/100280926.html",
+   "published": "2026-12-30T12:19:00+00:00",
+   "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Kriminalität: Chef der Finanzaufsicht warnt vor wachsender Cyberbedrohung",
+   "summary": "Banken haben ihren Schutz vor Cyberangriffen verbessert – doch die Angreifer rüsten auf. Mark Branson, Chef der deutschen Finanzaufsicht, sieht die Lage zunehmend bedrohlich.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/kriminalitaet-chef-der-finanzaufsicht-warnt-vor-wachsender-cyberbedrohung/100281112.html",
+   "published": "2026-12-30T12:01:12+00:00",
+   "first_seen": "2026-12-30T16:41:22.711995+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Nikkei, Kospi, CSI 300: Asiens Börsen uneinheitlich – Sorgen über Cyberangriffe belasten Tech-Werte",
@@ -135,33 +207,6 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
    "published": "2026-12-26T16:06:03+00:00",
    "first_seen": "2026-12-26T19:13:13.282250+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Datenschutz: Gericht verbietet Meta Verkauf von smarten Brillen in den Niederlanden",
-   "summary": "Der Konzern argumentiert, Nutzer seien verantwortlich für den Missbrauch der filmenden Brillen. Das sehen die Richter in Amsterdam anders und schaffen möglicherweise ein Präzedenzfall für andere Länder.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/meta-smart-glasses-niederlande-datenschutz-ray-ban-li.3601022",
-   "published": "2026-12-24T12:14:40+00:00",
-   "first_seen": "2026-12-24T16:55:42.113807+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Smart Glasses: Niederlande verbieten Verkauf von Metas KI-Brillen aus Datenschutzgründen",
-   "summary": "Niederländische Richter haben den Verkauf von Metas KI-Brillen untersagt. Die Geräte seien eine unzumutbare Bedrohung für die Privatsphäre. Bei einem Verstoß drohen dem Konzern 100.000 Euro Bußgeld – je Tag.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/smart-glasses-niederlande-verbieten-verkauf-von-metas-ki-brillen-aus-datenschutzgruenden-a-3317741e-fda3-411b-9bf7-de1aca5437d0#ref=rss",
-   "published": "2026-12-24T12:10:00+00:00",
-   "first_seen": "2026-12-24T16:55:42.113807+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Datenschutz: Gericht verbietet Meta Verkauf von KI-Brillen in den Niederlanden",
-   "summary": "Die Brillen ermöglichen laut Gericht heimliche Aufnahmen und gefährden die Privatsphäre. Meta drohen Bußgelder. Das Urteil könnte über die Niederlande hinaus Signalwirkung haben.",
-   "link": "https://www.handelsblatt.com/technik/ki/datenschutz-gericht-verbietet-meta-verkauf-von-ki-brillen-in-den-niederlanden/100280140.html",
-   "published": "2026-12-24T11:50:03+00:00",
-   "first_seen": "2026-12-24T16:55:42.113807+00:00",
    "paywall": true
   }
  ]
