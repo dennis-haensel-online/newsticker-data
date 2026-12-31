@@ -1,7 +1,70 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-31T03:14:51.909774+00:00",
+ "updated": "2026-12-31T11:45:08.266407+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Digitale Brieftasche - \"D-You\" startet - Schleswig-Holsteiner Datenschutzbeauftragte Hansen: \"App ist noch nicht auf dem Sicherheitsniveau, auf dem sie sein sollte\"",
+   "summary": "Kurz vor der Einführung der digitalen Brieftasche \"d-you\" hat die Datenschutzbeauftragte von Schleswig-Holstein, Hansen, auf Versäumnisse bei der Sicherheit hingewiesen.",
+   "link": "https://www.deutschlandfunk.de/d-you-startet-schleswig-holsteiner-datenschutzbeauftragte-hansen-app-ist-noch-nicht-auf-dem-sicherhe-104.html",
+   "published": "2026-12-31T11:38:42+00:00",
+   "first_seen": "2026-12-31T11:45:08.266407+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Hackerangriffe: Belgische und niederländische Institute sperren Dienste weiter – auch chinesische Banken betroffen",
+   "summary": "Hackerangriffe auf Finanzinstitute haben in den vergangenen Wochen massiv zugenommen. In China werden deshalb Zahlungen von Firmenkunden teils wieder von Hand kontrolliert.",
+   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/cybergefahr-banken-sperren-ihre-online-dienste-weiter/100281100.html",
+   "published": "2026-12-31T11:37:15+00:00",
+   "first_seen": "2026-12-31T11:45:08.266407+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyberangriff: KI-Firma Anthropic hat Hackerangriff abgewehrt",
+   "summary": "Nach Google und Mistral gerät nun auch Anthropic ins Visier von Hackern. Konkrete Schäden konnte das KI-Unternehmen bislang nicht feststellen.",
+   "link": "https://www.wiwo.de/unternehmen/it/cyberangriff-ki-firma-anthropic-hat-hackerangriff-abgewehrt/100281253.html",
+   "published": "2026-12-31T10:27:49+00:00",
+   "first_seen": "2026-12-31T11:45:08.266407+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Performance-Check 2026: Diese Mischfonds haben sich 2026 für Anleger gelohnt",
+   "summary": "Ölpreisrally, KI-Turbulenzen und steigende Anleiherenditen: 2026 war ein schwieriges Jahr für Mischfonds. Welche Manager glänzten – und welche nicht.",
+   "link": "https://www.wiwo.de/finanzen/geldanlage/beste-mischfonds-2026-gewinner-und-verlierer-im-rendite-check/100272024.html",
+   "published": "2026-12-31T09:43:17+00:00",
+   "first_seen": "2026-12-31T11:45:08.266407+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Handelsstreit: China protestiert gegen neues US-Autogesetz",
+   "summary": "Der Handelsstreit zwischen den USA und China heizt sich zum Jahreswechsel wieder auf. Neben dem Autogesetz sorgen auch geplante Exportbeschränkungen für KI-Chips in Peking für Ärger.",
+   "link": "https://www.wiwo.de/politik/ausland/handelsstreit-china-protestiert-gegen-neues-us-autogesetz/100281239.html",
+   "published": "2026-12-31T08:34:00+00:00",
+   "first_seen": "2026-12-31T11:45:08.266407+00:00",
+   "paywall": true
+  },
+  {
+   "label": "taz",
+   "title": "Prognosen für 2027: Worauf können wir uns im nächsten Jahr freuen?",
+   "summary": "Friedrich Merz besinnt sich auf Umverteilung, das Bernsteinzimmer wird entdeckt und KI-Agenten treten in den Streik. Welche Überraschungen 2027 bereit hält. mehr...",
+   "link": "https://taz.de/Prognosen-fuer-2027/!6235332/",
+   "published": "2026-12-31T08:33:00+00:00",
+   "first_seen": "2026-12-31T11:45:08.266407+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Handelsstreit: China protestiert gegen neues US-Autogesetz",
+   "summary": "Der Handelsstreit zwischen den USA und China heizt sich zum Jahreswechsel wieder auf. Neben dem Autogesetz sorgen auch geplante Exportbeschränkungen für KI-Chips in Peking für Ärger.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/handelsstreit-china-protestiert-gegen-neues-us-autogesetz/100281238.html",
+   "published": "2026-12-31T07:58:55+00:00",
+   "first_seen": "2026-12-31T11:45:08.266407+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Berufswelt - DGB-Chefin Fahimi: \"Jeder Betrieb sollte schnell Einsatz von KI am Arbeitsplatz regeln\"",
@@ -837,69 +900,6 @@
    "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-wichtigste-frage-im-ki-rennen-stellt-kaum-jemand/100278549.html",
    "published": "2026-12-26T13:02:54+00:00",
    "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Künstliche Intelligenz: Digitalminister Wildberger hält Handwerk für zukunftssicher",
-   "summary": "Künstliche Intelligenz wird den Arbeitsmarkt verändern. Digitalminister Karsten Wildberger hat für junge Menschen einen Rat. Zugleich warnt er davor, bei KI von den USA und China abhängig zu werden.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3#ref=rss",
-   "published": "2026-12-26T10:34:00+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Künstliche Intelligenz: Digitalminister Karsten Wildberger hält Handwerk für zukunftssicher",
-   "summary": "Künstliche Intelligenz wird den Arbeitsmarkt verändern. Digitalminister Karsten Wildberger hat für junge Menschen einen Rat. Zugleich warnt er davor, bei KI von den USA und China abhängig zu werden.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-karsten-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3#ref=rss",
-   "published": "2026-12-26T10:34:00+00:00",
-   "first_seen": "2026-12-26T23:14:03.357198+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Künstliche Intelligenz: Digitalminister sieht Jobs im Handwerk als zukunftssicher",
-   "summary": "Auch Berufe in der Pflege und im Kreativsektor seien recht sicher. Gleichzeitig fordert Minister Karsten Wildberger mehr Mut beim Umgang mit KI.",
-   "link": "https://www.wiwo.de/politik/deutschland/kuenstliche-intelligenz-digitalminister-sieht-jobs-im-handwerk-als-zukunftssicher/100280310.html",
-   "published": "2026-12-26T10:07:06+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Versicherung: Wie die aktuelle Angriffswelle den Markt für Cyberversicherungen verändert",
-   "summary": "KI-gestützte Angriffe treiben die Schadenzahlen in die Höhe. Das trifft die Cyberversicherer nach jahrelangen Preisrückgängen. Munich Re sieht dennoch „riesiges Wachstumspotenzial“.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
-   "published": "2026-12-26T09:01:36+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Interview: Metzler-Chef: „Ich sehe keine dystopische Zukunft, in der die KI Arbeitsplätze in großem Stil zerstört“",
-   "summary": "Der Chef der Frankfurter Privatbank hofft, dass die deutsche Wirtschaft 2026 den Durchbruch geschafft hat. Als größtes Risiko für die Börsen nennt er die ausufernde Staatsverschuldung.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/banken/privatbank-metzler-chef-gerhard-wiesheu-ich-sehe-keine-apokalypse/100274007.html",
-   "published": "2026-12-26T08:01:34+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Wildberger - Digitalminister: Bei KI nicht von China und den USA abhängen lassen - Handwerk ist sichere Berufswahl",
-   "summary": "​Bundesdigitalminister Wildberger hat vor einer Abhängigkeit bei der Entwicklung ‌von Künstlicher Intelligenz ⁠gewarnt.",
-   "link": "https://www.deutschlandfunk.de/digitalminister-bei-ki-nicht-von-china-und-den-usa-abhaengen-lassen-handwerk-ist-sichere-berufswahl-102.html",
-   "published": "2026-12-26T07:52:58+00:00",
-   "first_seen": "2026-12-26T07:58:14.572007+00:00",
-   "paywall": false
-  },
-  {
-   "label": "WiWo",
-   "title": "Wolfgang Grupp: „Jensen Huang ist ein toller Unternehmer, muss aber sein Privatleben im Griff haben!“",
-   "summary": "Wolfgang Grupp spricht im Interview über sein Comeback nach der Lebenskrise, die Rolle von KI bei Trigema, das Rentensystem und die Fehler der Politik.",
-   "link": "https://www.wiwo.de/unternehmen/industrie/wolfgang-grupp-ueber-comeback-lebenskrise-und-ki-bei-trigema/100272171.html",
-   "published": "2026-12-26T07:50:00+00:00",
-   "first_seen": "2026-12-26T07:58:14.572007+00:00",
    "paywall": true
   }
  ]
