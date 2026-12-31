@@ -1,7 +1,16 @@
 {
  "id": "wg12iw-bpe19",
- "updated": "2026-12-31T11:45:08.266407+00:00",
+ "updated": "2026-12-31T19:15:16.591155+00:00",
  "items": [
+  {
+   "label": "ZEIT",
+   "title": "Trends am Arbeitsmarkt: In diesen Branchen gibt es die besten Jobaussichten",
+   "summary": "Die Arbeitslosigkeit geht leicht zurück, aber auf dem Arbeitsmarkt gab es 2026 große Verschiebungen. Fünf Trends, wo gerade Jobs verloren gehen – und wo neue entstehen.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/trend-arbeitsmarkt-handwerk-ruestungsindustrie-autoindustrie-teilzeit",
+   "published": "2026-12-31T11:48:39+00:00",
+   "first_seen": "2026-12-31T19:15:16.591155+00:00",
+   "paywall": true
+  },
   {
    "label": "Handelsblatt",
    "title": "Arbeitsmarkt: Auch 2027 wird auf dem Arbeitsmarkt ein schwieriges Jahr",
@@ -486,60 +495,6 @@
    "link": "https://www.wiwo.de/politik/deutschland/arbeitsmarkt-prognose-kommt-2027-der-aufschwung-auf-dem-jobmarkt/100277590.html",
    "published": "2026-12-26T15:12:56+00:00",
    "first_seen": "2026-12-26T19:13:13.282250+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Interview mit Heiner Matthias Honold: „Für uns ist die Bundeswehr auch ein Thema der Verantwortung und der Ehre“",
-   "summary": "Honold Logistik profitiert vom Rüstungsboom. Der Chef des Familienunternehmens erklärt, wie er das Wachstum stemmen will – und was er für seine 25 Standorte unbedingt braucht.",
-   "link": "https://www.handelsblatt.com/unternehmen/start-ups/interview-fuer-uns-ist-die-bundeswehr-auch-ein-thema-der-verantwortung/100277889.html",
-   "published": "2026-12-26T11:41:46+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Künstliche Intelligenz: Digitalminister Wildberger hält Handwerk für zukunftssicher",
-   "summary": "Künstliche Intelligenz wird den Arbeitsmarkt verändern. Digitalminister Karsten Wildberger hat für junge Menschen einen Rat. Zugleich warnt er davor, bei KI von den USA und China abhängig zu werden.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3#ref=rss",
-   "published": "2026-12-26T10:34:00+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": false
-  },
-  {
-   "label": "SPIEGEL",
-   "title": "Künstliche Intelligenz: Digitalminister Karsten Wildberger hält Handwerk für zukunftssicher",
-   "summary": "Künstliche Intelligenz wird den Arbeitsmarkt verändern. Digitalminister Karsten Wildberger hat für junge Menschen einen Rat. Zugleich warnt er davor, bei KI von den USA und China abhängig zu werden.",
-   "link": "https://www.spiegel.de/wirtschaft/unternehmen/kuenstliche-intelligenz-digitalminister-karsten-wildberger-haelt-handwerk-fuer-zukunftssicher-a-8fe89946-44da-437d-afff-b39d12da37b3#ref=rss",
-   "published": "2026-12-26T10:34:00+00:00",
-   "first_seen": "2026-12-26T23:14:03.357198+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Versicherung: Wie die aktuelle Angriffswelle den Markt für Cyberversicherungen verändert",
-   "summary": "KI-gestützte Angriffe treiben die Schadenzahlen in die Höhe. Das trifft die Cyberversicherer nach jahrelangen Preisrückgängen. Munich Re sieht dennoch „riesiges Wachstumspotenzial“.",
-   "link": "https://www.handelsblatt.com/finanzen/banken-versicherungen/versicherer/versicherung-zu-knapp-kalkuliert-cyberversicherer-muessen-preise-erhoehen/100278511.html",
-   "published": "2026-12-26T09:01:36+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Dax-Aktien im Check II: Kaufkandidaten für den nächsten Aufschwung",
-   "summary": "Neben langfristigen Favoriten gibt es im Dax Aktien mit aussichtsreicher Entwicklung, die aber in Korrekturen stecken. 2027 könnte es hier Kaufgelegenheiten geben.",
-   "link": "https://www.wiwo.de/finanzen/boerse/dax-diese-aktien-bieten-die-besten-kaufchancen-nach-der-korrektur/100272296.html",
-   "published": "2026-12-26T07:25:00+00:00",
-   "first_seen": "2026-12-26T07:58:14.572007+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Wirtschaftspolitik: DGB-Chefin warnt vor chinesischen Dumpingprodukten",
-   "summary": "Die Bundesregierung tut aus Sicht von DGB-Chefin Fahimi zu wenig für den Schutz des EU-Binnenmarkts. Auch im aktuellen EU-Budget-Streit wirft der DGB der Regierung Merz einen falschen Kurs vor.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/wirtschaftspolitik-dgb-chefin-warnt-vor-chinesischen-dumpingprodukten/100280277.html",
-   "published": "2026-12-26T03:20:05+00:00",
-   "first_seen": "2026-12-26T07:58:14.572007+00:00",
    "paywall": true
   }
  ]

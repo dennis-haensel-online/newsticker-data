@@ -1,7 +1,70 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2026-12-31T11:45:08.266407+00:00",
+ "updated": "2026-12-31T19:15:16.591155+00:00",
  "items": [
+  {
+   "label": "ZEIT",
+   "title": "Künstliche Intelligenz: Wem gehört das Zeitalter der künstlichen Intelligenz?",
+   "summary": "Wer der KI nicht ausgeliefert sein will, muss das Ausmaß der technologischen Revolution verstehen, sagt der Unternehmer Klaus Kleinfeld. Und handeln. Drei Ideen, wie.",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/uenstliche-intelligenz-zeitalter-digitalisierung-unternehmen-entwicklung",
+   "published": "2026-12-31T19:05:18+00:00",
+   "first_seen": "2026-12-31T19:15:16.591155+00:00",
+   "paywall": true
+  },
+  {
+   "label": "DLF",
+   "title": "Frankreich - Cyberangriff auf Behörden-Portal für Ausweise und Führerscheine",
+   "summary": "In Frankreich hat es einen Hackerangriff auf das für Ausweise, Pässe und Führerscheine zuständige Behördenportal gegeben.",
+   "link": "https://www.deutschlandfunk.de/cyberangriff-auf-behoerden-portal-fuer-ausweise-und-fuehrerscheine-100.html",
+   "published": "2026-12-31T18:15:18+00:00",
+   "first_seen": "2026-12-31T19:15:16.591155+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "IT: Mutmaßlicher Cyberangriff auf Brandenburger Landtag",
+   "summary": "Ein Dienstleister des Parlaments rät allen Kunden dringend, ihre Anwendungen vom Netz zu trennen. Auch das Berliner Abgeordnetenhaus könnte möglicherweise betroffen sein.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/it-mutmasslicher-cyberangriff-auf-brandenburger-landtag/100281287.html",
+   "published": "2026-12-31T18:11:13+00:00",
+   "first_seen": "2026-12-31T19:15:16.591155+00:00",
+   "paywall": true
+  },
+  {
+   "label": "ZEIT",
+   "title": "Digitalisierung: 68 Jahre analog. Und jetzt?",
+   "summary": "Lange hat die Digitalisierung analoge Angebote ergänzt. Doch zunehmend ersetzt sie die. Was heißt das für Menschen, die keinen Zugang zum Netz haben?",
+   "link": "https://www.zeit.de/wirtschaft/2026-12/digitalisierung-tickets-kontoauszuege-digitale-kompetenz-ausschluss",
+   "published": "2026-12-31T16:57:35+00:00",
+   "first_seen": "2026-12-31T19:15:16.591155+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Künstliche Intelligenz: Wie uns KI das Denken abtrainiert – und wir uns dagegen stemmen können",
+   "summary": "Bereitwillig liefern wir uns einer höheren Gewalt aus. Die KI-Revolution als Rückkehr des Menschen in seine selbst verschuldete Unmündigkeit: Ist das die Zukunft, auf die wir zusteuern?",
+   "link": "https://www.handelsblatt.com/meinung/kommentare/kuenstliche-intelligenz-technologiesprung-in-ein-neues-mittelalter/100278733.html",
+   "published": "2026-12-31T14:28:49+00:00",
+   "first_seen": "2026-12-31T19:15:16.591155+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Autonomes Fahren: 2027 bringen Mercedes, BMW und Tesla das automatisierte Auto nach Europa",
+   "summary": "Neue Autonom-Funktionen werden die Mobilität in Deutschland für immer verändern. Was die Kunden nächstes Jahr erwartet – und warum Volkswagen hinterherhinkt.",
+   "link": "https://www.wiwo.de/unternehmen/auto/mercedes-bmw-und-tesla-was-die-autobauer-fuer-2027-planen/100272954.html",
+   "published": "2026-12-31T13:35:00+00:00",
+   "first_seen": "2026-12-31T19:15:16.591155+00:00",
+   "paywall": true
+  },
+  {
+   "label": "WiWo",
+   "title": "Cyberangriffe: Banken-Online-Dienste in Italien und Niederlanden eingeschränkt",
+   "summary": "Aus Sorge vor Cyberangriffen schalten mehrere Banken in Europa ihre digitalen Dienste vorübergehend ab. Der zunehmende Einsatz von KI verschärft die Bedrohung.",
+   "link": "https://www.wiwo.de/politik/europa/cyberangriffe-banken-online-dienste-in-italien-und-niederlanden-eingeschraenkt/100281261.html",
+   "published": "2026-12-31T12:24:16+00:00",
+   "first_seen": "2026-12-31T19:15:16.591155+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Digitale Brieftasche - \"D-You\" startet - Schleswig-Holsteiner Datenschutzbeauftragte Hansen: \"App ist noch nicht auf dem Sicherheitsniveau, auf dem sie sein sollte\"",
@@ -837,69 +900,6 @@
    "link": "https://www.handelsblatt.com/politik/deutschland/handelskonflikt-china-haelt-ergebnisse-zu-us-handelshemmnissen-vorerst-zurueck/100280434.html",
    "published": "2026-12-27T12:16:37+00:00",
    "first_seen": "2026-12-27T17:11:22.465891+00:00",
-   "paywall": true
-  },
-  {
-   "label": "WiWo",
-   "title": "Christoph Werner: KI ist bloß ein Scheinriese",
-   "summary": "Warum Künstliche Intelligenz ihren Schrecken verliert, wenn wir wissen, was wir wollen. Eine Kolumne.",
-   "link": "https://www.wiwo.de/erfolg/management/dm-chef-christoph-werner-wie-ki-ihren-schrecken-verliert/100279974.html",
-   "published": "2026-12-27T10:25:00+00:00",
-   "first_seen": "2026-12-27T10:49:53.980218+00:00",
-   "paywall": true
-  },
-  {
-   "label": "DLF",
-   "title": "Forschung - KI verändert Einschätzung nach Widerstand - selbst bei medizinischen Notfällen",
-   "summary": "Gängige KI-Sprachmodelle sind einer aktuellen Studie zufolge keine zuverlässigen Ratgeber in medizinischen Belangen – obwohl sie mittlerweile millionenfach dazu befragt werden. Viele Modelle gäben auf medizinische Fragen zunächst…",
-   "link": "https://www.deutschlandfunk.de/ki-veraendert-einschaetzung-nach-widerstand-selbst-bei-medizinischen-notfaellen-102.html",
-   "published": "2026-12-27T10:05:20+00:00",
-   "first_seen": "2026-12-27T10:49:53.980218+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Gastkommentar: KI-Erträge dürfen nicht nur den Unternehmen zugutekommen",
-   "summary": "Wenn Maschinen Arbeit ersetzen, dürfen Menschen nicht weniger wert werden. Sie müssen einen fairen Anteil am technischen Fortschritt erhalten, meint Familienunternehmer Florian Schörghuber.",
-   "link": "https://www.handelsblatt.com/meinung/gastbeitraege/gastkommentar-ki-ertraege-duerfen-nicht-nur-den-unternehmen-zugutekommen/100278033.html",
-   "published": "2026-12-26T17:09:40+00:00",
-   "first_seen": "2026-12-26T19:13:13.282250+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyberangriff: Hackerangriff auf Chaos Computer Club – Tausende falsche Warnmails verschickt",
-   "summary": "Ein Unbekannter wollte offenbar Teilnehmer des bevorstehenden Hackerkongresses von einem Besuch abhalten. Die Veranstalter konnten den Versand von Zehntausenden Nachrichten verhindern.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/it-sicherheit-hackerangriff-auf-chaos-computer-club/100280328.html",
-   "published": "2026-12-26T16:06:03+00:00",
-   "first_seen": "2026-12-26T19:13:13.282250+00:00",
-   "paywall": true
-  },
-  {
-   "label": "taz",
-   "title": "Jahresendabrechnung: Nazis, Papierfischchen und ein schlechter KI-Witz",
-   "summary": "Viel ist passiert, wenig hat sich bewegt. Gut, dass es gegen Weltbildfrust duftendes Holz, gute Ärzte und Willis liebevolle Wohngruppe gibt. mehr...",
-   "link": "https://taz.de/Jahresendabrechnung/!6239222/",
-   "published": "2026-12-26T15:46:00+00:00",
-   "first_seen": "2026-12-27T10:49:53.980218+00:00",
-   "paywall": false
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Börse: Warum Strategen auch 2027 auf Japan setzen",
-   "summary": "Die KI-Euphorie ist verflogen, doch Japans Börse bleibt der heimliche Gewinner des Jahres. Drei Risiken könnten das Bild 2027 trüben. Dennoch erwarten Strategen neue Höchststände.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/anleger-tipp-warum-japans-boerse-2027-wieder-top-sein-koennte-auch-wegen-ki/100274829.html",
-   "published": "2026-12-26T15:00:00+00:00",
-   "first_seen": "2026-12-26T19:13:13.282250+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Kommentar: Die wichtigste Frage im KI-Rennen stellt kaum jemand",
-   "summary": "Unternehmen setzen Künstliche Intelligenz oftmals ein, weil es möglich ist, nicht weil es ein Problem löst. Warum der Jahreswechsel der richtige Moment zum Innehalten ist.",
-   "link": "https://www.handelsblatt.com/meinung/kommentare/kommentar-die-wichtigste-frage-im-ki-rennen-stellt-kaum-jemand/100278549.html",
-   "published": "2026-12-26T13:02:54+00:00",
-   "first_seen": "2026-12-26T14:41:15.089706+00:00",
    "paywall": true
   }
  ]
