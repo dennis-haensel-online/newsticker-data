@@ -1,7 +1,70 @@
 {
  "id": "wg13inf-bpe08",
- "updated": "2027-01-01T09:01:11.113853+00:00",
+ "updated": "2027-01-01T17:49:25.293476+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Brandenburg - Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
+   "summary": "Mehrere Landtage in Deutschland sind möglicherweise von einem mutmaßlichen Cyberangriff auf den Dienstleister Glomas betroffen.",
+   "link": "https://www.deutschlandfunk.de/mutmasslicher-cyberangriff-betrifft-womoeglich-mehrere-landtage-100.html",
+   "published": "2027-01-01T17:31:18+00:00",
+   "first_seen": "2027-01-01T17:49:25.293476+00:00",
+   "paywall": false
+  },
+  {
+   "label": "WiWo",
+   "title": "Roboter: Fabrikkollege und Haushaltshelfer – kommen jetzt die Humanoiden?",
+   "summary": "Roboter kicken, skateboarden, laufen Marathon. Hersteller machen gerade so schnelle Fortschritte wie nie zuvor. Aber wann halten die elektrischen Kollegen Einzug in den Alltag?",
+   "link": "https://www.wiwo.de/unternehmen/industrie/humanoide-roboter-wie-nah-ist-der-echte-einsatz-im-alltag/100278964.html",
+   "published": "2027-01-01T16:38:00+00:00",
+   "first_seen": "2027-01-01T17:49:25.293476+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Cyberkriminalität: Hackerangriff auf interne CDU-Plattform – Gefälschte Beiträge fordern indirekt Merz' Rücktritt",
+   "summary": "Immer wieder die gleiche Nachricht mit Kritik am Bundeskanzler – dies hat an Silvester die CDU stutzig gemacht. Die Partei schaltete die Plattform vorübergehend ab.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/cyberkriminalitaet-hacker-attackieren-interne-plattform-der-cdu/100281390.html",
+   "published": "2027-01-01T13:37:25+00:00",
+   "first_seen": "2027-01-01T17:49:25.293476+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "+++ Bundespolitik +++: Cyberangriffe treffen deutsche Politik – Landtage und CDU-Tool betroffen",
+   "summary": "CSU fordert schwächeren Emissionshandel in der EU +++ Siegmund bittet: „Geben Sie uns eine faire Chance“ +++ Unternehmen unzufrieden mit der Bundesregierung +++ Der Newsblog.",
+   "link": "https://www.handelsblatt.com/politik/deutschland/bundespolitik-cyberangriffe-treffen-politik-landtage-und-cdu-betroffen/100137034.html",
+   "published": "2027-01-01T13:22:00+00:00",
+   "first_seen": "2027-01-01T17:49:25.293476+00:00",
+   "paywall": true
+  },
+  {
+   "label": "SZ",
+   "title": "Digitalisierung: Was die neue digitale Brieftasche kann – und was nicht",
+   "summary": "Die staatliche digitale Brieftasche „D-You“ soll das Leben von Bürgern, Behörden und Unternehmen leichter machen. Doch zum Start müssen Nutzer mit Einschränkungen rechnen.",
+   "link": "https://www.sueddeutsche.de/wirtschaft/d-you-digitale-brieftasche-app-personalausweis-smartphone-li.3602130",
+   "published": "2027-01-01T11:10:03+00:00",
+   "first_seen": "2027-01-01T17:49:25.293476+00:00",
+   "paywall": true
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "KI-Gesetz: China will Kontrollverlust bei KI per Gesetz verhindern",
+   "summary": "Chinas Regierung will KI-Systeme, die sich nicht mehr kontrollieren lassen, im Zweifel vernichten. Entwickler und Anbieter sollen zudem künftig stärker für sie haften.",
+   "link": "https://www.handelsblatt.com/politik/international/ki-gesetz-china-will-kontrollverlust-bei-ki-per-gesetz-verhindern/100281369.html",
+   "published": "2027-01-01T09:24:17+00:00",
+   "first_seen": "2027-01-01T17:49:25.293476+00:00",
+   "paywall": true
+  },
+  {
+   "label": "tagesschau",
+   "title": "Börsenausblick 2027: Gute Wachstumsaussichten - Risiken bleiben",
+   "summary": "Wahlen in Frankreich, Iran-Krieg und die Finanzierung von KI : 2027 stehen viele Entscheidungen an, die die Wirtschaft und die Finanzmärkte prägen werden. Turbulenzen sind nicht ausgeschlossen. Von Claudia Wehrle.",
+   "link": "https://www.tagesschau.de/wirtschaft/boerse/jahresausblick-100.html",
+   "published": "2027-01-01T09:10:58+00:00",
+   "first_seen": "2027-01-01T17:49:25.293476+00:00",
+   "paywall": false
+  },
   {
    "label": "Handelsblatt",
    "title": "Handelsstreit: China will „zu gegebener Zeit“ auf US-Autoverbot reagieren",
@@ -838,69 +901,6 @@
    "published": "2026-12-28T05:31:43+00:00",
    "first_seen": "2026-12-28T09:01:42.275978+00:00",
    "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Justiz: Singapur klagt früheren Nvidia-Kunden Megaspeed an",
-   "summary": "Sind trotz US-Exportkontrollen leistungsstarke KI-Chips nach China gelangt? Eine Schlüsselfirma der Affäre muss sich nun in Singapur vor Gericht verantworten.",
-   "link": "https://www.handelsblatt.com/politik/deutschland/justiz-singapur-klagt-frueheren-nvidia-kunden-megaspeed-an/100280536.html",
-   "published": "2026-12-28T05:02:53+00:00",
-   "first_seen": "2026-12-28T09:01:42.275978+00:00",
-   "paywall": true
-  },
-  {
-   "label": "SZ",
-   "title": "Cyberkriminalität: Südkorea: Datenleck bei Samsung nach Hackerangriff auf Zulieferer",
-   "summary": "Über einen Drittanbieter gelangen Hacker in die Cloud-Systeme von Samsung Electronics. Südkorea will sich künftig besser gegen solche Cyberangriffe wappnen.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/samsung-hacker-suedkorea-datenleck-li.3601715",
-   "published": "2026-12-28T02:44:45+00:00",
-   "first_seen": "2026-12-28T09:01:42.275978+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Künstliche Intelligenz: Telekom-Partner Mistral von Sicherheitsvorfall betroffen",
-   "summary": "Gestohlene Zugangsdaten seien gesperrt und die betroffenen Testumgebungen abgeschaltet worden, erklärte das Start-up. Zudem habe man die betroffenen Kunden informiert.",
-   "link": "https://www.handelsblatt.com/technik/ki/kuenstliche-intelligenz-telekom-partner-mistral-von-sicherheitsvorfall-betroffen/100280486.html",
-   "published": "2026-12-28T01:39:28+00:00",
-   "first_seen": "2026-12-28T01:50:13.495691+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Börsenausblick: „Zeigt uns den Beweis“ – im neuen Jahr muss der KI-Boom an der Wall Street liefern",
-   "summary": "Investoren wollen im nächsten Börsenjahr harte Gewinne und Cashflows statt bloßer Versprechen sehen. Wo Experten die größten Risiken, Chancen und den S P 500 Ende 2027 sehen.",
-   "link": "https://www.handelsblatt.com/finanzen/maerkte/us-boerse-2027-experten-sehen-chancen-und-risiken-beim-sp-500/100274495.html",
-   "published": "2026-12-27T17:13:10+00:00",
-   "first_seen": "2026-12-27T21:41:50.406944+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Cyberangriff: Vodafone vor Weihnachten von Cyberangriff getroffen",
-   "summary": "Der Telekommunikation-Anbieter ist Ziel eines Cyberangriffs geworden. Unbefugte verschafften sich Zugriff auf Kundeninformationen. Der Konzern informierte betroffene Kunden.",
-   "link": "https://www.handelsblatt.com/unternehmen/dienstleister/cyberangriff-vodafone-vor-weihnachten-von-cyberangriff-getroffen/100280458.html",
-   "published": "2026-12-27T16:50:29+00:00",
-   "first_seen": "2026-12-27T17:11:22.465891+00:00",
-   "paywall": true
-  },
-  {
-   "label": "Handelsblatt",
-   "title": "Geldanlage: Deutsche Investoren blenden US-Risiken aus",
-   "summary": "Weder Sorgen vor einem Ende des KI-Booms noch die hohe Staatsverschuldung schrecken Anleger ab, beobachtet Jakob Blume. Sie kaufen im großen Stil US-Wertpapiere – und stützen so den Dollar.",
-   "link": "https://www.handelsblatt.com/finanzen/anlagestrategie/kolumnen/geldanlage-deutsche-investoren-blenden-us-risiken-aus/100274836.html",
-   "published": "2026-12-27T15:16:22+00:00",
-   "first_seen": "2026-12-27T17:11:22.465891+00:00",
-   "paywall": true
-  },
-  {
-   "label": "tagesschau",
-   "title": "Konjunkturumfrage: Jeder vierte Industriebetrieb streicht Stellen",
-   "summary": "Deutschlands Industrie droht weiterhin Stellenabbau: Hohe Energiekosten und Bürokratie belasten sie. Investitionen wandern ins Ausland. KI und Start-ups sorgen für Hoffnung - sie könnten neue Arbeitsplätze schaffen.",
-   "link": "https://www.tagesschau.de/wirtschaft/unternehmen/dihk-stellenabbau-2027-100.html",
-   "published": "2026-12-27T13:59:27+00:00",
-   "first_seen": "2026-12-27T17:11:22.465891+00:00",
-   "paywall": false
   }
  ]
 }
