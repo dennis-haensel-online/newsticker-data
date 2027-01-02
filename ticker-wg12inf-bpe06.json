@@ -1,7 +1,25 @@
 {
  "id": "wg12inf-bpe06",
- "updated": "2027-01-02T03:11:58.538603+00:00",
+ "updated": "2027-01-02T10:58:27.888365+00:00",
  "items": [
+  {
+   "label": "DLF",
+   "title": "Digitales - Verfassungsschutz warnt vor Cyberangriffen \"in ungekanntem Ausmaß\"",
+   "summary": "Das Bundesamt für Verfassungsschutz warnt einem Bericht zufolge vor größeren Cyberangriffen, die durch den Einsatz Künstlicher Intelligenz möglich werden.",
+   "link": "https://www.deutschlandfunk.de/verfassungsschutz-warnt-vor-cyberangriffen-in-ungekanntem-ausmass-100.html",
+   "published": "2027-01-02T10:49:13+00:00",
+   "first_seen": "2027-01-02T10:58:27.888365+00:00",
+   "paywall": false
+  },
+  {
+   "label": "Handelsblatt",
+   "title": "Morning Briefing Plus: Haben Sie Ihre Passwörter schon geändert?",
+   "summary": "Berliner Verwaltung, BundID, Banken, zuletzt Google: 2026 endete als Jahr der Cyberangriffe. Im neuen Jahr kommt es darauf an, ob wir die richtigen Lösungen dagegen finden.",
+   "link": "https://www.handelsblatt.com/meinung/morningbriefing/morning-briefing-plus-haben-sie-ihre-passwoerter-schon-geaendert/100281372.html",
+   "published": "2027-01-02T07:46:33+00:00",
+   "first_seen": "2027-01-02T10:58:27.888365+00:00",
+   "paywall": true
+  },
   {
    "label": "DLF",
    "title": "Brandenburg - Mutmaßlicher Cyberangriff betrifft womöglich mehrere Landtage",
@@ -307,15 +325,6 @@
    "published": "2026-12-28T08:30:01+00:00",
    "first_seen": "2026-12-28T09:01:42.275978+00:00",
    "paywall": false
-  },
-  {
-   "label": "SZ",
-   "title": "Cyberkriminalität: Südkorea: Datenleck bei Samsung nach Hackerangriff auf Zulieferer",
-   "summary": "Über einen Drittanbieter gelangen Hacker in die Cloud-Systeme von Samsung Electronics. Südkorea will sich künftig besser gegen solche Cyberangriffe wappnen.",
-   "link": "https://www.sueddeutsche.de/wirtschaft/samsung-hacker-suedkorea-datenleck-li.3601715",
-   "published": "2026-12-28T02:44:45+00:00",
-   "first_seen": "2026-12-28T09:01:42.275978+00:00",
-   "paywall": true
   }
  ]
 }
